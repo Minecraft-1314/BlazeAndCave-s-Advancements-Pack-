@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:glistering_melon_slice"
+    },
+    "title": {
+      "text": "医生！"
+    },
+    "description": {
+      "color": "green",
+      "text": "酿造一瓶治疗药水"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:potion/root",
+  "rewards": {
+    "function": "bc_rewards:potion/medic"
+  },
+  "criteria": {
+    "healing": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": "minecraft:healing"
+      }
+    },
+    "strong_healing": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": "minecraft:strong_healing"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "healing",
+      "strong_healing"
+    ]
+  ]
+}

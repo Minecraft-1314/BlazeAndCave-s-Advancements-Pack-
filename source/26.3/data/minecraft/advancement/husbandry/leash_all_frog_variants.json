@@ -1,0 +1,82 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:lead"
+    },
+    "title": {
+      "text": "呱呱队出动"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用拴绳拴住所有种类的青蛙"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "minecraft:husbandry/tadpole_in_a_bucket",
+  "rewards": {
+    "function": "bacap_rewards:animal/when_the_squad_hops_into_town"
+  },
+  "criteria": {
+    "minecraft:temperate": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:lead"
+          ]
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:frog",
+            "components": {
+              "minecraft:frog/variant": "minecraft:temperate"
+            }
+          }
+        }
+      }
+    },
+    "minecraft:warm": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:lead"
+          ]
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:frog",
+            "components": {
+              "minecraft:frog/variant": "minecraft:warm"
+            }
+          }
+        }
+      }
+    },
+    "minecraft:cold": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:lead"
+          ]
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:frog",
+            "components": {
+              "minecraft:frog/variant": "minecraft:cold"
+            }
+          }
+        }
+      }
+    }
+  }
+}

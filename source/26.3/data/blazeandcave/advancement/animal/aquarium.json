@@ -1,0 +1,74 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:salmon_bucket"
+    },
+    "title": {
+      "text": "水族馆"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "捕捉所有四种鱼然后在一个水族箱中将其释放"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "minecraft:husbandry/tactical_fishing",
+  "rewards": {
+    "function": "bacap_rewards:animal/aquarium"
+  },
+  "criteria": {
+    "cod_bucket": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:cod_bucket"
+            ]
+          }
+        }
+      }
+    },
+    "salmon_bucket": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:salmon_bucket"
+            ]
+          }
+        }
+      }
+    },
+    "pufferfish_bucket": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:pufferfish_bucket"
+            ]
+          }
+        }
+      }
+    },
+    "tropical_fish_bucket": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:match_tool",
+          "predicate": {
+            "items": [
+              "minecraft:tropical_fish_bucket"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

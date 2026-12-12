@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:nether_wart"
+    },
+    "title": {
+      "text": "酿造的基本要素"
+    },
+    "description": {
+      "text": "从下界要塞收获一些下界疣"
+    }
+  },
+  "parent": "minecraft:nether/obtain_blaze_rod",
+  "rewards": {
+    "function": "bc_rewards:nether/basis_of_brewing"
+  },
+  "criteria": {
+    "nether_wart": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:nether_wart"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

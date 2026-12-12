@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:ice_crystal"
+    },
+    "title": {
+      "text": "冰川人"
+    },
+    "description": {
+      "color": "green",
+      "text": "从冰洞收集冰晶"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/good_for_your_bones",
+  "rewards": {
+    "function": "bacap_rewards:mining/glaciator"
+  },
+  "criteria": {
+    "ice_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ice_crystal"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lapis_block",
+      "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",lvl:1}]}"
+    },
+    "title": {
+      "text": "刷经验"
+    },
+    "description": {
+      "text": "达到300级"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/overlevelling",
+  "rewards": {
+    "function": "bc_rewards:statistics/xp_grinder"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "level": {
+              "min": 300
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:tipped_arrow",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:leaping"
+        }
+      }
+    },
+    "title": {
+      "text": "正义"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "用单支十字弓箭杀死每种类型的灾厄者"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:adventure/superhero_of_the_village",
+  "rewards": {
+    "function": "bc_rewards:adventure/justice"
+  },
+  "criteria": {
+    "arbalistic": {
+      "trigger": "minecraft:killed_by_crossbow",
+      "conditions": {
+        "victims": [
+          {
+            "type": "minecraft:pillager"
+          },
+          {
+            "type": "minecraft:vindicator"
+          },
+          {
+            "type": "minecraft:evoker"
+          },
+          {
+            "type": "minecraft:ravager"
+          },
+          {
+            "type": "minecraft:witch"
+          }
+        ]
+      }
+    }
+  }
+}

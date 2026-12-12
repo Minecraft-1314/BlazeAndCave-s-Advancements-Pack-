@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_boots"
+    },
+    "title": {
+      "text": "我喜欢步行和玩Minecraft"
+    },
+    "description": {
+      "text": "步行1000公里"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/who_needs_cars",
+  "rewards": {
+    "function": "bc_rewards:statistics/i_enjoy_long_walks_and_playing_minecraft"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:walk_one_cm",
+                "value": {
+                  "min": 100000000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

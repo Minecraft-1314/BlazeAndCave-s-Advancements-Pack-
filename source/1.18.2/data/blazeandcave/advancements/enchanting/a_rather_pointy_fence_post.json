@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_fence",
+      "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",lvl:1}]}"
+    },
+    "title": {
+      "text": "相当尖锐的木头栅栏"
+    },
+    "description": {
+      "text": "给一把木剑附上锋利V，虽说这不是最好的武器，但总能让某些人感到很烦"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:enchanting/newtons_flaming_laser_sword",
+  "rewards": {
+    "function": "bc_rewards:enchanting/a_rather_pointy_fence_post"
+  },
+  "criteria": {
+    "rather_pointy_fence_post": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:wooden_sword"
+            ],
+            "enchantments": [
+              {
+                "enchantment": "minecraft:sharpness",
+                "levels": 5
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

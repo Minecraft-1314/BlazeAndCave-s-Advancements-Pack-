@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:torchflower"
+    },
+    "title": {
+      "text": "播种往事"
+    },
+    "description": {
+      "color": "green",
+      "text": "种植任意嗅探兽种子"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/feed_snifflet",
+  "rewards": {
+    "function": "bc_rewards:adventure/planting_the_past"
+  },
+  "criteria": {
+    "pitcher_pod": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:pitcher_crop",
+                  "minecraft:torchflower_crop"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

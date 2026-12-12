@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:soul_soil"
+    },
+    "title": {
+      "text": "搞快点"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "从堡垒或与猪灵交易中获得灵魂疾行魔咒"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/fiery",
+  "rewards": {
+    "function": "bc_rewards:enchanting/gotta_go_fast"
+  },
+  "criteria": {
+    "soul_speed_boots": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "enchantments": [
+                {
+                  "enchantment": "minecraft:soul_speed"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "soul_speed_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "stored_enchantments": [
+                {
+                  "enchantment": "minecraft:soul_speed"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "soul_speed_boots",
+      "soul_speed_book"
+    ]
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:beetroot_seeds"
+    },
+    "title": {
+      "text": "喋喋不休"
+    },
+    "description": {
+      "color": "green",
+      "text": "用种子驯服鹦鹉。警告：禁止使用曲奇！"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/the_mighty_jungle",
+  "rewards": {
+    "function": "bacap_rewards:biomes/chatterbox"
+  },
+  "criteria": {
+    "tamed_animal": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "entity_type": "minecraft:parrot"
+        }
+      }
+    }
+  }
+}

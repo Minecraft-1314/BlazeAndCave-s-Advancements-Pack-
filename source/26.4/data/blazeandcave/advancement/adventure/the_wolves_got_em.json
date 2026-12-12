@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:campfire"
+    },
+    "title": {
+      "text": "狼群抓住了他们"
+    },
+    "description": {
+      "color": "green",
+      "text": "寻找废弃营地"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:adventure/root",
+  "rewards": {
+    "function": "bacap_rewards:adventure/the_wolves_got_em"
+  },
+  "criteria": {
+    "abandoned_camp": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "#minecraft:abandoned_camp"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:type_specific/player": {
+                    "gamemode": [
+                      "spectator"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

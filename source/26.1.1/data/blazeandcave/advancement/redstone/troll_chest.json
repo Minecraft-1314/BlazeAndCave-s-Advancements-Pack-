@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:trapped_chest"
+    },
+    "title": {
+      "text": "恶作剧箱子"
+    },
+    "description": {
+      "color": "green",
+      "text": "激活一个陷阱箱，很适合用来愚弄你的朋友们"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:redstone/tripping_over",
+  "rewards": {
+    "function": "bacap_rewards:redstone/troll_chest"
+  },
+  "criteria": {
+    "trapped_chest": {
+      "trigger": "minecraft:default_block_use",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:trapped_chest"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

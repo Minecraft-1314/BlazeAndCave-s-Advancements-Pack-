@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:strider_spawn_egg"
+    },
+    "title": {
+      "text": "哟，这船着火了！"
+    },
+    "description": {
+      "text": "用炽足兽骑乘10千米"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/who_needs_boats",
+  "rewards": {
+    "function": "bc_rewards:statistics/this_ride_is_lit_yo"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:strider_one_cm",
+                "value": {
+                  "min": 1000000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:barrel"
+    },
+    "title": {
+      "text": "圆桶骑士"
+    },
+    "description": {
+      "text": "合成并放置一个木桶。绝对不是用来骑的！"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:building/its_a_sign",
+  "rewards": {
+    "function": "bc_rewards:building/barrel_rider"
+  },
+  "criteria": {
+    "barrel": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:barrel"
+      }
+    }
+  }
+}

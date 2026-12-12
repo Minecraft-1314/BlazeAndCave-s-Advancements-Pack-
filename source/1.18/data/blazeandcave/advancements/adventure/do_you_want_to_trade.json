@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_planks"
+    },
+    "title": {
+      "text": "走过路过不要错过!"
+    },
+    "description": {
+      "text": "找到村庄"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "minecraft:adventure/root",
+  "rewards": {
+    "function": "bc_rewards:adventure/do_you_want_to_trade"
+  },
+  "criteria": {
+    "village": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "village",
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

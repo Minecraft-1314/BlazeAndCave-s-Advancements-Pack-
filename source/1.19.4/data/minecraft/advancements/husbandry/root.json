@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:beef"
+    },
+    "title": {
+      "text": "动物"
+    },
+    "description": {
+      "color": "green",
+      "text": "世界无处没有朋友与美食"
+    },
+    "background": "minecraft:textures/block/green_concrete_powder.png",
+    "show_toast": false,
+    "announce_to_chat": "false"
+  },
+  "rewards": {
+    "function": "bc_rewards:animal/root"
+  },
+  "criteria": {
+    "consumed_item": {
+      "trigger": "minecraft:consume_item"
+    }
+  }
+}

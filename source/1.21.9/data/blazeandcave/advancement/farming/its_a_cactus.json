@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:green_dye"
+    },
+    "title": {
+      "text": "这是？仙人掌！"
+    },
+    "description": {
+      "color": "green",
+      "text": "在沙漠中破坏一个仙人掌"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/care_for_the_environment",
+  "rewards": {
+    "function": "bacap_rewards:farming/its_a_cactus"
+  },
+  "criteria": {
+    "cactus": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cactus"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

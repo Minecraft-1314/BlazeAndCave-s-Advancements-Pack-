@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:jack_o_lantern"
+    },
+    "title": {
+      "text": "万圣节！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用南瓜灯照亮一片区域！"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/torched",
+  "rewards": {
+    "function": "bc_rewards:building/halloween"
+  },
+  "criteria": {
+    "jack_o_lantern": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:jack_o_lantern"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

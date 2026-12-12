@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:ancient_debris"
+    },
+    "title": {
+      "text": "下界合金挖矿人"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖掘一组下界残骸"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/diamonds_are_not_forever",
+  "rewards": {
+    "function": "bc_rewards:nether/netherite_miner"
+  },
+  "criteria": {
+    "ancient_debris": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ancient_debris"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:hoglin_spawn_egg"
+    },
+    "title": {
+      "text": "疣猪兽我们走！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "打一下被幼年猪灵所骑乘的幼年疣猪兽"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/whole_hog",
+  "rewards": {
+    "function": "bacap_rewards:nether/giddy_up"
+  },
+  "criteria": {
+    "piglin_jockey": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "entity_type": "hoglin",
+          "flags": {
+            "is_baby": true
+          },
+          "passenger": {
+            "entity_type": "minecraft:piglin",
+            "flags": {
+              "is_baby": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

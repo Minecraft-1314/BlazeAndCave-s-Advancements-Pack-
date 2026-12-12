@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:brown_concrete_powder"
+    },
+    "title": {
+      "text": "来一杯热可可"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在热气腾腾的下界内种一些可可豆"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:farming/me_love_cookie",
+  "rewards": {
+    "function": "bc_rewards:farming/hot_chocolate"
+  },
+  "criteria": {
+    "cocoa": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:cocoa"
+                ]
+              },
+              "dimension": "minecraft:the_nether"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

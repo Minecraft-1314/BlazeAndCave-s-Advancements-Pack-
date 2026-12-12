@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:powder_snow_bucket"
+    },
+    "title": {
+      "text": "弹药已满"
+    },
+    "description": {
+      "color": "green",
+      "text": "用铁桶装起一些细雪"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/this_snow_is_snowier",
+  "rewards": {
+    "function": "bacap_rewards:biomes/powder_full"
+  },
+  "criteria": {
+    "powder_snow_bucket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:powder_snow_bucket"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

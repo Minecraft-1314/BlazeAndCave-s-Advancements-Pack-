@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:gilded_blackstone"
+    },
+    "title": {
+      "text": "人赃俱获"
+    },
+    "description": {
+      "text": "在堡垒遗迹中挖一些镶金黑石"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:nether/loot_bastion",
+  "rewards": {
+    "function": "bc_rewards:nether/gilty"
+  },
+  "criteria": {
+    "gilded_blackstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:gilded_blackstone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

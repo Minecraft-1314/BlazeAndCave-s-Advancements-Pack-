@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:pillager_spawn_egg"
+    },
+    "title": {
+      "text": "化敌为友"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "和没有弩的掠夺者交朋友"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/riot_shield",
+  "rewards": {
+    "function": "bc_rewards:adventure/redemption_arc"
+  },
+  "criteria": {
+    "redemption_arc": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

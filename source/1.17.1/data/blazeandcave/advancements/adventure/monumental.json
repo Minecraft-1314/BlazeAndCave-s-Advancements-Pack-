@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:prismarine"
+    },
+    "title": {
+      "text": "神殿"
+    },
+    "description": {
+      "text": "找到海底神殿"
+    }
+  },
+  "parent": "blazeandcave:adventure/treasure_map",
+  "rewards": {
+    "function": "bc_rewards:adventure/monumental"
+  },
+  "criteria": {
+    "monument": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "monument"
+      }
+    }
+  }
+}

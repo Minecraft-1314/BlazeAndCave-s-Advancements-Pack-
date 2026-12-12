@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bedrock"
+    },
+    "title": {
+      "text": "岩石地基"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖掘至世界底部"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/tuff_stuff",
+  "rewards": {
+    "function": "bc_rewards:mining/rock_bottom"
+  },
+  "criteria": {
+    "bedrock_level": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "position": {
+          "y": {
+            "max": 5.5
+          }
+        },
+        "dimension": "minecraft:overworld"
+      }
+    }
+  }
+}

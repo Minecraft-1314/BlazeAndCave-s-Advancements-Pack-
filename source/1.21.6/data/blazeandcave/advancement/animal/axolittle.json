@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:axolotl_spawn_egg"
+    },
+    "title": {
+      "text": "对于美西螈来说这是个小事"
+    },
+    "description": {
+      "color": "green",
+      "text": "用热带鱼将两只美西螈繁殖在一起"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/kill_axolotl_target",
+  "rewards": {
+    "function": "bacap_rewards:animal/axolittle"
+  },
+  "criteria": {
+    "axolotl": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:axolotl"
+        },
+        "partner": {
+          "type": "minecraft:axolotl"
+        }
+      }
+    }
+  }
+}

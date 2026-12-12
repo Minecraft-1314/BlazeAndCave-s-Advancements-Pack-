@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:stone_sword"
+    },
+    "title": {
+      "text": "武器"
+    },
+    "description": {
+      "color": "#CCCCCC",
+      "text": "选择武器开始战斗！"
+    },
+    "background": "minecraft:textures/block/smithing_table_top.png",
+    "show_toast": false,
+    "announce_to_chat": "false"
+  },
+  "rewards": {
+    "function": "bc_rewards:weaponry/root"
+  },
+  "criteria": {
+    "sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:swords"
+          }
+        ]
+      }
+    }
+  }
+}

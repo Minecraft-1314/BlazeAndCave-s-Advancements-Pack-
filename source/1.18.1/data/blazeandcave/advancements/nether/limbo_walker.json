@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bedrock"
+    },
+    "title": {
+      "text": "下界边境步行者"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "到达下界的屋顶之上"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/im_in_lava_with_you",
+  "rewards": {
+    "function": "bc_rewards:nether/limbo_walker"
+  },
+  "criteria": {
+    "world_height": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "dimension": "the_nether",
+        "position": {
+          "y": {
+            "min": 128
+          }
+        },
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

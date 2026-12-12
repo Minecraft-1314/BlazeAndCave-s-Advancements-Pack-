@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:armadillo_spawn_egg"
+    },
+    "title": {
+      "text": "打地鼠"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "使用附有风爆魔咒的重锤，连续击打八只犰狳而不接触地面"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:enchanting/mace_windu",
+  "rewards": {
+    "function": "bc_rewards:enchanting/whack_a_mole"
+  },
+  "criteria": {
+    "whack_a_mole": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

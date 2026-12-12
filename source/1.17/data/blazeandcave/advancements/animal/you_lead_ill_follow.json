@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:brown_carpet"
+    },
+    "title": {
+      "text": "你领头，我紧随其后"
+    },
+    "description": {
+      "text": "为羊驼系上栓绳以成立羊驼商队"
+    }
+  },
+  "parent": "blazeandcave:animal/beeloons",
+  "rewards": {
+    "function": "bc_rewards:animal/you_lead_ill_follow"
+  },
+  "criteria": {
+    "lead": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:lead"
+          ]
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "#blazeandcave:llamas"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

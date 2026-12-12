@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:black_stained_glass"
+    },
+    "title": {
+      "text": "我一定会回来的"
+    },
+    "description": {
+      "text": "将你的弓命名为“Terminator”(终结者)"
+    }
+  },
+  "parent": "blazeandcave:enchanting/this_name_sounds_cooler",
+  "rewards": {
+    "function": "bc_rewards:enchanting/ill_be_back"
+  },
+  "criteria": {
+    "terminator": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bow"
+            ],
+            "nbt": "{display:{Name:\"{\\\"text\\\":\\\"Terminator\\\"}\"}}"
+          }
+        ]
+      }
+    }
+  }
+}

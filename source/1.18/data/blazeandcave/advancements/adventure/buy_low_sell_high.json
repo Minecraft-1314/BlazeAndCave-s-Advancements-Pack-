@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:emerald"
+    },
+    "title": {
+      "text": "低买高卖"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在拥有村庄英雄的效果下，与村民进行交易"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "minecraft:adventure/hero_of_the_village",
+  "rewards": {
+    "function": "bc_rewards:adventure/buy_low_sell_high"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "villager"
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "effects": {
+                "minecraft:hero_of_the_village": {
+                  "amplifier": {
+                    "min": 0
+                  },
+                  "duration": {
+                    "min": 1
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

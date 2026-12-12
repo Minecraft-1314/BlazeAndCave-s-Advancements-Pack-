@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:polished_blackstone_bricks"
+    },
+    "title": {
+      "text": "光辉岁月"
+    },
+    "description": {
+      "text": "一路杀到堡垒遗迹"
+    }
+  },
+  "parent": "blazeandcave:nether/cultural_misunderstandings",
+  "rewards": {
+    "function": "bc_rewards:nether/those_were_the_days"
+  },
+  "criteria": {
+    "bastion_remnant": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "bastion_remnant"
+      }
+    }
+  }
+}

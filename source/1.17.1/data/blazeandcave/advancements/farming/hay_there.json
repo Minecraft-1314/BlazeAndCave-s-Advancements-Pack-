@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:hay_block"
+    },
+    "title": {
+      "text": "麦块！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "合成一组干草捆"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:farming/the_lie",
+  "rewards": {
+    "function": "bc_rewards:farming/hay_there"
+  },
+  "criteria": {
+    "hay_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:hay_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

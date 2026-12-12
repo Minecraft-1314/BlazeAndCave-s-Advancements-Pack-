@@ -1,0 +1,7 @@
+{
+	"criteria": {
+		"jockey_jamboree": {
+			"trigger": "minecraft:impossible"
+		}
+	}
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:apple"
+    },
+    "title": {
+      "text": "烂苹果！"
+    },
+    "description": {
+      "text": "磕一个苹果"
+    }
+  },
+  "parent": "blazeandcave:farming/care_for_the_environment",
+  "rewards": {
+    "function": "bc_rewards:farming/bapple"
+  },
+  "criteria": {
+    "apple": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:apple"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:gunpowder"
+    },
+    "title": {
+      "text": "卑鄙小人！"
+    },
+    "description": {
+      "text": "杀死一只苦力怕"
+    }
+  },
+  "parent": "minecraft:adventure/kill_a_mob",
+  "rewards": {
+    "function": "bc_rewards:monsters/what_a_creep"
+  },
+  "criteria": {
+    "creeper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "creeper"
+        }
+      }
+    }
+  }
+}

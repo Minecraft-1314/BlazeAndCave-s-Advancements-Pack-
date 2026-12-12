@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:creeper_head"
+    },
+    "title": {
+      "text": "可“怕”的头颅"
+    },
+    "description": {
+      "text": "利用闪电苦力怕炸死苦力怕来获得苦力怕的头"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/creeper_killer",
+  "rewards": {
+    "function": "bc_rewards:monsters/creepy_heads"
+  },
+  "criteria": {
+    "creeper_head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:creeper_head"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

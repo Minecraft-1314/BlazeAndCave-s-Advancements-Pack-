@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:moss_carpet"
+    },
+    "title": {
+      "text": "苔藓制造者"
+    },
+    "description": {
+      "text": "在苔藓上使用骨粉，将其美妙的繁茂感铺满坚硬的石头上"
+    }
+  },
+  "parent": "blazeandcave:mining/filthy_lich",
+  "rewards": {
+    "function": "bc_rewards:mining/moss_maker"
+  },
+  "criteria": {
+    "bone_meal": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "block": {
+            "blocks": [
+              "minecraft:moss_block"
+            ]
+          }
+        },
+        "item": {
+          "items": [
+            "minecraft:bone_meal"
+          ]
+        }
+      }
+    }
+  }
+}

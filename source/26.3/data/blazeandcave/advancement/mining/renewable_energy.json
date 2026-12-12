@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:charcoal"
+    },
+    "title": {
+      "text": "可再生能源"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用木炭熔炼木头来获得更多的木炭"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/hot_topic",
+  "rewards": {
+    "function": "bacap_rewards:mining/renewable_energy"
+  },
+  "criteria": {
+    "charcoal": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipes": "minecraft:charcoal"
+      }
+    }
+  }
+}

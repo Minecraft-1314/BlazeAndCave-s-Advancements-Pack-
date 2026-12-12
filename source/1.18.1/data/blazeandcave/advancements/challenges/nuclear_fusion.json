@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:trident"
+    },
+    "title": {
+      "text": "核聚变"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "用闪电同时攻击每一种可以变异的生物"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/root",
+  "rewards": {
+    "function": "bc_rewards:challenges/nuclear_fusion"
+  },
+  "criteria": {
+    "struck_villager": {
+      "trigger": "minecraft:channeled_lightning",
+      "conditions": {
+        "victims": [
+          {
+            "type": "minecraft:villager"
+          },
+          {
+            "type": "minecraft:pig"
+          },
+          {
+            "type": "minecraft:creeper"
+          },
+          {
+            "type": "minecraft:mooshroom"
+          }
+        ]
+      }
+    }
+  }
+}

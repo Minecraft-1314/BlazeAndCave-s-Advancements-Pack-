@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:seagrass"
+    },
+    "title": {
+      "text": "偷猎者"
+    },
+    "description": {
+      "color": "green",
+      "text": "为了龟壳杀死海龟来明白它们死的时候其实不掉龟壳"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/root",
+  "rewards": {
+    "function": "bacap_rewards:animal/poacher"
+  },
+  "criteria": {
+    "turtle": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "entity_type": "turtle"
+        }
+      }
+    }
+  }
+}

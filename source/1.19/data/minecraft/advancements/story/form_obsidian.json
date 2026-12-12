@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:obsidian"
+    },
+    "title": {
+      "text": "冰桶挑战"
+    },
+    "description": {
+      "text": "用水与熔岩接触形成并挖掘一块黑曜石"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:story/lava_bucket",
+  "rewards": {
+    "function": "bc_rewards:mining/ice_bucket_challenge"
+  },
+  "criteria": {
+    "obsidian": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:obsidian"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

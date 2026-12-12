@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:zombie_head"
+    },
+    "title": {
+      "text": "怪物"
+    },
+    "description": {
+      "color": "green",
+      "text": "与这个世界的怪物战斗"
+    },
+    "background": "minecraft:textures/block/mossy_cobblestone.png",
+    "show_toast": false,
+    "announce_to_chat": "false"
+  },
+  "rewards": {
+    "function": "bc_rewards:monsters/root"
+  },
+  "criteria": {
+    "sword": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:swords"
+          }
+        ]
+      }
+    }
+  }
+}

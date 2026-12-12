@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:item_frame"
+    },
+    "title": {
+      "text": "救命，我被养了！"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成物品展示框来展示你的物品"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/its_a_sign",
+  "rewards": {
+    "function": "bacap_rewards:building/help_ive_been_framed"
+  },
+  "criteria": {
+    "item_frame": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:item_frame"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

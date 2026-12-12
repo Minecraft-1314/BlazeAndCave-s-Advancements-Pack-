@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:white_wool"
+    },
+    "title": {
+      "text": "毛茸茸"
+    },
+    "description": {
+      "color": "green",
+      "text": "杀死一只羊来获得羊毛"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/root",
+  "rewards": {
+    "function": "bc_rewards:animal/wooly"
+  },
+  "criteria": {
+    "sheep": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "sheep"
+        }
+      }
+    }
+  }
+}

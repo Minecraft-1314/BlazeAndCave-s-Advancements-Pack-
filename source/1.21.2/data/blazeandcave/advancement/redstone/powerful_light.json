@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:redstone_torch"
+    },
+    "title": {
+      "text": "耀眼的光"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成并放置一个红石火把"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:redstone/root",
+  "rewards": {
+    "function": "bc_rewards:redstone/powerful_light"
+  },
+  "criteria": {
+    "redstone_torch": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:redstone_torch",
+                  "minecraft:redstone_wall_torch"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

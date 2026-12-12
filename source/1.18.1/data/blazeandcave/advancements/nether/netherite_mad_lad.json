@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_block"
+    },
+    "title": {
+      "text": "下界合金疯子"
+    },
+    "description": {
+      "color": "light_purple",
+      "text": "成为一个绝对的疯子，收集足够多的远古残骸来制作一组下界合金块（顺便说一下，这是个隐藏进度，不是进度传奇所要求的...）"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge",
+    "hidden": "true"
+  },
+  "parent": "blazeandcave:nether/master_netherite_miner",
+  "rewards": {
+    "function": "bc_rewards:nether/netherite_mad_lad"
+  },
+  "criteria": {
+    "netherite_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

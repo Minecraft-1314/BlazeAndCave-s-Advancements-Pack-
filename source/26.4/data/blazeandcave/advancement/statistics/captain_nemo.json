@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_nautilus_armor"
+    },
+    "title": {
+      "text": "尼摩船长"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "骑乘鹦鹉螺行进5公里"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:statistics/shell_testing",
+  "rewards": {
+    "function": "bacap_rewards:statistics/captain_nemo"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "stats": [
+                {
+                  "type": "minecraft:custom",
+                  "stat": "minecraft:nautilus_one_cm",
+                  "value": {
+                    "min": 500000
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

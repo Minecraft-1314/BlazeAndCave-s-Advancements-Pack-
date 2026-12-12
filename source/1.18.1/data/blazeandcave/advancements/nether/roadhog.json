@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:porkchop"
+    },
+    "title": {
+      "text": "莽撞的疣猪兽"
+    },
+    "description": {
+      "text": "猎杀一只疣猪兽以获取食物"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:nether/what_a_fungi",
+  "rewards": {
+    "function": "bc_rewards:nether/roadhog"
+  },
+  "criteria": {
+    "hoglin": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "hoglin"
+        }
+      }
+    }
+  }
+}

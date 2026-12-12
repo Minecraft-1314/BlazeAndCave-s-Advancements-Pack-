@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:clock"
+    },
+    "title": {
+      "text": "消耗时间"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "玩100天"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:statistics/the_first_night",
+  "rewards": {
+    "function": "bc_rewards:statistics/passing_the_time"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

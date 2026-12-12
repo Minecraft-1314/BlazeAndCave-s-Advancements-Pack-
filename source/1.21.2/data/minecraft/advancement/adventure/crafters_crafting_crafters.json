@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:crafting_table"
+    },
+    "title": {
+      "text": "合成器合成合成器"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "靠近一个正在合成合成器的合成器"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:redstone/craftception",
+  "rewards": {
+    "function": "bc_rewards:redstone/crafters_crafting_crafters"
+  },
+  "criteria": {
+    "crafter_crafted_crafter": {
+      "trigger": "minecraft:crafter_recipe_crafted",
+      "conditions": {
+        "recipe_id": "minecraft:crafter"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dried_kelp_block"
+    },
+    "title": {
+      "text": "海洋生物燃料技术"
+    },
+    "description": {
+      "text": "合成干海带块来作为优质的燃料资源"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:farming/kelp_me",
+  "rewards": {
+    "function": "bc_rewards:farming/aquatic_biofuel"
+  },
+  "criteria": {
+    "dried_kelp_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dried_kelp_block"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

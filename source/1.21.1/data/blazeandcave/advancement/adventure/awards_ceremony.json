@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_block"
+    },
+    "title": {
+      "text": "颁奖典礼"
+    },
+    "description": {
+      "color": "light_purple",
+      "text": "让悦灵向您赠送你完成其中一项进度所获得的奖杯"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge",
+    "hidden": true
+  },
+  "parent": "minecraft:husbandry/allay_deliver_cake_to_note_block",
+  "rewards": {
+    "function": "bc_rewards:adventure/awards_ceremony"
+  },
+  "criteria": {
+    "spruce_sapling": {
+      "trigger": "minecraft:thrown_item_picked_up_by_player",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:allay"
+            }
+          }
+        ],
+        "item": {
+          "custom_data": {
+            "Trophy": 1
+          }
+        }
+      }
+    }
+  }
+}

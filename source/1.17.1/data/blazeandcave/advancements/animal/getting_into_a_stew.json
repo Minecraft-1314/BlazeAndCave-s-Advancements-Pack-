@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:rabbit_stew"
+    },
+    "title": {
+      "text": "快到碗里来"
+    },
+    "description": {
+      "text": "制作并食用兔肉煲"
+    }
+  },
+  "parent": "blazeandcave:animal/lucky_charm",
+  "rewards": {
+    "function": "bc_rewards:animal/getting_into_a_stew"
+  },
+  "criteria": {
+    "rabbit_stew": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:rabbit_stew"
+          ]
+        }
+      }
+    }
+  }
+}

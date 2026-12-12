@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:string"
+    },
+    "title": {
+      "text": "直截了当"
+    },
+    "description": {
+      "color": "green",
+      "text": "近距离射击生物"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:adventure/shoot_arrow",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/point_blank"
+  },
+  "criteria": {
+    "point_blank": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": true
+              }
+            ],
+            "direct_entity": {
+              "entity_type": "#blazeandcave:arrows"
+            }
+          }
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "distance": {
+              "absolute": {
+                "max": 2
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:tripwire_hook"
+    },
+    "title": {
+      "text": "绊倒"
+    },
+    "description": {
+      "text": "在两个绊线钩之间放置一条线，并触发它"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:redstone/under_pressure",
+  "rewards": {
+    "function": "bc_rewards:redstone/tripping_over"
+  },
+  "criteria": {
+    "tripwire_hook": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:tripwire",
+        "state": {
+          "attached": "true",
+          "powered": "true"
+        }
+      }
+    }
+  }
+}

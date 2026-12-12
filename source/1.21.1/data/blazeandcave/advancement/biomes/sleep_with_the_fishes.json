@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:drowned_spawn_egg"
+    },
+    "title": {
+      "text": "与鱼共舞"
+    },
+    "description": {
+      "color": "dark_purple",
+      "extra": [
+        {
+          "text": "\n\n"
+        },
+        {
+          "italic": true,
+          "color": "dark_gray",
+          "text": "要查看进度，请运行："
+        },
+        {
+          "color": "gray",
+          "text": "\n/trigger bac_timers"
+        }
+      ],
+      "text": "在水下度过一天"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:biomes/free_diver",
+  "rewards": {
+    "function": "bc_rewards:biomes/sleep_with_the_fishes"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

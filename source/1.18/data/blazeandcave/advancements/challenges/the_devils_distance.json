@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:soul_soil"
+    },
+    "title": {
+      "text": "我与恶魔的距离"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "使用下界在主世界旅行 666 公里"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/im_in_space",
+  "rewards": {
+    "function": "bc_rewards:challenges/the_devils_distance"
+  },
+  "criteria": {
+    "travelled": {
+      "trigger": "minecraft:nether_travel",
+      "conditions": {
+        "distance": {
+          "horizontal": {
+            "min": 666000
+          }
+        }
+      }
+    }
+  }
+}

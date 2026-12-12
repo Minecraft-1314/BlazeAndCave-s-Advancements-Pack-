@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:shears"
+    },
+    "title": {
+      "text": "揭开面纱"
+    },
+    "description": {
+      "text": "剪掉雪傀儡的南瓜头来窥视他们呆萌的脸"
+    }
+  },
+  "parent": "blazeandcave:farming/olaf",
+  "rewards": {
+    "function": "bc_rewards:farming/unmasked"
+  },
+  "criteria": {
+    "shears": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:shears"
+          ]
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:snow_golem"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

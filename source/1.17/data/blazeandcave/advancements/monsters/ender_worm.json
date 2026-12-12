@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:purple_dye"
+    },
+    "title": {
+      "text": "末影风暴"
+    },
+    "description": {
+      "text": "防止末影螨蜕变成熟"
+    }
+  },
+  "parent": "blazeandcave:monsters/the_ender_of_ender",
+  "rewards": {
+    "function": "bc_rewards:monsters/ender_worm"
+  },
+  "criteria": {
+    "endermite": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "endermite"
+        }
+      }
+    }
+  }
+}

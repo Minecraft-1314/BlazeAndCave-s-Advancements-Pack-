@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:gold_block"
+    },
+    "title": {
+      "text": "猪灵的好朋友"
+    },
+    "description": {
+      "text": "在你的地狱冒险中总共给予 Piglins 500 金币"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:nether/when_piglins_fly",
+  "rewards": {
+    "function": "bc_rewards:nether/a_piglins_best_friend"
+  },
+  "criteria": {
+    "a_piglins_best_friend": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

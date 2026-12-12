@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_button"
+    },
+    "title": {
+      "text": "一触即发"
+    },
+    "description": {
+      "color": "green",
+      "text": "放置并按下一个按钮"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:redstone/root",
+  "rewards": {
+    "function": "bc_rewards:redstone/click"
+  },
+  "criteria": {
+    "oak_button": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "block": {
+            "tag": "minecraft:buttons"
+          }
+        }
+      }
+    }
+  }
+}

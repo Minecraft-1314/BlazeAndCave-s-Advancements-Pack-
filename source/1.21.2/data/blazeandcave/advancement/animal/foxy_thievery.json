@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "text": "狐狸小偷"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "让狐狸咬着不死图腾"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/blackberry_market",
+  "rewards": {
+    "function": "bc_rewards:animal/foxy_thievery"
+  },
+  "criteria": {
+    "totem_of_undying": {
+      "trigger": "minecraft:thrown_item_picked_up_by_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:totem_of_undying"
+          ]
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:fox"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

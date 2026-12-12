@@ -1,0 +1,66 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:shield",
+      "components": {
+        "base_color": "white",
+        "banner_patterns": [
+          {
+            "color": "red",
+            "pattern": "minecraft:rhombus"
+          },
+          {
+            "color": "white",
+            "pattern": "minecraft:circle"
+          },
+          {
+            "color": "blue",
+            "pattern": "minecraft:flower"
+          },
+          {
+            "color": "red",
+            "pattern": "minecraft:curly_border"
+          }
+        ]
+      }
+    },
+    "title": {
+      "text": "美国队长"
+    },
+    "description": {
+      "color": "dark_purple",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "text": "大问题是：你能整天这样做吗？"
+        },
+        {
+          "text": "\n\n"
+        },
+        {
+          "italic": true,
+          "color": "dark_gray",
+          "text": "要查看进度，请运行："
+        },
+        {
+          "color": "gray",
+          "text": "\n/trigger bac_timers"
+        }
+      ],
+      "text": "在两块粉雪中完全冻结很长一段时间。"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "minecraft:adventure/walk_on_powder_snow_with_leather_boots",
+  "rewards": {
+    "function": "bacap_rewards:biomes/captain_america"
+  },
+  "criteria": {
+    "captain_america": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

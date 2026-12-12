@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:anvil"
+    },
+    "title": {
+      "text": "组织向导"
+    },
+    "description": {
+      "color": "green",
+      "text": "用铁砧给一只潜影盒命名为“Blocks”(方块),然后你就可以装方块了"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:end/portable_storage",
+  "rewards": {
+    "function": "bc_rewards:end/organizational_wizard"
+  },
+  "criteria": {
+    "shulker_box": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:shulker_boxes",
+            "nbt": "{display:{Name:\"{\\\"text\\\":\\\"Blocks\\\"}\"}}"
+          }
+        ]
+      }
+    }
+  }
+}

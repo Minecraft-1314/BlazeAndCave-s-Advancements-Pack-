@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:acacia_sapling"
+    },
+    "title": {
+      "text": "一菜一汤"
+    },
+    "description": {
+      "text": "用骨粉将树苗催生成一棵大树"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:farming/natural_fertiliser",
+  "rewards": {
+    "function": "bc_rewards:farming/one_course_meal"
+  },
+  "criteria": {
+    "bone_meal": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "block": {
+            "tag": "minecraft:logs_that_burn"
+          }
+        },
+        "item": {
+          "items": [
+            "minecraft:bone_meal"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:sugar"
+    },
+    "title": {
+      "text": "兴奋剂"
+    },
+    "description": {
+      "color": "green",
+      "text": "酿造一瓶迅捷药水来在运动项目上作弊"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:potion/root",
+  "rewards": {
+    "function": "bacap_rewards:potion/performance_enhancing_drugs"
+  },
+  "criteria": {
+    "swiftness": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": {
+          "potions": "minecraft:swiftness"
+        }
+      }
+    },
+    "long_swiftness": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": {
+          "potions": "minecraft:long_swiftness"
+        }
+      }
+    },
+    "strong_swiftness": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": {
+          "potions": "minecraft:strong_swiftness"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "swiftness",
+      "long_swiftness",
+      "strong_swiftness"
+    ]
+  ]
+}

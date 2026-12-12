@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:loom"
+    },
+    "title": {
+      "text": "专业"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "和一个大师级村民交易"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/traveller",
+  "rewards": {
+    "function": "bc_rewards:adventure/professional"
+  },
+  "criteria": {
+    "master": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "nbt": "{VillagerData:{level:5}}"
+        }
+      }
+    }
+  }
+}

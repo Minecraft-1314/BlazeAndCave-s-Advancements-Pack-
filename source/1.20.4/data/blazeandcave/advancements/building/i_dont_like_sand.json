@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sand"
+    },
+    "title": {
+      "text": "我不喜欢沙子"
+    },
+    "description": {
+      "color": "green",
+      "text": "沙子又粗糙又有刺激性，还会弄得到处都是"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/root",
+  "rewards": {
+    "function": "bc_rewards:building/i_dont_like_sand"
+  },
+  "criteria": {
+    "sand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sand",
+              "minecraft:red_sand"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:beef"
+    },
+    "title": {
+      "text": "满腹"
+    },
+    "description": {
+      "color": "green",
+      "text": "将你的饥饿条和饱和度充满"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/root",
+  "rewards": {
+    "function": "bc_rewards:farming/full_stomach"
+  },
+  "criteria": {
+    "ten_withers": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

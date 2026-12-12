@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dragon_breath"
+    },
+    "title": {
+      "text": "你需要来点薄荷糖"
+    },
+    "description": {
+      "text": "用玻璃瓶收集一些龙息"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:potion/root",
+  "rewards": {
+    "function": "bc_rewards:potion/you_need_a_mint"
+  },
+  "criteria": {
+    "dragon_breath": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dragon_breath"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

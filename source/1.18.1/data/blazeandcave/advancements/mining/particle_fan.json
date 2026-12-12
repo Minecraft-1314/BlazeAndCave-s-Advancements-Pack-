@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:spore_blossom"
+    },
+    "title": {
+      "text": "颗粒风扇"
+    },
+    "description": {
+      "text": "获得一个孢子花"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:mining/a_shiny_treat",
+  "rewards": {
+    "function": "bc_rewards:mining/particle_fan"
+  },
+  "criteria": {
+    "spore_blossom": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:spore_blossom"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

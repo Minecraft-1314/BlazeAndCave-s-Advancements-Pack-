@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:shears"
+    },
+    "title": {
+      "text": "华丽一剪"
+    },
+    "description": {
+      "color": "green",
+      "text": "用剪刀从狼身上移除狼铠"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/repair_wolf_armor",
+  "rewards": {
+    "function": "bacap_rewards:animal/shear_brilliance"
+  },
+  "criteria": {
+    "remove_wolf_armor": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:wolf"
+          }
+        },
+        "item": {
+          "items": "minecraft:shears"
+        }
+      }
+    }
+  }
+}

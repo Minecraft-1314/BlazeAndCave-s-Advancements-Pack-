@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:firework_rocket"
+    },
+    "title": {
+      "text": "喂，休斯顿指挥中心？我们遇到紧急状况了"
+    },
+    "description": {
+      "text": "飞上云霄"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:end/sky_high",
+  "rewards": {
+    "function": "bc_rewards:end/uh_houston_we_have_a_problem"
+  },
+  "criteria": {
+    "world_height": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "position": {
+          "y": {
+            "min": 1000
+          }
+        }
+      }
+    }
+  }
+}

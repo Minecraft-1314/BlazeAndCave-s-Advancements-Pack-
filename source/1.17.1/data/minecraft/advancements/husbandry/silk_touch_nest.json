@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bee_nest"
+    },
+    "title": {
+      "text": "举巢搬迁"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用精准采集移动住着3只蜜蜂的蜂巢"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/hive_mind",
+  "rewards": {
+    "function": "bc_rewards:animal/total_beelocation"
+  },
+  "criteria": {
+    "silk_touch_nest": {
+      "trigger": "minecraft:bee_nest_destroyed",
+      "conditions": {
+        "blocks": [
+          "minecraft:bee_nest"
+        ],
+        "num_bees_inside": 3,
+        "item": {
+          "enchantments": [
+            {
+              "enchantment": "minecraft:silk_touch",
+              "levels": {
+                "min": 1
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

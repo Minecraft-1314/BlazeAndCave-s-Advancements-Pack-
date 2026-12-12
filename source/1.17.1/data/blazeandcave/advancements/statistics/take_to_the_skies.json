@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:phantom_membrane"
+    },
+    "title": {
+      "text": "上天了"
+    },
+    "description": {
+      "text": "使用鞘翅飞行10公里"
+    }
+  },
+  "parent": "blazeandcave:statistics/root",
+  "rewards": {
+    "function": "bc_rewards:statistics/take_to_the_skies"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:aviate_one_cm",
+                "value": {
+                  "min": 1000000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

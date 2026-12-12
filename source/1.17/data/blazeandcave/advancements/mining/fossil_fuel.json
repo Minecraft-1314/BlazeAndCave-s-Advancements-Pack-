@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:coal"
+    },
+    "title": {
+      "text": "化石燃料"
+    },
+    "description": {
+      "text": "煤炭！就像在死去的恐龙里面的"
+    }
+  },
+  "parent": "minecraft:story/upgrade_tools",
+  "rewards": {
+    "function": "bc_rewards:mining/fossil_fuel"
+  },
+  "criteria": {
+    "coal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:coal"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

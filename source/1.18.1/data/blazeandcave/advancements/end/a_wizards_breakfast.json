@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:popped_chorus_fruit"
+    },
+    "title": {
+      "text": "向导的早餐"
+    },
+    "description": {
+      "text": "一次吃一组紫颂果"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:end/purpurfect",
+  "rewards": {
+    "function": "bc_rewards:end/a_wizards_breakfast"
+  },
+  "criteria": {
+    "event_horizon": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:white_dye"
+    },
+    "title": {
+      "text": "山羊什么的都给我滚出去！"
+    },
+    "description": {
+      "text": "宰杀一只山羊"
+    }
+  },
+  "parent": "blazeandcave:animal/have_a_shearful_day",
+  "rewards": {
+    "function": "bc_rewards:animal/goat_out_of_here"
+  },
+  "criteria": {
+    "goat": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "goat"
+        }
+      }
+    }
+  }
+}

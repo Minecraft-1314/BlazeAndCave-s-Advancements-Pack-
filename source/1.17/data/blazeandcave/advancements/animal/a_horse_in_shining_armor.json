@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_horse_armor"
+    },
+    "title": {
+      "text": "明光铮亮"
+    },
+    "description": {
+      "text": "找到钻石马铠"
+    }
+  },
+  "parent": "blazeandcave:animal/foal_play",
+  "rewards": {
+    "function": "bc_rewards:animal/a_horse_in_shining_armor"
+  },
+  "criteria": {
+    "diamond_horse_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:diamond_horse_armor"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

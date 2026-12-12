@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:note_block"
+    },
+    "title": {
+      "text": "生日快乐歌"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "让悦灵向音符盒投掷一块蛋糕"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/and_make_it_double",
+  "rewards": {
+    "function": "bc_rewards:adventure/birthday_song"
+  },
+  "criteria": {
+    "allay_deliver_cake_to_note_block": {
+      "trigger": "minecraft:allay_drop_item_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "minecraft:cake"
+              ]
+            }
+          },
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:note_block"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

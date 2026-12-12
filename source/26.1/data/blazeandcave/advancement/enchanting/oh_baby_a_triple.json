@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:tipped_arrow",
+      "components": {
+        "minecraft:potion_contents": "harming"
+      }
+    },
+    "title": {
+      "text": "哦，宝贝儿！三连击！"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "用多重射击弩在至少30格外的距离同时击杀三个生物。"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "minecraft:adventure/arbalistic",
+  "rewards": {
+    "function": "bacap_rewards:enchanting/oh_baby_a_triple"
+  },
+  "criteria": {
+    "oh_baby_a_triple": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

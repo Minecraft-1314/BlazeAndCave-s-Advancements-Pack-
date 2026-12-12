@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stick",
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "text": "除你武器！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用木棍打一个生物"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/root",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/expelliarmus"
+  },
+  "criteria": {
+    "stick": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:stick"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

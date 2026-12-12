@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cat_spawn_egg"
+    },
+    "title": {
+      "text": "如果猫只会长成小猫咪"
+    },
+    "description": {
+      "color": "green",
+      "text": "繁殖两只猫来获得一只小猫咪"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/crazy_cat_lady",
+  "rewards": {
+    "function": "bacap_rewards:adventure/if_only_cats_grew_into_kittens"
+  },
+  "criteria": {
+    "cat": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:cat"
+          }
+        },
+        "partner": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:cat"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:emerald"
+    },
+    "title": {
+      "text": "黑莓市场"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用一些甜浆果换取狐狸嘴叼着的绿宝石"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/snow_fox_64",
+  "rewards": {
+    "function": "bc_rewards:animal/blackberry_market"
+  },
+  "criteria": {
+    "blackberry_market": {
+      "trigger": "minecraft:thrown_item_picked_up_by_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:sweet_berries"
+          ]
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:fox",
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:emerald"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

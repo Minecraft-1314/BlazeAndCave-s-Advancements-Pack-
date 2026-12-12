@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "text": "无敌"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "在你的背包里放满不死图腾"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/the_world_is_ending",
+  "rewards": {
+    "function": "bc_rewards:challenges/immortal"
+  },
+  "criteria": {
+    "totem_inventory": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

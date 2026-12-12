@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:ocelot_spawn_egg"
+    },
+    "title": {
+      "text": "辛巴"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "繁殖一只豹猫"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/lion_hunter",
+  "rewards": {
+    "function": "bacap_rewards:biomes/simba"
+  },
+  "criteria": {
+    "ocelot": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:ocelot"
+        },
+        "partner": {
+          "type": "minecraft:ocelot"
+        }
+      }
+    }
+  }
+}

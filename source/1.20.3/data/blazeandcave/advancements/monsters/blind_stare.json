@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:spyglass"
+    },
+    "title": {
+      "text": "如果你看不到我，那我也看不到你"
+    },
+    "description": {
+      "color": "green",
+      "text": "透过望远镜观察监守者"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:monsters/now_thats_a_lot_of_damage",
+  "rewards": {
+    "function": "bc_rewards:monsters/blind_stare"
+  },
+  "criteria": {
+    "spyglass_at_warden": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "looking_at": {
+                  "type": "minecraft:warden"
+                }
+              }
+            },
+            "entity": "this"
+          }
+        ],
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lingering_potion",
+      "nbt": "{Potion:\"minecraft:harming\"}"
+    },
+    "title": {
+      "text": "毒气！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用滞留型药水击杀一只生物"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:potion/noxious_fumes",
+  "rewards": {
+    "function": "bc_rewards:potion/gas"
+  },
+  "criteria": {
+    "kill_magic": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "is_magic": "true",
+          "direct_entity": {
+            "type": "minecraft:area_effect_cloud"
+          }
+        }
+      }
+    }
+  }
+}

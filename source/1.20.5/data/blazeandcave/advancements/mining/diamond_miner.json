@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:deepslate_diamond_ore"
+    },
+    "title": {
+      "text": "钻石矿工"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖掘一组钻石，祝你好运！"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/diamond_clad",
+  "rewards": {
+    "function": "bc_rewards:mining/diamond_miner"
+  },
+  "criteria": {
+    "diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:diamond"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

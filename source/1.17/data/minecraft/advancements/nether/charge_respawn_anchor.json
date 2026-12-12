@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:glowstone"
+    },
+    "title": {
+      "text": "锚没有九条命"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "为重生锚充满能量"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/anchorman",
+  "rewards": {
+    "function": "bc_rewards:nether/not_quite_nine_lives"
+  },
+  "criteria": {
+    "charge_respawn_anchor": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "block": {
+            "blocks": [
+              "minecraft:respawn_anchor"
+            ],
+            "state": {
+              "charges": "4"
+            }
+          }
+        },
+        "item": {
+          "items": [
+            "minecraft:glowstone"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "charge_respawn_anchor"
+    ]
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:ice_ball"
+    },
+    "title": {
+      "text": "冰球来袭！"
+    },
+    "description": {
+      "color": "green",
+      "text": "向某物扔冰球"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/snowball_fight",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/ice_ball_coming_up"
+  },
+  "criteria": {
+    "ice_ball": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": true
+              }
+            ],
+            "direct_entity": {
+              "entity_type": "minecraft:ice_ball"
+            }
+          }
+        }
+      }
+    }
+  }
+}

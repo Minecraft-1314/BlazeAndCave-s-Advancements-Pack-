@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:blue_dye"
+    },
+    "title": {
+      "text": "客商"
+    },
+    "description": {
+      "text": "与流浪商人交易"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "minecraft:adventure/root",
+  "rewards": {
+    "function": "bc_rewards:adventure/travelling_merchant"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "wandering_trader"
+        }
+      }
+    }
+  }
+}

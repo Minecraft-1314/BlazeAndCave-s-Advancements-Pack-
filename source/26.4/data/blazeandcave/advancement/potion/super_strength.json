@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:blaze_powder"
+    },
+    "title": {
+      "text": "力大无穷"
+    },
+    "description": {
+      "color": "green",
+      "text": "酿造一瓶力量药水来在举重中作弊"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:potion/performance_enhancing_drugs",
+  "rewards": {
+    "function": "bacap_rewards:potion/super_strength"
+  },
+  "criteria": {
+    "strength": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": {
+          "potions": "minecraft:strength"
+        }
+      }
+    },
+    "long_strength": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": {
+          "potions": "minecraft:long_strength"
+        }
+      }
+    },
+    "strong_strength": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": {
+          "potions": "minecraft:strong_strength"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "strength",
+      "long_strength",
+      "strong_strength"
+    ]
+  ]
+}

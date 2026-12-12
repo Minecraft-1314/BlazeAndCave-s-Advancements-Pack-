@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stone_pressure_plate"
+    },
+    "title": {
+      "text": "高压态势"
+    },
+    "description": {
+      "color": "green",
+      "text": "站在压力板上"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:redstone/leveraging_synergy",
+  "rewards": {
+    "function": "bacap_rewards:redstone/under_pressure"
+  },
+  "criteria": {
+    "pressure_plate": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "blocks": "#minecraft:pressure_plates",
+        "state": {
+          "powered": "true"
+        }
+      }
+    }
+  }
+}

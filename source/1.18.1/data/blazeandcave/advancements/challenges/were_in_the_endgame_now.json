@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:end_stone"
+    },
+    "title": {
+      "text": "终局之战"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "在末地中建造一个村庄并且在这里防御一次袭击"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/root",
+  "rewards": {
+    "function": "bc_rewards:challenges/were_in_the_endgame_now"
+  },
+  "criteria": {
+    "start_raid_end": {
+      "trigger": "minecraft:voluntary_exile",
+      "conditions": {
+        "dimension": "the_end"
+      }
+    },
+    "defend_raid_end": {
+      "trigger": "minecraft:hero_of_the_village",
+      "conditions": {
+        "dimension": "the_end"
+      }
+    }
+  }
+}

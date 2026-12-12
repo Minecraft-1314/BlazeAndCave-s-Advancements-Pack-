@@ -1,0 +1,65 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:shield",
+      "components": {
+        "minecraft:base_color": "purple",
+        "minecraft:banner_patterns": [
+          {
+            "color": "magenta",
+            "pattern": "minecraft:gradient"
+          },
+          {
+            "color": "black",
+            "pattern": "minecraft:curly_border"
+          },
+          {
+            "color": "purple",
+            "pattern": "minecraft:stripe_right"
+          },
+          {
+            "color": "black",
+            "pattern": "minecraft:flower"
+          },
+          {
+            "color": "black",
+            "pattern": "minecraft:stripe_middle"
+          },
+          {
+            "color": "purple",
+            "pattern": "minecraft:triangle_top"
+          },
+          {
+            "color": "black",
+            "pattern": "minecraft:mojang"
+          }
+        ]
+      }
+    },
+    "title": {
+      "text": "龙之盾"
+    },
+    "description": {
+      "color": "green",
+      "text": "尝试阻挡末影龙的攻击"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:end/root",
+  "rewards": {
+    "function": "bc_rewards:end/dragon_shield"
+  },
+  "criteria": {
+    "deflected_dragon": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "blocked": true,
+          "source_entity": {
+            "type": "ender_dragon"
+          }
+        }
+      }
+    }
+  }
+}

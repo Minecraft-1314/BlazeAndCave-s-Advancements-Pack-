@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cookie"
+    },
+    "title": {
+      "text": "找到一个好朋友"
+    },
+    "description": {
+      "color": "green",
+      "text": "让悦灵向你投掷物品"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:adventure/allayance",
+  "rewards": {
+    "function": "bc_rewards:adventure/youve_got_a_friend_in_me"
+  },
+  "criteria": {
+    "allay_deliver_item_to_player": {
+      "trigger": "minecraft:thrown_item_picked_up_by_player",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:allay"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

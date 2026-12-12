@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bedrock"
+    },
+    "title": {
+      "text": "坚如磐石"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在一个物品上获得经验修补魔咒"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/heavy_metal",
+  "rewards": {
+    "function": "bc_rewards:enchanting/unbreakable"
+  },
+  "criteria": {
+    "mending": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "enchantments": [
+              {
+                "enchantment": "minecraft:mending"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

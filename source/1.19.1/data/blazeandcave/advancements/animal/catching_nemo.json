@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:tropical_fish"
+    },
+    "title": {
+      "text": "抓住尼莫"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "捕捉一只热带鱼"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/salmonella_poisoning",
+  "rewards": {
+    "function": "bc_rewards:animal/catching_nemo"
+  },
+  "criteria": {
+    "tropical_fish": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:tropical_fish"
+          ]
+        }
+      }
+    }
+  }
+}

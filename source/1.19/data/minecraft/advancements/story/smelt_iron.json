@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_ingot"
+    },
+    "title": {
+      "text": "来硬的"
+    },
+    "description": {
+      "text": "冶炼出一块铁锭"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:mining/renewable_energy",
+  "rewards": {
+    "function": "bc_rewards:mining/acquire_hardware"
+  },
+  "criteria": {
+    "iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:iron_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

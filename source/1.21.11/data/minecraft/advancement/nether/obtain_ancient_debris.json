@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:ancient_debris"
+    },
+    "title": {
+      "text": "深藏不露"
+    },
+    "description": {
+      "color": "green",
+      "text": "从熔岩海洋深处挖掘出远古残骸"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:nether/the_descent",
+  "rewards": {
+    "function": "bacap_rewards:nether/nether_say_die"
+  },
+  "criteria": {
+    "ancient_debris": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ancient_debris"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

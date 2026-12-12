@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:pointed_dripstone"
+    },
+    "title": {
+      "text": "这才是重点！"
+    },
+    "description": {
+      "text": "在溶洞中获取滴水石锥"
+    }
+  },
+  "parent": "blazeandcave:mining/filthy_lich",
+  "rewards": {
+    "function": "bc_rewards:mining/thats_the_point"
+  },
+  "criteria": {
+    "pointed_dripstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:pointed_dripstone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:rabbit_spawn_egg"
+    },
+    "title": {
+      "text": "从前有个树洞，里面住着一只兔子"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一整组生兔肉和兔子皮"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/getting_into_a_stew",
+  "rewards": {
+    "function": "bc_rewards:animal/in_a_hole_there_lived_a_rabbit"
+  },
+  "criteria": {
+    "rabbit": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:rabbit"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    },
+    "rabbit_hide": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:rabbit_hide"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

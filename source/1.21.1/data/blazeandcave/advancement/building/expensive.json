@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:sea_lantern"
+    },
+    "title": {
+      "text": "奢华！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用海晶灯照亮一片区域"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/electric",
+  "rewards": {
+    "function": "bc_rewards:building/expensive"
+  },
+  "criteria": {
+    "sea_lantern": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:sea_lantern"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

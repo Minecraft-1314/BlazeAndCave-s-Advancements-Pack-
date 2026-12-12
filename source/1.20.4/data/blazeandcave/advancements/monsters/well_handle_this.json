@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherrack"
+    },
+    "title": {
+      "text": "交给我吧"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "将一只幻翼引诱至下界并将其击杀"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "minecraft:adventure/two_birds_one_arrow",
+  "rewards": {
+    "function": "bc_rewards:monsters/well_handle_this"
+  },
+  "criteria": {
+    "nether": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:phantom",
+          "location": {
+            "dimension": "the_nether"
+          }
+        }
+      }
+    }
+  }
+}

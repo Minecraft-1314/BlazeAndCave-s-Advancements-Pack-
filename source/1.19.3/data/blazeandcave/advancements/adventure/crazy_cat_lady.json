@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:salmon"
+    },
+    "title": {
+      "text": "爱猫老太太"
+    },
+    "description": {
+      "color": "green",
+      "text": "驯服一只在村庄的流浪猫"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:adventure/trade",
+  "rewards": {
+    "function": "bc_rewards:adventure/crazy_cat_lady"
+  },
+  "criteria": {
+    "tamed_animal": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:cat"
+        }
+      }
+    }
+  }
+}

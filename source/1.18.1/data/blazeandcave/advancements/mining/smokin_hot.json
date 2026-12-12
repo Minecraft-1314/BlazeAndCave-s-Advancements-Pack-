@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:smoker"
+    },
+    "title": {
+      "text": "火热到冒烟"
+    },
+    "description": {
+      "text": "用一些原木将你的熔炉升级为烟熏炉"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:mining/renewable_energy",
+  "rewards": {
+    "function": "bc_rewards:mining/smokin_hot"
+  },
+  "criteria": {
+    "smoker": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:smoker"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

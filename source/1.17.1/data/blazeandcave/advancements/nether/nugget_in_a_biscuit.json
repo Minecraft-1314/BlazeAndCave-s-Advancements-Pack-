@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:nether_gold_ore"
+    },
+    "title": {
+      "text": "金粒曲奇饼"
+    },
+    "description": {
+      "text": "从下界合金矿中挖掘一些金粒"
+    }
+  },
+  "parent": "minecraft:nether/root",
+  "rewards": {
+    "function": "bc_rewards:nether/nugget_in_a_biscuit"
+  },
+  "criteria": {
+    "mine_nether_gold_ore": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "stats": [
+              {
+                "type": "minecraft:mined",
+                "stat": "minecraft:nether_gold_ore",
+                "value": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

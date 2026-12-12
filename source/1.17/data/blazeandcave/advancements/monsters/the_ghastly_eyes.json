@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "title": {
+      "text": "惨白的双眼"
+    },
+    "description": {
+      "text": "杀死一只隐形的蜘蛛"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/spider_skeleton",
+  "rewards": {
+    "function": "bc_rewards:monsters/the_ghastly_eyes"
+  },
+  "criteria": {
+    "invisible_spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "#blazeandcave:spiders",
+          "effects": {
+            "minecraft:invisibility": {}
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stone"
+    },
+    "title": {
+      "text": "挖掘技术哪家强"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "累计破坏10000块石头"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/chestful_of_cobblestone",
+  "rewards": {
+    "function": "bc_rewards:mining/bulldozer"
+  },
+  "criteria": {
+    "mine_nether_gold_ore": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "stats": [
+              {
+                "type": "minecraft:mined",
+                "stat": "minecraft:stone",
+                "value": {
+                  "min": 10000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

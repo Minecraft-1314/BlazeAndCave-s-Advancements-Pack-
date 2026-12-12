@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:blue_banner"
+    },
+    "title": {
+      "text": "永不迷路!"
+    },
+    "description": {
+      "color": "green",
+      "text": "用鼠标右键在地图上标记旗帜"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/mapmakers_table",
+  "rewards": {
+    "function": "bc_rewards:adventure/im_not_lost_anymore"
+  },
+  "criteria": {
+    "map": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "tag": "minecraft:banners"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "minecraft:filled_map"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

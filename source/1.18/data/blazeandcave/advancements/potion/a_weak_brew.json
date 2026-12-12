@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fermented_spider_eye"
+    },
+    "title": {
+      "text": "索然无味的“佳”酿"
+    },
+    "description": {
+      "text": "酿造一瓶虚弱药水"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:potion/super_strength",
+  "rewards": {
+    "function": "bc_rewards:potion/a_weak_brew"
+  },
+  "criteria": {
+    "weakness": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": "minecraft:weakness"
+      }
+    },
+    "long_weakness": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": "minecraft:long_weakness"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "weakness",
+      "long_weakness"
+    ]
+  ]
+}

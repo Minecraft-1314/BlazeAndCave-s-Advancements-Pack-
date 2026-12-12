@@ -1,0 +1,97 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "text": "你还是去休息吧"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "击败每一种袭击中的灾厄村民"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/its_so_beast_like",
+  "rewards": {
+    "function": "bacap_rewards:adventure/feeling_ill"
+  },
+  "criteria": {
+    "vindicator": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "vindicator",
+            "minecraft:type_specific/raider": {
+              "has_raid": true
+            }
+          }
+        }
+      }
+    },
+    "pillager": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "pillager",
+            "minecraft:type_specific/raider": {
+              "has_raid": true
+            }
+          }
+        }
+      }
+    },
+    "ravager": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "ravager",
+            "minecraft:type_specific/raider": {
+              "has_raid": true
+            }
+          }
+        }
+      }
+    },
+    "witch": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "witch",
+            "minecraft:type_specific/raider": {
+              "has_raid": true
+            }
+          }
+        }
+      }
+    },
+    "evoker": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "evoker",
+            "minecraft:type_specific/raider": {
+              "has_raid": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

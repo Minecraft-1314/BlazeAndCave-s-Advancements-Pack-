@@ -1,0 +1,71 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:lava_bucket"
+    },
+    "title": {
+      "text": "我对你的爱火热如熔岩"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在熔岩中造成伤害，你和目标都要在熔岩中"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/nugget_in_a_biscuit",
+  "rewards": {
+    "function": "bacap_rewards:nether/im_in_lava_with_you"
+  },
+  "criteria": {
+    "hit_in_lava": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "distance": {
+                  "absolute": {
+                    "min": 0.1
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "fluid": {
+                    "fluids": [
+                      "minecraft:lava",
+                      "minecraft:flowing_lava"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "fluid": {
+                "fluids": [
+                  "minecraft:lava",
+                  "minecraft:flowing_lava"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:trident"
+    },
+    "title": {
+      "text": "哞菇科学家"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "让闪电劈中哞菇看看会发生什么"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:animal/milkshroom",
+  "rewards": {
+    "function": "bc_rewards:animal/mushroom_scientist"
+  },
+  "criteria": {
+    "struck_villager": {
+      "trigger": "minecraft:channeled_lightning",
+      "conditions": {
+        "victims": [
+          {
+            "type": "minecraft:mooshroom"
+          }
+        ]
+      }
+    }
+  }
+}

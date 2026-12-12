@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:frogspawn"
+    },
+    "title": {
+      "text": "青蛙家族"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用黏液球培育两只青蛙"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/root",
+  "rewards": {
+    "function": "bc_rewards:animal/frog_family"
+  },
+  "criteria": {
+    "frog": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:frog"
+        },
+        "partner": {
+          "type": "minecraft:frog"
+        }
+      }
+    }
+  }
+}

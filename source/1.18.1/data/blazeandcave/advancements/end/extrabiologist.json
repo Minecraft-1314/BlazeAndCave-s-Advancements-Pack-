@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:chorus_flower"
+    },
+    "title": {
+      "text": "外星植物学家"
+    },
+    "description": {
+      "text": "在主世界种植一棵紫颂花以进行进一步的研究"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:end/getting_chorus",
+  "rewards": {
+    "function": "bc_rewards:end/extrabiologist"
+  },
+  "criteria": {
+    "chorus_flower": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:chorus_flower",
+        "location": {
+          "dimension": "overworld"
+        }
+      }
+    }
+  }
+}

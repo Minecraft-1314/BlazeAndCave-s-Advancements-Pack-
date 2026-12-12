@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "title": {
+      "text": "既定的爆炸"
+    },
+    "description": {
+      "color": "green",
+      "text": "用打火石点燃一支苦力怕"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:monsters/blast_shield",
+  "rewards": {
+    "function": "bc_rewards:monsters/controlled_detonation"
+  },
+  "criteria": {
+    "controlled_detonation": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "tag": "minecraft:creeper_igniters"
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:creeper"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

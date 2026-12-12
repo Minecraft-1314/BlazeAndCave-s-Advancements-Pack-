@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:grass_block"
+    },
+    "title": {
+      "text": "BlazeandCave 的进步"
+    },
+    "description": {
+      "text": "为您的 Minecraft 世界带来大量全新进步！"
+    },
+    "background": "minecraft:textures/block/dirt.png",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "rewards": {
+    "function": "bc_rewards:bacap/root"
+  },
+  "criteria": {
+    "location": {
+      "trigger": "minecraft:location"
+    }
+  }
+}

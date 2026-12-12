@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cod"
+    },
+    "title": {
+      "text": "寿司"
+    },
+    "description": {
+      "text": "食用生鱼"
+    }
+  },
+  "parent": "blazeandcave:animal/delicious_fish",
+  "rewards": {
+    "function": "bc_rewards:animal/sushi"
+  },
+  "criteria": {
+    "cod": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cod"
+          ]
+        }
+      }
+    }
+  }
+}

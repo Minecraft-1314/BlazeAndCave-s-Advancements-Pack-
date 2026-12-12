@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:copper_helmet"
+    },
+    "title": {
+      "text": "铜傀儡霸主"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "穿着全套铜甲，周围至少有十个活着的铜傀儡"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/copper_miner",
+  "rewards": {
+    "function": "bacap_rewards:mining/copper_golem_overlord"
+  },
+  "criteria": {
+    "copper_golem_overlord": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

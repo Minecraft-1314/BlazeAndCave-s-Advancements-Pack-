@@ -1,0 +1,53 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:phantom_membrane"
+    },
+    "title": {
+      "text": "真正的轻盈如燕"
+    },
+    "description": {
+      "color": "green",
+      "text": "酿造并饮用一瓶缓降药水"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:potion/the_invisible_player",
+  "rewards": {
+    "function": "bacap_rewards:potion/true_feather_falling"
+  },
+  "criteria": {
+    "slow_falling": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:potion"
+          ],
+          "predicates": {
+            "potion_contents": "minecraft:slow_falling"
+          }
+        }
+      }
+    },
+    "long_slow_falling": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:potion"
+          ],
+          "predicates": {
+            "potion_contents": "minecraft:long_slow_falling"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "slow_falling",
+      "long_slow_falling"
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:target"
+    },
+    "title": {
+      "text": "目标锁定"
+    },
+    "description": {
+      "color": "green",
+      "text": "放置一个用于射箭练习的标靶"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:redstone/dispense_with_this",
+  "rewards": {
+    "function": "bc_rewards:redstone/target_acquired"
+  },
+  "criteria": {
+    "target": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:target"
+      }
+    }
+  }
+}

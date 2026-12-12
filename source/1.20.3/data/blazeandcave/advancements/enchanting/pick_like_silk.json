@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_ore"
+    },
+    "title": {
+      "text": "丝 绸 之 触"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "使用精准采集的镐子获得钻石矿石"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:enchanting/fortunate_son",
+  "rewards": {
+    "function": "bc_rewards:enchanting/pick_like_silk"
+  },
+  "criteria": {
+    "diamond_ore": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:diamond_ore"
+            ]
+          }
+        ]
+      }
+    },
+    "deepslate_diamond_ore": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:deepslate_diamond_ore"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "diamond_ore",
+      "deepslate_diamond_ore"
+    ]
+  ]
+}

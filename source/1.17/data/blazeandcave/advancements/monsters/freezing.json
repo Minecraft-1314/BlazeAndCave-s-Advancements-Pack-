@@ -1,0 +1,60 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:snow_block"
+    },
+    "title": {
+      "text": "滴水成冰"
+    },
+    "description": {
+      "text": "将一只尸壳带到雪原生物群系并将其击杀"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/zombie_slayer",
+  "rewards": {
+    "function": "bc_rewards:monsters/freezing"
+  },
+  "criteria": {
+    "snowy_tundra": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:husk",
+          "location": {
+            "biome": "snowy_tundra"
+          }
+        }
+      }
+    },
+    "snowy_mountains": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:husk",
+          "location": {
+            "biome": "snowy_mountains"
+          }
+        }
+      }
+    },
+    "ice_spikes": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:husk",
+          "location": {
+            "biome": "ice_spikes"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "snowy_tundra",
+      "snowy_mountains",
+      "ice_spikes"
+    ]
+  ]
+}

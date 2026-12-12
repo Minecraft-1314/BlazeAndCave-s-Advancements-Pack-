@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cod"
+    },
+    "title": {
+      "text": "鬃狮猎人"
+    },
+    "description": {
+      "text": "喂食一只豹猫，并试着获取它的信任"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:biomes/tarzan",
+  "rewards": {
+    "function": "bc_rewards:biomes/lion_hunter"
+  },
+  "criteria": {
+    "ocelot": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "tag": "blazeandcave:ocelot_feedable"
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:ocelot"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

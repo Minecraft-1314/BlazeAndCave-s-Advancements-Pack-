@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:lodestone"
+    },
+    "title": {
+      "text": "臣心一片磁针石"
+    },
+    "description": {
+      "color": "green",
+      "text": "用雕纹石砖和铁锭合成一块磁石"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/the_way_to_spawn",
+  "rewards": {
+    "function": "bacap_rewards:mining/get_a_lode_of_this"
+  },
+  "criteria": {
+    "lodestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:lodestone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:arrow"
+    },
+    "title": {
+      "text": "诸葛连弩"
+    },
+    "description": {
+      "text": "向一只生物疯狂射箭"
+    }
+  },
+  "parent": "blazeandcave:weaponry/point_blank",
+  "rewards": {
+    "function": "bc_rewards:weaponry/bow_spammer"
+  },
+  "criteria": {
+    "bow_spammer": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "taken": {
+            "max": 1
+          },
+          "type": {
+            "is_projectile": true,
+            "direct_entity": {
+              "type": "minecraft:arrow"
+            }
+          }
+        }
+      }
+    }
+  }
+}

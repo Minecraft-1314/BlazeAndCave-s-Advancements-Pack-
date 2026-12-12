@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:drowned_spawn_egg"
+    },
+    "title": {
+      "text": "与鱼共舞"
+    },
+    "description": {
+      "text": "在水下度过一天"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:biomes/free_diver",
+  "rewards": {
+    "function": "bc_rewards:biomes/sleep_with_the_fishes"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

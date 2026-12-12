@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:crafter"
+    },
+    "title": {
+      "text": "工作台成精"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成一个合成器"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:redstone/space_dropper",
+  "rewards": {
+    "function": "bacap_rewards:redstone/craftception"
+  },
+  "criteria": {
+    "crafter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:crafter"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

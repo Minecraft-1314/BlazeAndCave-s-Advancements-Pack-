@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wheat"
+    },
+    "title": {
+      "text": "最后一根稻草"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "使用100张稻草床"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:building/strawman_fallacy",
+  "rewards": {
+    "function": "bacap_rewards:building/the_last_straw"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "stats": [
+                {
+                  "type": "minecraft:custom",
+                  "stat": "minecraft:sleep_in_straw_bed",
+                  "value": {
+                    "min": 100
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

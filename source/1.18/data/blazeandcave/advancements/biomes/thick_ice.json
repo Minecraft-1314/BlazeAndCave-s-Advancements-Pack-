@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:blue_ice"
+    },
+    "title": {
+      "text": "厚层冰！"
+    },
+    "description": {
+      "text": "合成或从冰山处获得蓝冰"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:biomes/spike_ice",
+  "rewards": {
+    "function": "bc_rewards:biomes/thick_ice"
+  },
+  "criteria": {
+    "blue_ice": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:blue_ice"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:rooted_dirt"
+    },
+    "title": {
+      "text": "这泥土太土了！"
+    },
+    "description": {
+      "text": "挖掘一些位于杜鹃树底下的缠根泥土以找到繁茂洞穴"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:mining/spelunker",
+  "rewards": {
+    "function": "bc_rewards:mining/this_dirt_is_dirtier"
+  },
+  "criteria": {
+    "rooted_dirt": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:rooted_dirt"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lapis_block"
+    },
+    "title": {
+      "text": "青金石矿工"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖掘足够多的青金石来合成一整组青金石块"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/diam_oh_wait_no",
+  "rewards": {
+    "function": "bc_rewards:mining/lapis_lazuli_miner"
+  },
+  "criteria": {
+    "lapis_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:lapis_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

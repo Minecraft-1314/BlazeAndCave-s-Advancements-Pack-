@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_axe"
+    },
+    "title": {
+      "text": "过度杀戮"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "不使用重锤或矛的蓄力攻击，单次近战攻击造成16颗心的伤害"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:enchanting/overkill",
+  "rewards": {
+    "function": "bacap_rewards:enchanting/over_overkill"
+  },
+  "criteria": {
+    "overkill": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "dealt": {
+            "min": 32,
+            "max": 999
+          },
+          "type": {
+            "tags": [
+              {
+                "id": "#blazeandcave:is_player_hit",
+                "expected": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stone_sword"
+    },
+    "title": {
+      "text": "一个狩猎小目标"
+    },
+    "description": {
+      "color": "green",
+      "text": "击败250只生物"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:technical/you_are_a_big_cheater",
+  "rewards": {
+    "function": "bacap_rewards:statistics/mob_hunter"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "minecraft:type_specific/player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:mob_kills",
+                "value": {
+                  "min": 250
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

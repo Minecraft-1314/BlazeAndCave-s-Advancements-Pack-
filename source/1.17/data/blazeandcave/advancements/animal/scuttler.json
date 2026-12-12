@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:scute"
+    },
+    "title": {
+      "text": "固若金汤"
+    },
+    "description": {
+      "text": "当一只幼龟成长的时候从它身上获得海龟鳞甲"
+    }
+  },
+  "parent": "blazeandcave:animal/hey_look_mom",
+  "rewards": {
+    "function": "bc_rewards:animal/scuttler"
+  },
+  "criteria": {
+    "scute": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:scute"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

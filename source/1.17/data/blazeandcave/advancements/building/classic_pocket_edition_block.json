@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:stonecutter"
+    },
+    "title": {
+      "text": "移动版的经典方块"
+    },
+    "description": {
+      "text": "使用石头和铁锭合成一个切石机"
+    }
+  },
+  "parent": "blazeandcave:building/sharpening_station",
+  "rewards": {
+    "function": "bc_rewards:building/classic_pocket_edition_block"
+  },
+  "criteria": {
+    "stonecutter": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:stonecutter"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

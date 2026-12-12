@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:jukebox"
+    },
+    "title": {
+      "text": "贝多芬"
+    },
+    "description": {
+      "text": "用钻石和木板合成一个唱片机"
+    }
+  },
+  "parent": "blazeandcave:adventure/i_hereby_dub_thee",
+  "rewards": {
+    "function": "bc_rewards:adventure/beethoven"
+  },
+  "criteria": {
+    "jukebox": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:jukebox"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

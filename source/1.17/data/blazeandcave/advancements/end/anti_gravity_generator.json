@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:light_blue_shulker_box"
+    },
+    "title": {
+      "text": "反重力发生器"
+    },
+    "description": {
+      "text": "将一只潜影贝带到主世界并令它给予你漂浮的能力"
+    },
+    "frame": "challenge"
+  },
+  "parent": "minecraft:end/levitate",
+  "rewards": {
+    "function": "bc_rewards:end/anti_gravity_generator"
+  },
+  "criteria": {
+    "shulker_hurt_player": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "minecraft:shulker",
+            "location": {
+              "dimension": "overworld"
+            }
+          }
+        }
+      }
+    }
+  }
+}

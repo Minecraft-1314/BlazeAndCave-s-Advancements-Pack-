@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:firework_star",
+      "components": {
+        "minecraft:firework_explosion": {
+          "shape": "small_ball",
+          "colors": [
+            11743532
+          ]
+        }
+      }
+    },
+    "title": {
+      "text": "我目害了"
+    },
+    "description": {
+      "color": "green",
+      "text": "通过烟花爆炸而杀死一只生物"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/explosive_fire",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/my_eyes"
+  },
+  "criteria": {
+    "firework_rocket_kill": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "direct_entity": {
+            "entity_type": "minecraft:firework_rocket"
+          }
+        }
+      }
+    }
+  }
+}

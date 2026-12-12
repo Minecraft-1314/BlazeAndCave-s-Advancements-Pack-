@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cobweb"
+    },
+    "title": {
+      "text": "蜘蛛侠"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "现在还送骷髅"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:monsters/spider_smasher",
+  "rewards": {
+    "function": "bc_rewards:monsters/spider_skeleton"
+  },
+  "criteria": {
+    "spider": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "spider",
+          "passenger": {
+            "type": "#minecraft:skeletons"
+          }
+        }
+      }
+    },
+    "skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "#minecraft:skeletons",
+          "vehicle": {
+            "type": "spider"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "spider",
+      "skeleton"
+    ]
+  ]
+}

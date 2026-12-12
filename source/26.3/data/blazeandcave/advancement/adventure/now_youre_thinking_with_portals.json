@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:crying_obsidian"
+    },
+    "title": {
+      "text": "思随传送门"
+    },
+    "description": {
+      "color": "green",
+      "text": "在主世界找到废弃传送门"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:adventure/root",
+  "rewards": {
+    "function": "bacap_rewards:adventure/now_youre_thinking_with_portals"
+  },
+  "criteria": {
+    "ruined_portal": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "#minecraft:ruined_portal",
+                  "dimension": "overworld"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:type_specific/player": {
+                    "gamemode": [
+                      "spectator"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

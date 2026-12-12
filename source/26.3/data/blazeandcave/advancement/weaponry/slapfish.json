@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cod"
+    },
+    "title": {
+      "text": "打脸了"
+    },
+    "description": {
+      "color": "green",
+      "text": "就用那条咸鱼，对一只生物进行“鱼”掴吧！"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/expelliarmus",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/slapfish"
+  },
+  "criteria": {
+    "slapfish": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": "#minecraft:fishes"
+                }
+              }
+            },
+            "tags": [
+              {
+                "id": "#blazeandcave:is_player_hit",
+                "expected": true
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

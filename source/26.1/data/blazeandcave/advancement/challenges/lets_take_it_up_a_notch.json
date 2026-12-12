@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanted_golden_apple"
+    },
+    "title": {
+      "text": "把Notch举高高"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "收集64个附魔金苹果"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/root",
+  "rewards": {
+    "function": "bacap_rewards:challenges/lets_take_it_up_a_notch"
+  },
+  "criteria": {
+    "enchanted_golden_apple": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:enchanted_golden_apple"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

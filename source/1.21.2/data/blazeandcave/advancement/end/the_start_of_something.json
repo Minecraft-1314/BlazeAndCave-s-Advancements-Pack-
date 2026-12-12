@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:end_crystal"
+    },
+    "title": {
+      "text": "一元复始"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成你的第一个末地水晶"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:end/dragon_egg",
+  "rewards": {
+    "function": "bc_rewards:end/the_start_of_something"
+  },
+  "criteria": {
+    "end_crystal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:end_crystal"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stone_axe"
+    },
+    "title": {
+      "text": "维京"
+    },
+    "description": {
+      "color": "green",
+      "text": "用斧子攻击一只生物"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/root",
+  "rewards": {
+    "function": "bc_rewards:weaponry/viking"
+  },
+  "criteria": {
+    "axe": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": "#minecraft:axes"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

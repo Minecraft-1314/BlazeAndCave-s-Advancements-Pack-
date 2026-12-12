@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:fishing_rod"
+    },
+    "title": {
+      "text": "火热渔线轮！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用钓鱼竿操纵一只炽足兽"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:nether/what_a_fungi",
+  "rewards": {
+    "function": "bacap_rewards:nether/hot_reels"
+  },
+  "criteria": {
+    "strider": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "entity": {
+          "entity_type": "minecraft:strider"
+        }
+      }
+    }
+  }
+}

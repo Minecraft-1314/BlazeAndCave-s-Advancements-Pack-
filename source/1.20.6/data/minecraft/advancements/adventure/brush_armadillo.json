@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:armadillo_scute"
+    },
+    "title": {
+      "text": "刷洗犰狳"
+    },
+    "description": {
+      "color": "green",
+      "text": "用刷子刷洗犰狳以获得鳞甲"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/puppies_yipe",
+  "rewards": {
+    "function": "bc_rewards:animal/isnt_it_scute"
+  },
+  "criteria": {
+    "brush_armadillo": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:armadillo"
+            }
+          }
+        ],
+        "item": {
+          "items": "minecraft:brush"
+        }
+      }
+    }
+  }
+}

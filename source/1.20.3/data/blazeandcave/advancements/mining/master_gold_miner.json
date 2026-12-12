@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:gold_block"
+    },
+    "title": {
+      "text": "坚韧不拔的金矿工"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "挖掘足够的金来合成一组金块"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/gold_miner",
+  "rewards": {
+    "function": "bc_rewards:mining/master_gold_miner"
+  },
+  "criteria": {
+    "gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:gold_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

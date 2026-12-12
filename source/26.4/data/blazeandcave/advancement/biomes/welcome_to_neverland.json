@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_dandelion"
+    },
+    "title": {
+      "text": "欢迎来到梦幻岛"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用金蒲公英阻止幼年生物成长"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/for_you_my_sweet",
+  "rewards": {
+    "function": "bacap_rewards:biomes/welcome_to_neverland"
+  },
+  "criteria": {
+    "golden_dandelion": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "minecraft:golden_dandelion"
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "flags": {
+              "is_baby": true
+            },
+            "nbt": "{AgeLocked:1b}"
+          }
+        }
+      }
+    }
+  }
+}

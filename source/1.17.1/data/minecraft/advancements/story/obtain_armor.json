@@ -1,0 +1,107 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_chestplate"
+    },
+    "title": {
+      "text": "整装上阵"
+    },
+    "description": {
+      "text": "用铁盔甲来保护你自己"
+    }
+  },
+  "parent": "minecraft:story/iron_tools",
+  "rewards": {
+    "function": "bc_rewards:mining/suit_up"
+  },
+  "criteria": {
+    "iron_helmet": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "head": {
+                  "items": [
+                    "minecraft:iron_helmet"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "iron_chestplate": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "chest": {
+                  "items": [
+                    "minecraft:iron_chestplate"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "iron_leggings": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "legs": {
+                  "items": [
+                    "minecraft:iron_leggings"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "iron_boots": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "equipment": {
+                "feet": {
+                  "items": [
+                    "minecraft:iron_boots"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "iron_helmet",
+      "iron_chestplate",
+      "iron_leggings",
+      "iron_boots"
+    ]
+  ]
+}

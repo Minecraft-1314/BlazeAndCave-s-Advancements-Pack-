@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:chicken"
+    },
+    "title": {
+      "text": "二乘二"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "繁育2500只动物"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/cupid",
+  "rewards": {
+    "function": "bc_rewards:statistics/two_by_two"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:animals_bred",
+                "value": {
+                  "min": 2500
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

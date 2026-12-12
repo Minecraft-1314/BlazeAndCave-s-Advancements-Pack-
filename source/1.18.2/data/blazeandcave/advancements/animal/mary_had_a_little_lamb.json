@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sheep_spawn_egg"
+    },
+    "title": {
+      "text": "玛丽有只小绵羊......"
+    },
+    "description": {
+      "text": "繁殖两只羊来获得一只羊羔"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:animal/feeling_sheepish",
+  "rewards": {
+    "function": "bc_rewards:animal/mary_had_a_little_lamb"
+  },
+  "criteria": {
+    "sheep": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:sheep"
+        },
+        "partner": {
+          "type": "minecraft:sheep"
+        }
+      }
+    }
+  }
+}

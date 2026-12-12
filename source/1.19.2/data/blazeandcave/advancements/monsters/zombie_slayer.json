@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:zombie_spawn_egg"
+    },
+    "title": {
+      "text": "僵尸杀戮者"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一组腐肉"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:monsters/desert_nomad",
+  "rewards": {
+    "function": "bc_rewards:monsters/zombie_slayer"
+  },
+  "criteria": {
+    "rotten_flesh": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:rotten_flesh"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

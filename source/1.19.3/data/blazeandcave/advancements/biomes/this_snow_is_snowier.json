@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:snow_block"
+    },
+    "title": {
+      "text": "这场雪下得更大了"
+    },
+    "description": {
+      "color": "green",
+      "text": "坠落到细雪中"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:biomes/smooth_operator",
+  "rewards": {
+    "function": "bc_rewards:biomes/this_snow_is_snowier"
+  },
+  "criteria": {
+    "enter_water": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:powder_snow"
+      }
+    }
+  }
+}

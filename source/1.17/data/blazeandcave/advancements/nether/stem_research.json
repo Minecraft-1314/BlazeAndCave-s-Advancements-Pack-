@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:crimson_stem"
+    },
+    "title": {
+      "text": "菌柄研究"
+    },
+    "description": {
+      "text": "摧毁下界真菌直到跳出一个菌柄方块"
+    }
+  },
+  "parent": "minecraft:nether/root",
+  "rewards": {
+    "function": "bc_rewards:nether/stem_research"
+  },
+  "criteria": {
+    "nether_stems": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:nether_stems"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:invisibility"
+        }
+      }
+    },
+    "title": {
+      "text": "黑暗深邃交易"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在流浪商人隐形时和他交易"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/travelling_merchant",
+  "rewards": {
+    "function": "bacap_rewards:adventure/shady_deals"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "entity_type": "wandering_trader",
+          "effects": {
+            "minecraft:invisibility": {}
+          }
+        }
+      }
+    }
+  }
+}

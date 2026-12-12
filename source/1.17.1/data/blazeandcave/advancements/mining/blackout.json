@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:tinted_glass"
+    },
+    "title": {
+      "text": "灯火管制"
+    },
+    "description": {
+      "text": "用玻璃和紫水晶碎片合成遮光玻璃并用它来阻挡光线"
+    }
+  },
+  "parent": "blazeandcave:mining/galileo_figaro",
+  "rewards": {
+    "function": "bc_rewards:mining/blackout"
+  },
+  "criteria": {
+    "tinted_glass": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:tinted_glass"
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:quartz_block"
+    },
+    "title": {
+      "text": "石英矿工"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖掘足够的下界石英来合成一组石英块"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:redstone/quirky_quartz",
+  "rewards": {
+    "function": "bc_rewards:redstone/quartz_miner"
+  },
+  "criteria": {
+    "quartz_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:quartz_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

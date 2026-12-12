@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:enchanted_book",
+      "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",lvl:1}]}"
+    },
+    "title": {
+      "text": "升级过度"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "达到100级"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:statistics/level_up",
+  "rewards": {
+    "function": "bc_rewards:statistics/overlevelling"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "level": {
+              "min": 100
+            }
+          }
+        }
+      }
+    }
+  }
+}

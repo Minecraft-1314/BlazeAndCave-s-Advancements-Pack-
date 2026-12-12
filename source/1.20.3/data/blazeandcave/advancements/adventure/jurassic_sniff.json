@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:torchflower_seeds"
+    },
+    "title": {
+      "text": "嗅在侏罗纪"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用火把花种子培育两个嗅探兽"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/truffle_worm",
+  "rewards": {
+    "function": "bc_rewards:adventure/jurassic_sniff"
+  },
+  "criteria": {
+    "sniffer": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:sniffer"
+        },
+        "partner": {
+          "type": "minecraft:sniffer"
+        }
+      }
+    }
+  }
+}

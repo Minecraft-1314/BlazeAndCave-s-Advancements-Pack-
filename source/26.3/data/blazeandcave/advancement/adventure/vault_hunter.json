@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:vault"
+    },
+    "title": {
+      "text": "摸金校尉"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "extra": [
+        {
+          "text": "\n\n"
+        },
+        {
+          "italic": true,
+          "color": "dark_gray",
+          "text": "要查看进度，请运行："
+        },
+        {
+          "color": "gray",
+          "text": "\n/trigger bac_progress"
+        }
+      ],
+      "text": "解锁审判分庭的 25 个金库"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "minecraft:adventure/revaulting",
+  "rewards": {
+    "function": "bacap_rewards:adventure/vault_hunter"
+  },
+  "criteria": {
+    "vault_hunter": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

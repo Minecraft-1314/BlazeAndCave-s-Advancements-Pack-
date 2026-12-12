@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:firework_rocket"
+    },
+    "title": {
+      "text": "我们的目标是星辰大海！"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "探索高度达到10000格高"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/root",
+  "rewards": {
+    "function": "bc_rewards:challenges/ad_astra"
+  },
+  "criteria": {
+    "world_height": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "position": {
+          "y": {
+            "min": 10000
+          }
+        }
+      }
+    }
+  }
+}

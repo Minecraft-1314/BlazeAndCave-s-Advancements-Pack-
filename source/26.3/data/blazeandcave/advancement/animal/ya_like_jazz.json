@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:honeycomb"
+    },
+    "title": {
+      "text": "喜欢爵士乐？"
+    },
+    "description": {
+      "color": "green",
+      "text": "用花繁育两只蜜蜂"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/root",
+  "rewards": {
+    "function": "bacap_rewards:animal/ya_like_jazz"
+  },
+  "criteria": {
+    "bee": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:bee"
+          }
+        },
+        "partner": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:bee"
+          }
+        }
+      }
+    }
+  }
+}

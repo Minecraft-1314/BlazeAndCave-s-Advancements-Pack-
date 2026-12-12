@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:tipped_arrow",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:turtle_master"
+        }
+      }
+    },
+    "title": {
+      "text": "次元穿透"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "被一支经历过所有维度的箭击中"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:end/unending_hell",
+  "rewards": {
+    "function": "bacap_rewards:end/dimension_penetration"
+  },
+  "criteria": {
+    "dimension_penetration": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "minecraft:is_projectile",
+                "expected": true
+              }
+            ],
+            "direct_entity": {
+              "entity_type": [
+                "arrow",
+                "spectral_arrow"
+              ],
+              "entity_tags": {
+                "all_of": [
+                  "dimpen_overworld",
+                  "dimpen_nether",
+                  "dimpen_end"
+                ]
+              }
+            }
+          },
+          "blocked": false
+        }
+      }
+    }
+  }
+}

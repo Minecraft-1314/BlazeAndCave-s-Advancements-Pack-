@@ -1,0 +1,168 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_chestplate"
+    },
+    "title": {
+      "text": "坚不可摧的盔甲"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "获得所有类型的保护魔咒"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/like_a_cat",
+  "rewards": {
+    "function": "bc_rewards:enchanting/armor_for_the_masses"
+  },
+  "criteria": {
+    "protection": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "enchantments": [
+                {
+                  "enchantment": "minecraft:protection"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "fire_protection": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "enchantments": [
+                {
+                  "enchantment": "minecraft:fire_protection"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "blast_protection": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "enchantments": [
+                {
+                  "enchantment": "minecraft:blast_protection"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "projectile_protection": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "enchantments": [
+                {
+                  "enchantment": "minecraft:projectile_protection"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "protection_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "stored_enchantments": [
+                {
+                  "enchantment": "minecraft:protection"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "fire_protection_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "stored_enchantments": [
+                {
+                  "enchantment": "minecraft:fire_protection"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "blast_protection_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "stored_enchantments": [
+                {
+                  "enchantment": "minecraft:blast_protection"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "projectile_protection_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "stored_enchantments": [
+                {
+                  "enchantment": "minecraft:projectile_protection"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "protection",
+      "protection_book"
+    ],
+    [
+      "fire_protection",
+      "fire_protection_book"
+    ],
+    [
+      "blast_protection",
+      "blast_protection_book"
+    ],
+    [
+      "projectile_protection",
+      "projectile_protection_book"
+    ]
+  ]
+}

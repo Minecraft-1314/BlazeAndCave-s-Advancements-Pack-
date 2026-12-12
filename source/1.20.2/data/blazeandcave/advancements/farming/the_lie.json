@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cake"
+    },
+    "title": {
+      "text": "蛋糕是个谎言"
+    },
+    "description": {
+      "color": "green",
+      "text": "小麦、糖、奶和鸡蛋！"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:farming/bake_bread",
+  "rewards": {
+    "function": "bc_rewards:farming/the_lie"
+  },
+  "criteria": {
+    "cake": {
+      "trigger": "minecraft:recipe_crafted",
+      "conditions": {
+        "recipe_id": "minecraft:cake"
+      }
+    }
+  }
+}

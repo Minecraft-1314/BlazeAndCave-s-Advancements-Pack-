@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:pumpkin_seeds"
+    },
+    "title": {
+      "text": "南瓜牧场"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在斑驳的森林中种植 20 颗南瓜种子"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:farming/unmasked",
+  "rewards": {
+    "function": "bacap_rewards:farming/pumpkin_pastures"
+  },
+  "criteria": {
+    "pumpkin_pastures": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

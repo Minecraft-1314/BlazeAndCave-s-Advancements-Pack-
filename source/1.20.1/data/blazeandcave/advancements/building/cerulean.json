@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:soul_torch"
+    },
+    "title": {
+      "text": "蔚蓝！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用灵魂火把与灵魂灯笼照亮一片区域"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/shroom_lightyear",
+  "rewards": {
+    "function": "bc_rewards:building/cerulean"
+  },
+  "criteria": {
+    "soul_torch": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:soul_torch",
+                  "minecraft:soul_wall_torch"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "soul_lantern": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:soul_lantern"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

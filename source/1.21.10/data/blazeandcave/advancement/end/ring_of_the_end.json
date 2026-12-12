@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "text": "终焉之环"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "击败20次末影龙"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:end/what_for",
+  "rewards": {
+    "function": "bacap_rewards:end/ring_of_the_end"
+  },
+  "criteria": {
+    "ring_of_the_end": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "stats": [
+              {
+                "type": "minecraft:killed",
+                "stat": "minecraft:ender_dragon",
+                "value": {
+                  "min": 20
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

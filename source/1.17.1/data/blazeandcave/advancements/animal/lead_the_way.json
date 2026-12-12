@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lead"
+    },
+    "title": {
+      "text": "跟我走!"
+    },
+    "description": {
+      "text": "使用绳子和粘液球制作一条引线，然后将其附加到生物身上"
+    }
+  },
+  "parent": "minecraft:husbandry/root",
+  "rewards": {
+    "function": "bc_rewards:animal/lead_the_way"
+  },
+  "criteria": {
+    "lead": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:lead"
+          ]
+        }
+      }
+    }
+  }
+}

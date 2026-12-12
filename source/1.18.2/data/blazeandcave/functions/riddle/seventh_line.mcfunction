@@ -1,0 +1,1 @@
+tellraw @s {"color":"gray","italic":"true","text":"第七行完成..."}

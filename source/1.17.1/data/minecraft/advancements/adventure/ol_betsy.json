@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:crossbow"
+    },
+    "title": {
+      "text": "扣下悬刃"
+    },
+    "description": {
+      "text": "用弩进行一次射击"
+    }
+  },
+  "parent": "blazeandcave:weaponry/x_bow",
+  "rewards": {
+    "function": "bc_rewards:weaponry/ol_betsy"
+  },
+  "criteria": {
+    "shot_crossbow": {
+      "trigger": "minecraft:shot_crossbow",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:crossbow"
+          ]
+        }
+      }
+    }
+  }
+}

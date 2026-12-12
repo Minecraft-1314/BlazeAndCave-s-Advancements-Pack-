@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:chiseled_sandstone"
+    },
+    "title": {
+      "text": "苦力怕和凋灵"
+    },
+    "description": {
+      "text": "在沙石上雕刻苦力怕和凋灵的图案"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/jailhouse_block",
+  "rewards": {
+    "function": "bc_rewards:building/creepers_and_withers"
+  },
+  "criteria": {
+    "sandstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:chiseled_sandstone"
+            ]
+          }
+        ]
+      }
+    },
+    "red_sandstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:chiseled_red_sandstone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

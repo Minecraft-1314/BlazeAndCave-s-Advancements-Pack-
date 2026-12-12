@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:player_head"
+    },
+    "title": {
+      "text": "矿石，我所欲也"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "在y=32以下的地方连续生存5个游戏日"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/rock_bottom",
+  "rewards": {
+    "function": "bacap_rewards:mining/i_yearned_for_the_mines"
+  },
+  "criteria": {
+    "i_am_steve": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

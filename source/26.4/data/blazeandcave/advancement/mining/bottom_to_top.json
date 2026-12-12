@@ -1,0 +1,445 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diorite"
+    },
+    "title": {
+      "text": "逆世界"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "将每一种洞穴方块放置在世界的最上面"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/spelunker",
+  "rewards": {
+    "function": "bacap_rewards:mining/bottom_to_top"
+  },
+  "criteria": {
+    "stone": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:stone"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "granite": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:granite"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "andesite": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:andesite"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "diorite": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:diorite"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "gravel": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:gravel"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "dirt": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:dirt"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "deepslate": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:deepslate"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "tuff": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:tuff"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "moss_block": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:moss_block"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "moss_carpet": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:moss_carpet"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "clay": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:clay"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "dripstone_block": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:dripstone_block"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "pointed_dripstone": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:pointed_dripstone"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "sculk": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:sculk"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "sulfur": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:sulfur",
+                "minecraft:potent_sulfur"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "cinnabar": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:cinnabar"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "sulfur_spike": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:sulfur_spike"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "calcite": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:calcite"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "packed_ice": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:packed_ice",
+                "minecraft:brittle_ice",
+                "minecraft:ice"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    },
+    "icicle": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:icicle"
+              ]
+            },
+            "dimension": "minecraft:overworld",
+            "position": {
+              "y": {
+                "min": 319
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

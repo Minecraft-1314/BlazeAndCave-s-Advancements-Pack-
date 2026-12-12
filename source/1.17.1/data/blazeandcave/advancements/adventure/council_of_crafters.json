@@ -1,0 +1,76 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:elytra"
+    },
+    "title": {
+      "text": "工匠委员会"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在高度限制下与村民进行交易"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/lilypad_hatter",
+  "rewards": {
+    "function": "bc_rewards:adventure/council_of_crafters"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "villager",
+          "location": {
+            "position": {
+              "y": {
+                "min": 255
+              }
+            },
+            "dimension": "minecraft:overworld"
+          }
+        }
+      }
+    },
+    "trade_nether": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "villager",
+          "location": {
+            "position": {
+              "y": {
+                "min": 255
+              }
+            },
+            "dimension": "minecraft:the_nether"
+          }
+        }
+      }
+    },
+    "trade_end": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "villager",
+          "location": {
+            "position": {
+              "y": {
+                "min": 255
+              }
+            },
+            "dimension": "minecraft:the_end"
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "trade",
+      "trade_nether",
+      "trade_end"
+    ]
+  ]
+}

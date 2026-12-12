@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:trident"
+    },
+    "title": {
+      "text": "“回头客”"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "给你的三叉戟附魔忠诚来把它变成回头客"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/librarian",
+  "rewards": {
+    "function": "bc_rewards:enchanting/boomerang"
+  },
+  "criteria": {
+    "power": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:trident"
+            ],
+            "enchantments": [
+              {
+                "enchantment": "minecraft:loyalty"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

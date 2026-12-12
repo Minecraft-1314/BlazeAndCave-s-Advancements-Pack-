@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_block"
+    },
+    "title": {
+      "text": "锲而不舍的铁矿工"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "挖掘足够的铁来合成一组铁块"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/iron_miner",
+  "rewards": {
+    "function": "bacap_rewards:mining/master_iron_miner"
+  },
+  "criteria": {
+    "iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:iron_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

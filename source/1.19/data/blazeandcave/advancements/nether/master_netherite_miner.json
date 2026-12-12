@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "title": {
+      "text": "下界挖矿大师"
+    },
+    "description": {
+      "text": "挖掘足够多的远古残骸来制造一组下界合金锭（别担心，在这个数据包中挖取一组下界合金块是选做条件，我没那么损......)"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:nether/netherite_miner",
+  "rewards": {
+    "function": "bc_rewards:nether/master_netherite_miner"
+  },
+  "criteria": {
+    "netherite_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_ingot"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

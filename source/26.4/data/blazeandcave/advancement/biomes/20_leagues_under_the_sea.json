@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:deepslate"
+    },
+    "title": {
+      "text": "海底二十里"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在主世界的Y=-20以下骑乘一只鹦鹉螺"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/submarine_fleet",
+  "rewards": {
+    "function": "bacap_rewards:biomes/20_leagues_under_the_sea"
+  },
+  "criteria": {
+    "20_leagues": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "location": {
+              "position": {
+                "y": {
+                  "max": -20
+                }
+              },
+              "dimension": "minecraft:overworld"
+            },
+            "vehicle": {
+              "entity_type": "#blazeandcave:nautiluses"
+            }
+          }
+        }
+      }
+    }
+  }
+}

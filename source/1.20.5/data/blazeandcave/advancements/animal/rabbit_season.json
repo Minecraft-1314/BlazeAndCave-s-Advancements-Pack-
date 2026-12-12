@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cooked_rabbit"
+    },
+    "title": {
+      "text": "猎兔时节"
+    },
+    "description": {
+      "color": "green",
+      "text": "兔兔这么可爱为什么要杀兔兔？"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/root",
+  "rewards": {
+    "function": "bc_rewards:animal/rabbit_season"
+  },
+  "criteria": {
+    "cooked_rabbit": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cooked_rabbit"
+          ]
+        }
+      }
+    }
+  }
+}

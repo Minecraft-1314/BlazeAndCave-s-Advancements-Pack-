@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:barrier"
+    },
+    "title": {
+      "text": "你开了，你绝对开了！"
+    },
+    "description": {
+      "color": "red",
+      "text": "你绝对不想解锁这个进度！因为你作弊了！"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal",
+    "hidden": "true"
+  },
+  "parent": "blazeandcave:technical/cheater3",
+  "rewards": {
+    "function": "bc_rewards:technical/you_are_a_big_cheater"
+  },
+  "criteria": {
+    "big_cheater": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

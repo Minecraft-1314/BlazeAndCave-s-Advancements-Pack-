@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:scaffolding"
+    },
+    "title": {
+      "text": "建筑工人"
+    },
+    "description": {
+      "text": "合成并且放置一些脚手架"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:biomes/bamboom",
+  "rewards": {
+    "function": "bc_rewards:biomes/construction_worker"
+  },
+  "criteria": {
+    "scaffolding": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:scaffolding"
+          ]
+        }
+      }
+    }
+  }
+}

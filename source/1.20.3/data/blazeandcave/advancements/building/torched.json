@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:torch"
+    },
+    "title": {
+      "text": "点燃火炬！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用火把照亮一片区域"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/your_door_was_locked",
+  "rewards": {
+    "function": "bc_rewards:building/torched"
+  },
+  "criteria": {
+    "torch": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:torch",
+                  "minecraft:wall_torch"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

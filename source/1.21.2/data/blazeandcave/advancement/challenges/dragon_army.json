@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "text": "龙族大军"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "收集一组龙首"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/poglin",
+  "rewards": {
+    "function": "bc_rewards:challenges/dragon_army"
+  },
+  "criteria": {
+    "dragon_head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dragon_head"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:leather_leggings",
+      "components": {
+        "minecraft:dyed_color": 3847130
+      }
+    },
+    "title": {
+      "text": "深水炸弹"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "从至少50格高的山崖上下落，然后潜入水中"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/cargo_carrier",
+  "rewards": {
+    "function": "bacap_rewards:biomes/dive_bomb"
+  },
+  "criteria": {
+    "dive_bomb": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:water",
+        "player": {
+          "minecraft:type_specific/player": {
+            "entity_type": "minecraft:player",
+            "advancements": {
+              "blazeandcave:technical/dive_bomb_check": true
+            }
+          }
+        }
+      }
+    }
+  }
+}

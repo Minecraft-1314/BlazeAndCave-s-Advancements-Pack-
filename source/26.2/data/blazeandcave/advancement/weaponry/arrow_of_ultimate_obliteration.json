@@ -1,0 +1,88 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:elytra"
+    },
+    "title": {
+      "text": "终极湮灭之箭"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "以至少每秒70格的速度飞行时，使用矛的冲锋攻击冲撞并命中一个生物"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:weaponry/hit_and_run",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/arrow_of_ultimate_obliteration"
+  },
+  "criteria": {
+    "spear_mainhand": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "blazeandcave:spear",
+                "expected": true
+              }
+            ]
+          }
+        },
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "items": "#blazeandcave:spears"
+            }
+          },
+          "flags": {
+            "is_fall_flying": true
+          },
+          "movement": {
+            "speed": {
+              "min": 70
+            }
+          }
+        }
+      }
+    },
+    "spear_offhand": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "blazeandcave:spear",
+                "expected": true
+              }
+            ]
+          }
+        },
+        "player": {
+          "equipment": {
+            "offhand": {
+              "items": "#blazeandcave:spears"
+            }
+          },
+          "flags": {
+            "is_fall_flying": true
+          },
+          "movement": {
+            "speed": {
+              "min": 70
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "spear_mainhand",
+      "spear_offhand"
+    ]
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:soul_campfire"
+    },
+    "title": {
+      "text": "魂之灵动"
+    },
+    "description": {
+      "color": "green",
+      "text": "放置一个灵魂营火"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:nether/burnt_right_into_your_soul",
+  "rewards": {
+    "function": "bc_rewards:nether/a_soul_for_a_soul"
+  },
+  "criteria": {
+    "soul_campfire": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:soul_campfire"
+      }
+    }
+  }
+}

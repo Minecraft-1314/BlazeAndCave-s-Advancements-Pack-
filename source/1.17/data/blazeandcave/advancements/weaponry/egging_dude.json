@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:egg"
+    },
+    "title": {
+      "text": "砸他！"
+    },
+    "description": {
+      "text": "用鸡蛋砸些什么"
+    }
+  },
+  "parent": "blazeandcave:weaponry/root",
+  "rewards": {
+    "function": "bc_rewards:weaponry/egging_dude"
+  },
+  "criteria": {
+    "egg": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "is_projectile": true,
+            "direct_entity": {
+              "type": "minecraft:egg"
+            }
+          }
+        }
+      }
+    }
+  }
+}

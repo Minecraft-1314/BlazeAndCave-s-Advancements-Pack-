@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:torch"
+    },
+    "title": {
+      "text": "点燃火炬！"
+    },
+    "description": {
+      "text": "用火把照亮一片区域"
+    }
+  },
+  "parent": "blazeandcave:building/stationary_storage",
+  "rewards": {
+    "function": "bc_rewards:building/torched"
+  },
+  "criteria": {
+    "torch": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:torch"
+      }
+    },
+    "wall_torch": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:wall_torch"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "torch",
+      "wall_torch"
+    ]
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:raw_gold"
+    },
+    "title": {
+      "text": "淘金者"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖取一组粗金"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/living_like_kings",
+  "rewards": {
+    "function": "bc_rewards:mining/gold_miner"
+  },
+  "criteria": {
+    "raw_gold": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:raw_gold"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

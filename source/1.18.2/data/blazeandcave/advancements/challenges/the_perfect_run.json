@@ -1,0 +1,65 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:leather_helmet",
+      "nbt": "{display:{color:15743786}}"
+    },
+    "title": {
+      "text": "完美之举"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "在三十秒内召唤末影龙、凋零者和团队，然后在不受到伤害的情况下击败所有它们"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/dragon_vs_wither_the_pre_sequel",
+  "rewards": {
+    "function": "bc_rewards:challenges/the_perfect_run"
+  },
+  "criteria": {
+    "dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "ender_dragon"
+        },
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/spawn_perfect_one": "true"
+            }
+          }
+        }
+      }
+    },
+    "wither": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "wither"
+        },
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/spawn_perfect_one": "true"
+            }
+          }
+        }
+      }
+    },
+    "raid": {
+      "trigger": "minecraft:hero_of_the_village",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/spawn_perfect_one": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

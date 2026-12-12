@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:chain"
+    },
+    "title": {
+      "text": "一环扣一环"
+    },
+    "description": {
+      "text": "使用铁锭和铁块制作链条"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/greek_art_decor",
+  "rewards": {
+    "function": "bc_rewards:building/no_chain_no_gain"
+  },
+  "criteria": {
+    "chain": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:chain"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

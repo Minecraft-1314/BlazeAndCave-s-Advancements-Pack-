@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_ingot"
+    },
+    "title": {
+      "text": "钻石不久远！"
+    },
+    "description": {
+      "text": "用金锭与下界合金碎片合成一块下界合金锭"
+    }
+  },
+  "parent": "blazeandcave:nether/holy_scrap",
+  "rewards": {
+    "function": "bc_rewards:nether/diamonds_are_not_forever"
+  },
+  "criteria": {
+    "netherite_ingot": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_ingot"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

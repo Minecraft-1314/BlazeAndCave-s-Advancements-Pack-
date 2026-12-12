@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:tube_coral_fan"
+    },
+    "title": {
+      "text": "自由下潜"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在水下停留 2 分钟"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/dolphin_dasher",
+  "rewards": {
+    "function": "bc_rewards:biomes/free_diver"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

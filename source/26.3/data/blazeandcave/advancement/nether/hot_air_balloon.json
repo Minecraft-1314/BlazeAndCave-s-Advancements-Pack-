@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:white_harness"
+    },
+    "title": {
+      "text": "热气球之旅"
+    },
+    "description": {
+      "color": "green",
+      "text": "制作一个挽具，套在快乐恶魂上并骑上它"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:nether/snow_cone",
+  "rewards": {
+    "function": "bacap_rewards:nether/hot_air_balloon"
+  },
+  "criteria": {
+    "happy_ghast": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "vehicle": {
+              "entity_type": "minecraft:happy_ghast"
+            }
+          },
+          "entity": "this"
+        }
+      }
+    }
+  }
+}

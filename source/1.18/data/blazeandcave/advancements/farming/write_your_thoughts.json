@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:writable_book"
+    },
+    "title": {
+      "text": "记录你的想法"
+    },
+    "description": {
+      "text": "用书，墨囊和羽毛合成书与笔"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:farming/its_full_of_ink",
+  "rewards": {
+    "function": "bc_rewards:farming/write_your_thoughts"
+  },
+  "criteria": {
+    "writable_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:writable_book"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

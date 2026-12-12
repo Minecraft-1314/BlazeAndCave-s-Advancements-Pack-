@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:arrow"
+    },
+    "title": {
+      "text": "散箭弩"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用弩一次射出三支箭"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/machine_bow",
+  "rewards": {
+    "function": "bc_rewards:enchanting/shotbow"
+  },
+  "criteria": {
+    "shot_crossbow": {
+      "trigger": "minecraft:shot_crossbow",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:crossbow"
+          ],
+          "enchantments": [
+            {
+              "enchantment": "minecraft:multishot"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wheat_seeds"
+    },
+    "title": {
+      "text": "喂§m鸭子§r吃鸡肉"
+    },
+    "description": {
+      "color": "green",
+      "text": "喂食种子来繁殖鸡"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/which_came_first",
+  "rewards": {
+    "function": "bacap_rewards:animal/feeding_the_chickens"
+  },
+  "criteria": {
+    "chicken": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "entity_type": "minecraft:chicken"
+        },
+        "partner": {
+          "entity_type": "minecraft:chicken"
+        }
+      }
+    }
+  }
+}

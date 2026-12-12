@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:music_disc_cat"
+    },
+    "title": {
+      "text": "天籁之音"
+    },
+    "description": {
+      "color": "green",
+      "text": "在唱片机里播放唱片"
+    },
+    "announce_to_chat": "true",
+    "frame": "task"
+  },
+  "parent": "blazeandcave:adventure/beethoven",
+  "rewards": {
+    "function": "bc_rewards:adventure/music_to_my_ears"
+  },
+  "criteria": {
+    "music_disc": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "block": {
+            "blocks": [
+              "minecraft:jukebox"
+            ],
+            "state": {
+              "has_record": "true"
+            }
+          }
+        },
+        "item": {
+          "tag": "minecraft:music_discs"
+        }
+      }
+    }
+  }
+}

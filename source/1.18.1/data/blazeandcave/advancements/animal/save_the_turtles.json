@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:turtle_egg"
+    },
+    "title": {
+      "text": "保护海龟！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一组海龟蛋"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/turtle_soldier",
+  "rewards": {
+    "function": "bc_rewards:animal/save_the_turtles"
+  },
+  "criteria": {
+    "scute": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:turtle_egg"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

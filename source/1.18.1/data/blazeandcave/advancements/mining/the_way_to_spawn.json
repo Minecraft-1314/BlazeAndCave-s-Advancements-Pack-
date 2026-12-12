@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:compass"
+    },
+    "title": {
+      "text": "回到出生点的路径"
+    },
+    "description": {
+      "text": "合成一个指南针，万一你忘记了出生点"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:mining/seeing_red",
+  "rewards": {
+    "function": "bc_rewards:mining/the_way_to_spawn"
+  },
+  "criteria": {
+    "compass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:compass"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

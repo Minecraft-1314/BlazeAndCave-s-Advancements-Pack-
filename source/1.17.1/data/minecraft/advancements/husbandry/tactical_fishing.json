@@ -1,0 +1,67 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:pufferfish_bucket"
+    },
+    "title": {
+      "text": "战术性钓鱼"
+    },
+    "description": {
+      "text": "不用钓鱼竿抓住一条鱼！"
+    }
+  },
+  "parent": "minecraft:husbandry/fishy_business",
+  "rewards": {
+    "function": "bc_rewards:animal/tactical_fishing"
+  },
+  "criteria": {
+    "cod_bucket": {
+      "trigger": "minecraft:filled_bucket",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cod_bucket"
+          ]
+        }
+      }
+    },
+    "salmon_bucket": {
+      "trigger": "minecraft:filled_bucket",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:salmon_bucket"
+          ]
+        }
+      }
+    },
+    "pufferfish_bucket": {
+      "trigger": "minecraft:filled_bucket",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:pufferfish_bucket"
+          ]
+        }
+      }
+    },
+    "tropical_fish_bucket": {
+      "trigger": "minecraft:filled_bucket",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:tropical_fish_bucket"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "cod_bucket",
+      "salmon_bucket",
+      "pufferfish_bucket",
+      "tropical_fish_bucket"
+    ]
+  ]
+}

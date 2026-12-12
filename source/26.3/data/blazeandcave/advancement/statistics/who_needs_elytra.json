@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:brown_harness"
+    },
+    "title": {
+      "text": "还要啥鞘翅啊？"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "骑乘快乐恶魂飞行1公里"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:statistics/test_flight",
+  "rewards": {
+    "function": "bacap_rewards:statistics/who_needs_elytra"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "stats": [
+                {
+                  "type": "minecraft:custom",
+                  "stat": "minecraft:happy_ghast_one_cm",
+                  "value": {
+                    "min": 100000
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:firework_rocket"
+    },
+    "title": {
+      "text": "空中旅客"
+    },
+    "description": {
+      "text": "使用鞘翅飞行1000公里"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/supersonic",
+  "rewards": {
+    "function": "bc_rewards:statistics/frequent_flyer"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:aviate_one_cm",
+                "value": {
+                  "min": 100000000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

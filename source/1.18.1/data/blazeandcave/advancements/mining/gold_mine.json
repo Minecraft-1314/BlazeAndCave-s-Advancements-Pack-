@@ -1,0 +1,105 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:gold_ore"
+    },
+    "title": {
+      "text": "金矿脉"
+    },
+    "description": {
+      "text": "在恶地生物群系的表面找到废弃矿井"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:mining/eeuuwww",
+  "rewards": {
+    "function": "bc_rewards:mining/gold_mine"
+  },
+  "criteria": {
+    "badlands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:badlands",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        },
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "wooded_badlands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:wooded_badlands",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        },
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "eroded_badlands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:eroded_badlands",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        },
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "badlands",
+      "wooded_badlands",
+      "eroded_badlands"
+    ]
+  ]
+}

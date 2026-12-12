@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:rabbit_foot"
+    },
+    "title": {
+      "text": "仗气使酒"
+    },
+    "description": {
+      "color": "green",
+      "text": "从信标或药水中获得跳跃提升"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:potion/marine_marauder",
+  "rewards": {
+    "function": "bc_rewards:potion/hopping_mad"
+  },
+  "criteria": {
+    "jump_boost": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:jump_boost": {}
+        }
+      }
+    }
+  }
+}

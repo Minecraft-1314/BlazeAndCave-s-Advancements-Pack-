@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:resin_clump"
+    },
+    "title": {
+      "text": "树脂共鸣"
+    },
+    "description": {
+      "color": "green",
+      "text": "摘下长在苍白橡木侧边的树脂团"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/heart_breaker",
+  "rewards": {
+    "function": "bacap_rewards:biomes/resinance"
+  },
+  "criteria": {
+    "resin_clump": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:resin_clump"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:chicken"
+    },
+    "title": {
+      "text": "炸鸡自助餐"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "将所有种类的鸡聚集到同一个地方"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/omelette",
+  "rewards": {
+    "function": "bacap_rewards:animal/chick_buffet"
+  },
+  "criteria": {
+    "unite": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

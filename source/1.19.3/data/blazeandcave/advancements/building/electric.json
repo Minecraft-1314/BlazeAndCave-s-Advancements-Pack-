@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:redstone_lamp"
+    },
+    "title": {
+      "text": "电气！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用红石灯照亮一片区域"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/glowing",
+  "rewards": {
+    "function": "bc_rewards:building/electric"
+  },
+  "criteria": {
+    "redstone_lamp": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:redstone_lamp"
+      }
+    }
+  }
+}

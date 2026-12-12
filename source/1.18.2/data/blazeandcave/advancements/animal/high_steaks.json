@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cooked_beef"
+    },
+    "title": {
+      "text": "高级牛排"
+    },
+    "description": {
+      "text": "牛排们对这个进度很嗨"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:animal/cow_tipper",
+  "rewards": {
+    "function": "bc_rewards:animal/high_steaks"
+  },
+  "criteria": {
+    "cooked_beef": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cooked_beef"
+          ]
+        }
+      }
+    }
+  }
+}

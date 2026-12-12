@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_spear"
+    },
+    "title": {
+      "text": "生物串串香"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用矛在一次冲锋攻击内命中五只生物"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:weaponry/toasted_marshmallow",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/mob_kabob"
+  },
+  "criteria": {
+    "spear_many_mobs": {
+      "trigger": "minecraft:spear_mobs",
+      "conditions": {
+        "count": 5
+      }
+    }
+  }
+}

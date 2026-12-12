@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "text": "双龙大战2：电子飞龙"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "extra": [
+        {
+          "text": "\n\n"
+        },
+        {
+          "italic": true,
+          "color": "dark_gray",
+          "text": "要查看进度，请运行："
+        },
+        {
+          "color": "gray",
+          "text": "\n/trigger bac_dragon"
+        }
+      ],
+      "text": "戴着龙头打败末影龙……不接触地面"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/were_in_the_endgame_now",
+  "rewards": {
+    "function": "bacap_rewards:challenges/dragon_vs_dragon_ii_electric_boogaloo"
+  },
+  "criteria": {
+    "ten_withers": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

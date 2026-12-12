@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:magma_block"
+    },
+    "title": {
+      "text": "任人摆布"
+    },
+    "description": {
+      "color": "green",
+      "text": "进入一个气泡柱"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/echolocation",
+  "rewards": {
+    "function": "bc_rewards:biomes/pushed_around"
+  },
+  "criteria": {
+    "enter_water": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:bubble_column"
+      }
+    }
+  }
+}

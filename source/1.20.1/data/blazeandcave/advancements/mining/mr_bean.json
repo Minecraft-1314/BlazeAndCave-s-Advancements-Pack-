@@ -1,0 +1,61 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:raw_copper_block"
+    },
+    "title": {
+      "text": "全是豆子"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "挖取与合成一组粗铁块，粗铜块与粗金块"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/mineral_collection",
+  "rewards": {
+    "function": "bc_rewards:mining/mr_bean"
+  },
+  "criteria": {
+    "raw_iron_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:raw_iron_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    },
+    "raw_copper_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:raw_copper_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    },
+    "raw_gold_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:raw_gold_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

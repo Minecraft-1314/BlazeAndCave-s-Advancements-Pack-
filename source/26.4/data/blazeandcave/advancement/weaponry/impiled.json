@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_spear"
+    },
+    "title": {
+      "text": "串刺成群"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "用矛在一次冲锋攻击内命中五十只生物"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "minecraft:adventure/spear_many_mobs",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/impiled"
+  },
+  "criteria": {
+    "spear_many_mobs": {
+      "trigger": "minecraft:spear_mobs",
+      "conditions": {
+        "count": 50
+      }
+    }
+  }
+}

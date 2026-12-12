@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:apple"
+    },
+    "title": {
+      "text": "人工选择"
+    },
+    "description": {
+      "color": "green",
+      "text": "繁殖一只马和一只驴来生出骡"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/are_we_there_yet",
+  "rewards": {
+    "function": "bc_rewards:animal/artificial_selection"
+  },
+  "criteria": {
+    "mule": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:horse"
+        },
+        "partner": {
+          "type": "minecraft:donkey"
+        },
+        "child": {
+          "type": "minecraft:mule"
+        }
+      }
+    }
+  }
+}

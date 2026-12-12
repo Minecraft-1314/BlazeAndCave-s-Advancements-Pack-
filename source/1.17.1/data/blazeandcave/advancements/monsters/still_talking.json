@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:zombie_head"
+    },
+    "title": {
+      "text": "阴魂不散！"
+    },
+    "description": {
+      "text": "利用闪电苦力怕炸死僵尸来获得僵尸头颅"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/freezing",
+  "rewards": {
+    "function": "bc_rewards:monsters/still_talking"
+  },
+  "criteria": {
+    "zombie_head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:zombie_head"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

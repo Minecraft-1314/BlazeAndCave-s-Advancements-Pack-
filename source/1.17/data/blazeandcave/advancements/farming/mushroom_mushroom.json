@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:mushroom_stew"
+    },
+    "title": {
+      "text": "蘑菇！蘑菇！"
+    },
+    "description": {
+      "text": "啜喝一些蘑菇煲"
+    }
+  },
+  "parent": "blazeandcave:farming/shrooms",
+  "rewards": {
+    "function": "bc_rewards:farming/mushroom_mushroom"
+  },
+  "criteria": {
+    "mushroom_stew": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:mushroom_stew"
+          ]
+        }
+      }
+    }
+  }
+}

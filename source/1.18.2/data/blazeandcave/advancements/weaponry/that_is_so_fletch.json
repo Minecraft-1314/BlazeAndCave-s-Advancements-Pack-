@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fletching_table"
+    },
+    "title": {
+      "text": "这也太箭了！"
+    },
+    "description": {
+      "text": "合成一个制箭台"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:adventure/shoot_arrow",
+  "rewards": {
+    "function": "bc_rewards:weaponry/that_is_so_fletch"
+  },
+  "criteria": {
+    "fletching_table": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:fletching_table"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

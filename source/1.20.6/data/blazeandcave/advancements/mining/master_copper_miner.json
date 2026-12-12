@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:copper_block"
+    },
+    "title": {
+      "text": "铜矿矿工大师"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "采集足够的铜以用来合成一组铜块"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/copper_miner",
+  "rewards": {
+    "function": "bc_rewards:mining/master_copper_miner"
+  },
+  "criteria": {
+    "copper_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:copper_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

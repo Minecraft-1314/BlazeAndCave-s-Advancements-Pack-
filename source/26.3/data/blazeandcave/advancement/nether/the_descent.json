@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:netherrack"
+    },
+    "title": {
+      "text": "深入绝地"
+    },
+    "description": {
+      "color": "green",
+      "text": "向下挖，直到下界的最深层"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:nether/nugget_in_a_biscuit",
+  "rewards": {
+    "function": "bacap_rewards:nether/the_descent"
+  },
+  "criteria": {
+    "the_descent": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "dimension": "the_nether",
+                  "position": {
+                    "y": {
+                      "max": 22
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:type_specific/player": {
+                    "gamemode": [
+                      "spectator"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

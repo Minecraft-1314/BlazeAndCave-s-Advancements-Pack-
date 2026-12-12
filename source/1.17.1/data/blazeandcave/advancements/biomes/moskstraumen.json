@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:conduit"
+    },
+    "title": {
+      "text": "默斯肯漩涡"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在海洋中激活一个潮涌核心"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/x_marks_the_spot",
+  "rewards": {
+    "function": "bc_rewards:biomes/moskstraumen"
+  },
+  "criteria": {
+    "conduit_power": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:conduit_power": {}
+        }
+      }
+    }
+  }
+}

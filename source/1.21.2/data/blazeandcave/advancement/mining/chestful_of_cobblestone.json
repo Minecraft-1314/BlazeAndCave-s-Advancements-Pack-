@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cobblestone"
+    },
+    "title": {
+      "text": "一箱子圆石"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖掘1728个圆石，把它们放到箱子里并以胜利者的姿态站在上面"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/moar_tools",
+  "rewards": {
+    "function": "bc_rewards:mining/chestful_of_cobblestone"
+  },
+  "criteria": {
+    "chestful_of_cobblestone": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:firework_rocket"
+    },
+    "title": {
+      "text": "村庄英雄"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "首次成功抵御一次完整的村庄袭击"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/feeling_ill",
+  "rewards": {
+    "function": "bacap_rewards:adventure/hero_of_the_village"
+  },
+  "criteria": {
+    "hero_of_the_village": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:hero_of_the_village": {}
+        }
+      }
+    }
+  }
+}

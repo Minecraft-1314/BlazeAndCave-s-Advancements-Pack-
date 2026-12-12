@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:trident"
+    },
+    "title": {
+      "text": "雷神！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "将你带有忠诚III与引雷魔咒的三叉戟命名为“Mjolnir”(雷神之锤)"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/ill_be_back",
+  "rewards": {
+    "function": "bc_rewards:enchanting/god_of_thunder"
+  },
+  "criteria": {
+    "mjolnir": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:trident"
+            ],
+            "nbt": "{display:{Name:\"{\\\"text\\\":\\\"Mjolnir\\\"}\"}}",
+            "enchantments": [
+              {
+                "enchantment": "minecraft:loyalty",
+                "levels": {
+                  "min": 3
+                }
+              },
+              {
+                "enchantment": "minecraft:channeling",
+                "levels": {
+                  "min": 1
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

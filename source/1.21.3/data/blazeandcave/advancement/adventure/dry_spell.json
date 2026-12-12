@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wet_sponge"
+    },
+    "title": {
+      "text": "谁住在深海的大菠萝里？"
+    },
+    "description": {
+      "color": "green",
+      "text": "在熔炉中烤干海绵"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/the_deep_end",
+  "rewards": {
+    "function": "bc_rewards:adventure/dry_spell"
+  },
+  "criteria": {
+    "sponge": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sponge"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

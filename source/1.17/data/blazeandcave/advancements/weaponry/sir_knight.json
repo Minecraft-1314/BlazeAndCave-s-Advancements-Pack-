@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:shield"
+    },
+    "title": {
+      "text": "骑士先生"
+    },
+    "description": {
+      "text": "制作一面盾牌"
+    }
+  },
+  "parent": "blazeandcave:weaponry/root",
+  "rewards": {
+    "function": "bc_rewards:weaponry/sir_knight"
+  },
+  "criteria": {
+    "shield": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:shield"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

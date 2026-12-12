@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_horse_armor"
+    },
+    "title": {
+      "text": "西部侠客"
+    },
+    "description": {
+      "text": "骑马50公里"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/sheriff_firearm",
+  "rewards": {
+    "function": "bc_rewards:statistics/scourge_of_the_west"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:horse_one_cm",
+                "value": {
+                  "min": 5000000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

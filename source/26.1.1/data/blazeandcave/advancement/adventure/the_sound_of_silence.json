@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:silence_armor_trim_smithing_template"
+    },
+    "title": {
+      "text": "最怕空气突然安静"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在远古城市内发现幽静盔甲纹饰锻造模板"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/vexingly_hard_to_find",
+  "rewards": {
+    "function": "bacap_rewards:adventure/the_sound_of_silence"
+  },
+  "criteria": {
+    "silence_armor_trim_smithing_template": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:silence_armor_trim_smithing_template"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:glass"
+    },
+    "title": {
+      "text": "闪闪发光"
+    },
+    "description": {
+      "text": "在熔炉中将沙子炼成玻璃"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/i_dont_like_sand",
+  "rewards": {
+    "function": "bc_rewards:building/classy_glassy"
+  },
+  "criteria": {
+    "glass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:glass"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

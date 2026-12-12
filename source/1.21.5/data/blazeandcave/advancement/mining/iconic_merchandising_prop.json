@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_pickaxe"
+    },
+    "title": {
+      "text": "橱窗中的陈列品"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成一把最高水准的镐子"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:story/mine_diamond",
+  "rewards": {
+    "function": "bacap_rewards:mining/iconic_merchandising_prop"
+  },
+  "criteria": {
+    "diamond_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:diamond_pickaxe"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

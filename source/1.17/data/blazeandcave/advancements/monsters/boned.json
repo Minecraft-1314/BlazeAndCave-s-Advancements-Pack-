@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bone_meal"
+    },
+    "title": {
+      "text": "去骨"
+    },
+    "description": {
+      "text": "把一些骨头磨成骨粉"
+    }
+  },
+  "parent": "blazeandcave:monsters/spooky_skeleton",
+  "rewards": {
+    "function": "bc_rewards:monsters/boned"
+  },
+  "criteria": {
+    "bone_meal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bone_meal"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

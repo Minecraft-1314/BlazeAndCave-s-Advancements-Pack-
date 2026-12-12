@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "title": {
+      "text": "勇往直下"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "建造、启动并进入一个下界传送门"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "minecraft:story/form_obsidian",
+  "rewards": {
+    "function": "bc_rewards:mining/we_need_to_go_deeper"
+  },
+  "criteria": {
+    "entered_nether_portal": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:nether_portal"
+      }
+    }
+  }
+}

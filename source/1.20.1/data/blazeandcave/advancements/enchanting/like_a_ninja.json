@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sculk"
+    },
+    "title": {
+      "text": "像一名忍者一样"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在远古城市中找到一本带有迅捷潜行魔咒的附魔书"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/fiery",
+  "rewards": {
+    "function": "bc_rewards:enchanting/like_a_ninja"
+  },
+  "criteria": {
+    "swift_sneak_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "stored_enchantments": [
+              {
+                "enchantment": "minecraft:swift_sneak"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "swift_sneak_book"
+    ]
+  ]
+}

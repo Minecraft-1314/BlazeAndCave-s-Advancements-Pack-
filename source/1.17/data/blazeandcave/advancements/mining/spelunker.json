@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:chainmail_helmet"
+    },
+    "title": {
+      "text": "洞穴勘探者"
+    },
+    "description": {
+      "text": "进入地下洞穴"
+    }
+  },
+  "parent": "minecraft:story/mine_stone",
+  "rewards": {
+    "function": "bc_rewards:mining/spelunker"
+  },
+  "criteria": {
+    "enter_cave": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "block": {
+          "blocks": [
+            "minecraft:cave_air"
+          ]
+        },
+        "position": {
+          "y": {
+            "max": 56
+          }
+        }
+      }
+    }
+  }
+}

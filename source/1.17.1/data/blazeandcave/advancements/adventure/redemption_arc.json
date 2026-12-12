@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "化敌为友"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "和没有弩的掠夺者交朋友"
+    },
+    "frame": "goal"
+  },
+  "parent": "minecraft:adventure/voluntary_exile",
+  "rewards": {
+    "function": "bc_rewards:adventure/redemption_arc"
+  },
+  "criteria": {
+    "redemption_arc": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

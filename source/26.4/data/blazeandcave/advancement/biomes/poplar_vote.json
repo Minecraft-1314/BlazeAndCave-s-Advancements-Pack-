@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:poplar_sapling"
+    },
+    "title": {
+      "text": "杨树投票"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "让白杨树生物群落中的所有暴民投票获胜者重聚"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:biomes/pretty_in_pink",
+  "rewards": {
+    "function": "bacap_rewards:biomes/poplar_vote"
+  },
+  "criteria": {
+    "poplar_vote": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

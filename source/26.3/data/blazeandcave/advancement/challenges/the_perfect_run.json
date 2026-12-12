@@ -1,0 +1,105 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:leather_helmet",
+      "components": {
+        "minecraft:dyed_color": 15743786,
+        "minecraft:trim": {
+          "material": "minecraft:quartz",
+          "pattern": "minecraft:tide"
+        }
+      }
+    },
+    "title": {
+      "text": "完美之举"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "extra": [
+        {
+          "text": "\n\n"
+        },
+        {
+          "italic": true,
+          "color": "dark_gray",
+          "text": "要查看进度，请运行："
+        },
+        {
+          "color": "gray",
+          "text": "\n/trigger bac_perfect_run"
+        }
+      ],
+      "text": "在三十秒内召唤末影龙、凋零者和团队，然后在不受到伤害的情况下击败所有它们"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/at_the_rim_of_the_sky",
+  "rewards": {
+    "function": "bacap_rewards:challenges/the_perfect_run"
+  },
+  "criteria": {
+    "dragon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:ender_dragon"
+          }
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "blazeandcave:technical/spawn_perfect_one": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "wither": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:wither"
+          }
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "blazeandcave:technical/spawn_perfect_one": true
+              }
+            }
+          }
+        }
+      }
+    },
+    "raid": {
+      "trigger": "minecraft:hero_of_the_village",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "advancements": {
+                "blazeandcave:technical/spawn_perfect_one": true
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:written_book"
+    },
+    "title": {
+      "text": "精彩的故事！"
+    },
+    "description": {
+      "color": "green",
+      "text": "创作完一本书或从其他玩家那里得到一本书"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/write_your_thoughts",
+  "rewards": {
+    "function": "bc_rewards:farming/an_amazing_story"
+  },
+  "criteria": {
+    "written_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:written_book"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

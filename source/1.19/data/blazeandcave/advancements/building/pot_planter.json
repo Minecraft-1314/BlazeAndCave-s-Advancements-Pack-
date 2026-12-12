@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:flower_pot"
+    },
+    "title": {
+      "text": "盆栽师"
+    },
+    "description": {
+      "text": "合成并放置一个花盆"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/bricks",
+  "rewards": {
+    "function": "bc_rewards:building/pot_planter"
+  },
+  "criteria": {
+    "flower_pot": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:flower_pot"
+      }
+    }
+  }
+}

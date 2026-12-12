@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:black_banner",
+      "components": {
+        "minecraft:banner_patterns": [
+          {
+            "color": "white",
+            "pattern": "minecraft:stripe_left"
+          },
+          {
+            "color": "white",
+            "pattern": "minecraft:stripe_top"
+          },
+          {
+            "color": "white",
+            "pattern": "minecraft:stripe_middle"
+          },
+          {
+            "color": "black",
+            "pattern": "minecraft:border"
+          }
+        ]
+      }
+    },
+    "title": {
+      "text": "帅不过十秒"
+    },
+    "description": {
+      "color": "green",
+      "text": "在十秒钟内死亡两次"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/its_time_consuming",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/loser"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

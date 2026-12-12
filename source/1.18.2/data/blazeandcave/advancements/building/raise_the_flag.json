@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cyan_banner"
+    },
+    "title": {
+      "text": "升--旗！"
+    },
+    "description": {
+      "text": "合成并放置一个旗帜"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/display_your_items_for_all_to_see",
+  "rewards": {
+    "function": "bc_rewards:building/raise_the_flag"
+  },
+  "criteria": {
+    "banner": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "item": {
+          "tag": "minecraft:banners"
+        }
+      }
+    }
+  }
+}

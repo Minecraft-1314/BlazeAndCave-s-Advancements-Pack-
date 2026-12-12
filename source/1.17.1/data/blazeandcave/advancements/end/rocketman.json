@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:firework_star",
+      "nbt": "{Explosion:{Type:0b,Colors:[I; 16701501]}}"
+    },
+    "title": {
+      "text": "火箭人"
+    },
+    "description": {
+      "text": "把你的背包填满烟花火箭"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:end/some_breakthrough",
+  "rewards": {
+    "function": "bc_rewards:end/rocketman"
+  },
+  "criteria": {
+    "rocketman": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

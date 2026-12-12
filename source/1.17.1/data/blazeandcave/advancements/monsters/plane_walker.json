@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:ender_eye"
+    },
+    "title": {
+      "text": "星球漫步"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在所有三个维度中杀死末影人"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:monsters/enderman_destroyer",
+  "rewards": {
+    "function": "bc_rewards:monsters/plane_walker"
+  },
+  "criteria": {
+    "overworld": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:enderman",
+          "location": {
+            "dimension": "overworld"
+          }
+        }
+      }
+    },
+    "nether": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:enderman",
+          "location": {
+            "dimension": "the_nether"
+          }
+        }
+      }
+    },
+    "end": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:enderman",
+          "location": {
+            "dimension": "the_end"
+          }
+        }
+      }
+    }
+  }
+}

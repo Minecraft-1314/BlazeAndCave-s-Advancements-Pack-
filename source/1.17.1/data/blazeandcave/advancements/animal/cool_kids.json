@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:leather_chestplate"
+    },
+    "title": {
+      "text": "小帅哥"
+    },
+    "description": {
+      "text": "制作皮夹克"
+    }
+  },
+  "parent": "blazeandcave:animal/cow_tipper",
+  "rewards": {
+    "function": "bc_rewards:animal/cool_kids"
+  },
+  "criteria": {
+    "leather_chestplate": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:leather_chestplate"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

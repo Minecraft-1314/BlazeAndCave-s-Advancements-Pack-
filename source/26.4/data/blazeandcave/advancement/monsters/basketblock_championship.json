@@ -1,0 +1,607 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:red_sand"
+    },
+    "title": {
+      "text": "夺块冠军"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "杀死持有每一个他们能持有的方块的末影人"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/impossible",
+  "rewards": {
+    "function": "bacap_rewards:monsters/basketblock_championship"
+  },
+  "criteria": {
+    "dandelion": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:dandelion\"}"
+          }
+        }
+      }
+    },
+    "poppy": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:poppy\"}"
+          }
+        }
+      }
+    },
+    "blue_orchid": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:blue_orchid\"}"
+          }
+        }
+      }
+    },
+    "allium": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:allium\"}"
+          }
+        }
+      }
+    },
+    "azure_bluet": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:azure_bluet\"}"
+          }
+        }
+      }
+    },
+    "red_tulip": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:red_tulip\"}"
+          }
+        }
+      }
+    },
+    "orange_tulip": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:orange_tulip\"}"
+          }
+        }
+      }
+    },
+    "white_tulip": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:white_tulip\"}"
+          }
+        }
+      }
+    },
+    "pink_tulip": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:pink_tulip\"}"
+          }
+        }
+      }
+    },
+    "oxeye_daisy": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:oxeye_daisy\"}"
+          }
+        }
+      }
+    },
+    "cornflower": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:cornflower\"}"
+          }
+        }
+      }
+    },
+    "lily_of_the_valley": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:lily_of_the_valley\"}"
+          }
+        }
+      }
+    },
+    "wither_rose": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:wither_rose\"}"
+          }
+        }
+      }
+    },
+    "grass_block": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:grass_block\"}"
+          }
+        }
+      }
+    },
+    "dirt": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:dirt\"}"
+          }
+        }
+      }
+    },
+    "coarse_dirt": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:coarse_dirt\"}"
+          }
+        }
+      }
+    },
+    "podzol": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:podzol\"}"
+          }
+        }
+      }
+    },
+    "sand": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:sand\"}"
+          }
+        }
+      }
+    },
+    "red_sand": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:red_sand\"}"
+          }
+        }
+      }
+    },
+    "gravel": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:gravel\"}"
+          }
+        }
+      }
+    },
+    "brown_mushroom": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:brown_mushroom\"}"
+          }
+        }
+      }
+    },
+    "red_mushroom": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:red_mushroom\"}"
+          }
+        }
+      }
+    },
+    "tnt": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:tnt\"}"
+          }
+        }
+      }
+    },
+    "cactus": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:cactus\"}"
+          }
+        }
+      }
+    },
+    "clay": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:clay\"}"
+          }
+        }
+      }
+    },
+    "pumpkin": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:pumpkin\"}"
+          }
+        }
+      }
+    },
+    "carved_pumpkin": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:carved_pumpkin\"}"
+          }
+        }
+      }
+    },
+    "melon": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:melon\"}"
+          }
+        }
+      }
+    },
+    "mycelium": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:mycelium\"}"
+          }
+        }
+      }
+    },
+    "crimson_fungus": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:crimson_fungus\"}"
+          }
+        }
+      }
+    },
+    "crimson_nylium": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:crimson_nylium\"}"
+          }
+        }
+      }
+    },
+    "crimson_roots": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:crimson_roots\"}"
+          }
+        }
+      }
+    },
+    "warped_fungus": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:warped_fungus\"}"
+          }
+        }
+      }
+    },
+    "warped_nylium": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:warped_nylium\"}"
+          }
+        }
+      }
+    },
+    "warped_roots": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:warped_roots\"}"
+          }
+        }
+      }
+    },
+    "rooted_dirt": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:rooted_dirt\"}"
+          }
+        }
+      }
+    },
+    "moss_block": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:moss_block\"}"
+          }
+        }
+      }
+    },
+    "mud": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:mud\"}"
+          }
+        }
+      }
+    },
+    "muddy_mangrove_roots": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:muddy_mangrove_roots\"}"
+          }
+        }
+      }
+    },
+    "torchflower": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:torchflower\"}"
+          }
+        }
+      }
+    },
+    "pale_moss_block": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:pale_moss_block\"}"
+          }
+        }
+      }
+    },
+    "closed_eyeblossom": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:closed_eyeblossom\"}"
+          }
+        }
+      }
+    },
+    "open_eyeblossom": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:open_eyeblossom\"}"
+          }
+        }
+      }
+    },
+    "cactus_flower": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:cactus_flower\"}"
+          }
+        }
+      }
+    },
+    "golden_dandelion": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:enderman",
+            "nbt": "{carriedBlockState:\"minecraft:golden_dandelion\"}"
+          }
+        }
+      }
+    }
+  }
+}

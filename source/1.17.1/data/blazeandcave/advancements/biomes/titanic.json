@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dark_oak_fence"
+    },
+    "title": {
+      "text": "泰坦尼克号"
+    },
+    "description": {
+      "text": "在冰山海洋生物群系中找到一艘沉船"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:biomes/boatception",
+  "rewards": {
+    "function": "bc_rewards:biomes/titanic"
+  },
+  "criteria": {
+    "iceberg_deep": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "shipwreck",
+        "biome": "minecraft:deep_frozen_ocean"
+      }
+    },
+    "iceberg": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "shipwreck",
+        "biome": "minecraft:frozen_ocean"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "iceberg_deep",
+      "iceberg"
+    ]
+  ]
+}

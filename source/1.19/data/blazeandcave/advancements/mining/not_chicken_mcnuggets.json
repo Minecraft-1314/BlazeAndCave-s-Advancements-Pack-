@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_nugget"
+    },
+    "title": {
+      "text": "这不是我点的麦乐鸡"
+    },
+    "description": {
+      "text": "制作或者找到铁粒"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:story/smelt_iron",
+  "rewards": {
+    "function": "bc_rewards:mining/not_chicken_mcnuggets"
+  },
+  "criteria": {
+    "iron_nugget": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:iron_nugget"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

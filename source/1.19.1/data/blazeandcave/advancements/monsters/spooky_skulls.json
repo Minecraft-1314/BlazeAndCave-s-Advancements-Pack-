@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:skeleton_skull"
+    },
+    "title": {
+      "text": "幽灵头颅"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "利用闪电苦力怕炸死骷髅来获得骷髅头颅"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/melting",
+  "rewards": {
+    "function": "bc_rewards:monsters/spooky_skulls"
+  },
+  "criteria": {
+    "skeleton_skull": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:skeleton_skull"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

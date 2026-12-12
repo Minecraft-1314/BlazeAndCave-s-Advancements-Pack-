@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dead_bush"
+    },
+    "title": {
+      "text": "耶(＾－＾)V！枯萎的灌木！"
+    },
+    "description": {
+      "text": "获得一丛枯萎的灌木，因为你是个萌新"
+    }
+  },
+  "parent": "blazeandcave:farming/foilage",
+  "rewards": {
+    "function": "bc_rewards:farming/yay_deadbush"
+  },
+  "criteria": {
+    "dead_bush": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dead_bush"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

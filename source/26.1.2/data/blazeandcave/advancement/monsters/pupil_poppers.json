@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spider_eye"
+    },
+    "title": {
+      "text": "万花筒写轮眼"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "吃掉 1000 个蜘蛛眼"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/the_ghastly_eyes",
+  "rewards": {
+    "function": "bacap_rewards:monsters/pupil_poppers"
+  },
+  "criteria": {
+    "pupil_poppers": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

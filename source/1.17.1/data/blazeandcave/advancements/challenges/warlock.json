@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:beacon"
+    },
+    "title": {
+      "text": "大法师"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "获得一组信标"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/constellation",
+  "rewards": {
+    "function": "bc_rewards:challenges/warlock"
+  },
+  "criteria": {
+    "beacon": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:beacon"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

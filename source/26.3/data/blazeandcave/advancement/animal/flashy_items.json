@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:glow_item_frame"
+    },
+    "title": {
+      "text": "华丽的物品"
+    },
+    "description": {
+      "color": "green",
+      "text": "将物品放在荧光物品展示框中展示"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/make_a_sign_glow",
+  "rewards": {
+    "function": "bacap_rewards:animal/flashy_items"
+  },
+  "criteria": {
+    "glow_item_frame": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:glow_item_frame"
+          }
+        }
+      }
+    }
+  }
+}

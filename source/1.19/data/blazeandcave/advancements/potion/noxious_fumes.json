@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lingering_potion",
+      "nbt": "{Potion:\"minecraft:poison\"}"
+    },
+    "title": {
+      "text": "毒气烟雾"
+    },
+    "description": {
+      "text": "使用龙息炼制滞留型药水"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:end/dragon_breath",
+  "rewards": {
+    "function": "bc_rewards:potion/noxious_fumes"
+  },
+  "criteria": {
+    "lingering_potion": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:lingering_potion"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

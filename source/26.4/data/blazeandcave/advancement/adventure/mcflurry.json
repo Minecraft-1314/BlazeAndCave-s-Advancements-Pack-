@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:music_disc_flurry"
+    },
+    "title": {
+      "text": "麦旋风"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在冰屋地下室的箱子里找到 Flurry 音乐光盘"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/secret_of_the_igloo",
+  "rewards": {
+    "function": "bacap_rewards:adventure/mcflurry"
+  },
+  "criteria": {
+    "music_disc_flurry": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:music_disc_flurry"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

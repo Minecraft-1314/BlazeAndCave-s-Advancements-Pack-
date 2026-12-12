@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bush"
+    },
+    "title": {
+      "text": "我喜欢纯天然的吉利服"
+    },
+    "description": {
+      "color": "green",
+      "text": "收集一些灌木丛"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/foliage",
+  "rewards": {
+    "function": "bacap_rewards:farming/booshes"
+  },
+  "criteria": {
+    "bush": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bush"
+            ],
+            "count": {
+              "min": 2
+            }
+          }
+        ]
+      }
+    }
+  }
+}

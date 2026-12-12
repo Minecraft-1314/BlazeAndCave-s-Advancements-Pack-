@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:porkchop"
+    },
+    "title": {
+      "text": "钓猪大赛"
+    },
+    "description": {
+      "text": "使用鱼竿拉一只猪"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:weaponry/root",
+  "rewards": {
+    "function": "bc_rewards:weaponry/pig_fishing_tournament"
+  },
+  "criteria": {
+    "pig": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:pig"
+        }
+      }
+    }
+  }
+}

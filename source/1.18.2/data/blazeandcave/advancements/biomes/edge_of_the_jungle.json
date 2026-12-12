@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:jungle_sapling"
+    },
+    "title": {
+      "text": "丛林边缘"
+    },
+    "description": {
+      "color": "light_purple",
+      "text": "进入丛林边缘变种--Minecraft中最稀有的生物群系"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge",
+    "hidden": "true"
+  },
+  "parent": "blazeandcave:biomes/kung_fu_panda",
+  "rewards": {
+    "function": "bc_rewards:biomes/edge_of_the_jungle"
+  },
+  "criteria": {
+    "modified_jungle_edge": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "minecraft:modified_jungle_edge",
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

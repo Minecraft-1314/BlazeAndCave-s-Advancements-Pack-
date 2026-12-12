@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sea_pickle"
+    },
+    "title": {
+      "text": "掉进菜坛子"
+    },
+    "description": {
+      "text": "从珊瑚丛中收集一些海泡菜"
+    }
+  },
+  "parent": "blazeandcave:biomes/the_great_blocky_reef",
+  "rewards": {
+    "function": "bc_rewards:biomes/in_a_pickle"
+  },
+  "criteria": {
+    "sea_pickle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sea_pickle"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

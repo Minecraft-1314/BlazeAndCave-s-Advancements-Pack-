@@ -1,0 +1,56 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:flint_and_steel"
+    },
+    "title": {
+      "text": "文物修复"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "重建并激活一个废弃的传送门"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/from_whence_it_came",
+  "rewards": {
+    "function": "bacap_rewards:nether/ancient_restoration"
+  },
+  "criteria": {
+    "entered_nether_portal": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "blocks": "minecraft:nether_portal",
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "#minecraft:ruined_portal"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:type_specific/player": {
+                    "gamemode": [
+                      "spectator"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

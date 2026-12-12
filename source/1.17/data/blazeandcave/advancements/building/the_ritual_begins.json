@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:black_candle"
+    },
+    "title": {
+      "text": "仪式的开始"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "获得一组黑色蜡烛"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:building/setting_up_the_mood",
+  "rewards": {
+    "function": "bc_rewards:building/the_ritual_begins"
+  },
+  "criteria": {
+    "black_candle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:black_candle"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

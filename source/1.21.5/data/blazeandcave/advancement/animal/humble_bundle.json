@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bundle"
+    },
+    "title": {
+      "text": "喜加一袋"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用皮革和线合成一个收纳袋"
+    },
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "blazeandcave:animal/cow_tipper",
+  "rewards": {
+    "function": "bacap_rewards:animal/humble_bundle"
+  },
+  "criteria": {
+    "bundle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:bundles"
+          }
+        ]
+      }
+    }
+  }
+}

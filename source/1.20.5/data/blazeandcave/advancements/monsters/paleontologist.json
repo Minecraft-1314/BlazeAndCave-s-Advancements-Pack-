@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bone_block"
+    },
+    "title": {
+      "text": "古生物学家"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "合成或挖掘一组骨块"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:monsters/skeleton_smiter",
+  "rewards": {
+    "function": "bc_rewards:monsters/paleontologist"
+  },
+  "criteria": {
+    "bone_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bone_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

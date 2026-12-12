@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:red_mushroom"
+    },
+    "title": {
+      "text": "超级哞菇"
+    },
+    "description": {
+      "color": "green",
+      "text": "繁殖两只顽固的哞菇"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:animal/mooshroom_kingdom",
+  "rewards": {
+    "function": "bc_rewards:animal/super_mooshroom"
+  },
+  "criteria": {
+    "mooshroom": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:mooshroom"
+        },
+        "partner": {
+          "type": "minecraft:mooshroom"
+        }
+      }
+    }
+  }
+}

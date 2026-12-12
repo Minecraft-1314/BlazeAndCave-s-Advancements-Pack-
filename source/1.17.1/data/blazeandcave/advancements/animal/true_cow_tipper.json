@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cow_spawn_egg"
+    },
+    "title": {
+      "text": "真正的养牛大户"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一组生牛肉和皮革"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/milk_does_your_body_good",
+  "rewards": {
+    "function": "bc_rewards:animal/true_cow_tipper"
+  },
+  "criteria": {
+    "beef": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:beef"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    },
+    "leather": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:leather"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

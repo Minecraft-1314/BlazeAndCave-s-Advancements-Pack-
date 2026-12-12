@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:filled_map"
+    },
+    "title": {
+      "text": "藏宝图"
+    },
+    "description": {
+      "text": "交易获得探险家地图"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/mapmaker",
+  "rewards": {
+    "function": "bc_rewards:adventure/treasure_map"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:filled_map"
+          ]
+        }
+      }
+    }
+  }
+}

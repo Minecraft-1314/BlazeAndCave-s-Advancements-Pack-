@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:firefly_bush"
+    },
+    "title": {
+      "text": "因为你抢不走我的天空"
+    },
+    "description": {
+      "color": "green",
+      "text": "获得一个萤火虫灌木丛"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/booshes",
+  "rewards": {
+    "function": "bacap_rewards:farming/you_cant_take_the_sky_from_me"
+  },
+  "criteria": {
+    "firefly_bush": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:firefly_bush"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cocoa_beans"
+    },
+    "title": {
+      "text": "这个是士力架的原材料"
+    },
+    "description": {
+      "text": "从丛林中获得一些可可豆"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:farming/bake_bread",
+  "rewards": {
+    "function": "bc_rewards:farming/its_where_nutella_comes_from"
+  },
+  "criteria": {
+    "cocoa_beans": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cocoa_beans"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

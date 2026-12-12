@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:tipped_arrow",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:weakness"
+        }
+      }
+    },
+    "title": {
+      "text": "不受欢迎的乘客"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "骑乘一只仍被焦骸骑着的骆驼尸壳30秒"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:monsters/sands_the_skeleton",
+  "rewards": {
+    "function": "bacap_rewards:monsters/unwanted_passenger"
+  },
+  "criteria": {
+    "unwanted_passenger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

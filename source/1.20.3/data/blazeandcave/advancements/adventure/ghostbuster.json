@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "钟馗"
+    },
+    "description": {
+      "color": "green",
+      "text": "把唤魔者召唤的恼鬼打得满地找牙"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/heres_johnny",
+  "rewards": {
+    "function": "bc_rewards:adventure/ghostbuster"
+  },
+  "criteria": {
+    "vex": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "vex"
+        }
+      }
+    }
+  }
+}

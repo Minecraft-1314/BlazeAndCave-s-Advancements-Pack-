@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:brain_coral"
+    },
+    "title": {
+      "text": "伟大的方块珊瑚礁"
+    },
+    "description": {
+      "text": "在海洋中偶遇一片珊瑚礁"
+    }
+  },
+  "parent": "blazeandcave:biomes/dolphin_dasher",
+  "rewards": {
+    "function": "bc_rewards:biomes/the_great_blocky_reef"
+  },
+  "criteria": {
+    "warm_ocean": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "minecraft:warm_ocean"
+      }
+    }
+  }
+}

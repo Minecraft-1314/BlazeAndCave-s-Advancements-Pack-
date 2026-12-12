@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sculk_sensor"
+    },
+    "title": {
+      "text": "震动雷达"
+    },
+    "description": {
+      "color": "light_purple",
+      "text": "获取 Sculk 传感器"
+    },
+    "announce_to_chat": false,
+    "hidden": "true"
+  },
+  "parent": "blazeandcave:redstone/root",
+  "rewards": {
+    "function": "bc_rewards:redstone/vibe_check"
+  },
+  "criteria": {
+    "sculk_sensor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sculk_sensor"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

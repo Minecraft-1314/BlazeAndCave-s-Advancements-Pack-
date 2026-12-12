@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:shelf_mushroom"
+    },
+    "title": {
+      "text": "发芽！"
+    },
+    "description": {
+      "color": "green",
+      "text": "架子上弹跳蘑菇"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/mushroom_mushroom",
+  "rewards": {
+    "function": "bacap_rewards:farming/sproing"
+  },
+  "criteria": {
+    "shelf_mushroom": {
+      "trigger": "minecraft:fall_from_height",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "stepping_on": {
+              "block": {
+                "blocks": [
+                  "minecraft:shelf_mushroom"
+                ]
+              }
+            }
+          },
+          "entity": "this"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:ice"
+    },
+    "title": {
+      "text": "平滑圣手"
+    },
+    "description": {
+      "text": "在一些冰上滑行"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:biomes/root",
+  "rewards": {
+    "function": "bc_rewards:biomes/smooth_operator"
+  },
+  "criteria": {
+    "smooth_operator": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "stepping_on": {
+                "block": {
+                  "tag": "minecraft:ice"
+                }
+              }
+            },
+            "entity": "this"
+          },
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

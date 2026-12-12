@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:vine"
+    },
+    "title": {
+      "text": "人猿泰山"
+    },
+    "description": {
+      "color": "green",
+      "text": "在藤蔓上荡（或攀爬）"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:biomes/the_mighty_jungle",
+  "rewards": {
+    "function": "bc_rewards:biomes/tarzan"
+  },
+  "criteria": {
+    "enter_vine": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:vine"
+      }
+    }
+  }
+}

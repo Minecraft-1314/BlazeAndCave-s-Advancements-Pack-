@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:light_gray_wool"
+    },
+    "title": {
+      "text": "你纫针的？"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一组白色羊毛"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/have_a_shearful_day",
+  "rewards": {
+    "function": "bc_rewards:animal/sheariously"
+  },
+  "criteria": {
+    "white_wool": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:white_wool"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

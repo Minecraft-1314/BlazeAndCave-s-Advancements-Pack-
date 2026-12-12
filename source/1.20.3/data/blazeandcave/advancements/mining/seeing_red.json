@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:redstone"
+    },
+    "title": {
+      "text": "鲜红的视觉"
+    },
+    "description": {
+      "color": "green",
+      "text": "在深层的洞穴里挖掘一些红石"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:story/iron_tools",
+  "rewards": {
+    "function": "bc_rewards:mining/seeing_red"
+  },
+  "criteria": {
+    "redstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:redstone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

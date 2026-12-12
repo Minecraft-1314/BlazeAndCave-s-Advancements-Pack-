@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:polished_blackstone_bricks"
+    },
+    "title": {
+      "text": "光辉岁月"
+    },
+    "description": {
+      "color": "green",
+      "text": "一路杀到堡垒遗迹"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:nether/cultural_misunderstandings",
+  "rewards": {
+    "function": "bacap_rewards:nether/those_were_the_days"
+  },
+  "criteria": {
+    "bastion_remnant": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "location": {
+                  "structures": "bastion_remnant"
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:type_specific/player": {
+                    "gamemode": [
+                      "spectator"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

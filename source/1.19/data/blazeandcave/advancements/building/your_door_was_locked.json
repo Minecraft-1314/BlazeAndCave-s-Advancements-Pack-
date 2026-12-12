@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_door"
+    },
+    "title": {
+      "text": "锁好你的门"
+    },
+    "description": {
+      "text": "合成一扇门来阻止怪物进入你的房屋"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/root",
+  "rewards": {
+    "function": "bc_rewards:building/your_door_was_locked"
+  },
+  "criteria": {
+    "door": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:doors"
+          }
+        ]
+      }
+    }
+  }
+}

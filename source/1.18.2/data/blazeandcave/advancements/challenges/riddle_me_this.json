@@ -1,0 +1,212 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:map"
+    },
+    "title": {
+      "extra": [
+        {
+          "text": "                    "
+        }
+      ],
+      "text": "脑筋急转弯"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "extra": [
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "其二，杀死会钓鱼的尸体"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "第三种是倒立式坐骑出行"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "第四是考虑寺庙绊线"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "其五，无论何地，半隐半现"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "其六，将鸟蛋丢回半空中"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "其七，让某种生物的幼体实施偷窃行为"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "其八，用瞬间治疗杀死凋灵"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "其九，想成为海盗吗？那么收集鹦鹉，望远镜，地图还有船吧"
+        },
+        {
+          "text": "\n"
+        },
+        {
+          "color": "#FF2A2A",
+          "text": "其十，如果你能完成这一条，你将会度过你人生中绝佳的时刻"
+        }
+      ],
+      "text": "其一，合成一个会消失的指南针"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/the_perfect_run",
+  "rewards": {
+    "function": "bc_rewards:challenges/riddle_me_this"
+  },
+  "criteria": {
+    "first_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_first_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "second_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_second_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "third_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_third_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "fourth_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_fourth_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "fifth_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_fifth_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "sixth_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_sixth_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "seventh_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_seventh_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "eighth_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_eighth_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "ninth_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_ninth_line": "true"
+            }
+          }
+        }
+      }
+    },
+    "tenth_line": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "advancements": {
+              "blazeandcave:technical/riddle_tenth_line": "true"
+            }
+          }
+        }
+      }
+    }
+  }
+}

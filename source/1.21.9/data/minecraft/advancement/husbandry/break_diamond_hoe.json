@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_hoe"
+    },
+    "title": {
+      "text": "终极奉献"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "用坏一把钻石锄，然后重新考虑你的人生抉择"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:farming/come_to_the_countryside",
+  "rewards": {
+    "function": "bacap_rewards:farming/serious_dedication"
+  },
+  "criteria": {
+    "break_hoe": {
+      "trigger": "minecraft:item_durability_changed",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:diamond_hoe"
+          ]
+        },
+        "durability": {
+          "max": 0
+        }
+      }
+    }
+  }
+}

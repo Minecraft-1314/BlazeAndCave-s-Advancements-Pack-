@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:white_bed"
+    },
+    "title": {
+      "text": "让我出去！"
+    },
+    "description": {
+      "text": "在游戏中呆在下界二十天"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "minecraft:nether/fast_travel",
+  "rewards": {
+    "function": "bc_rewards:nether/let_me_out"
+  },
+  "criteria": {
+    "let_me_out": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

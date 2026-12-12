@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:light_blue_wool"
+    },
+    "title": {
+      "text": "淘气小海豚"
+    },
+    "description": {
+      "color": "green",
+      "text": "给海豚一些玩的东西"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/cargo_carrier",
+  "rewards": {
+    "function": "bacap_rewards:biomes/flipper"
+  },
+  "criteria": {
+    "flipper": {
+      "trigger": "minecraft:thrown_item_picked_up_by_entity",
+      "conditions": {
+        "entity": {
+          "type": "dolphin"
+        }
+      }
+    }
+  }
+}

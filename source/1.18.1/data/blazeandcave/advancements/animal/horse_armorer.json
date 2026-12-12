@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:leather_horse_armor"
+    },
+    "title": {
+      "text": "皮革马铠，小子！"
+    },
+    "description": {
+      "text": "杀一只马然后用它的皮革做一套马铠（开玩笑的，随便什么皮革都行）"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:animal/cowboy",
+  "rewards": {
+    "function": "bc_rewards:animal/horse_armorer"
+  },
+  "criteria": {
+    "leather_horse_armor": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:leather_horse_armor"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

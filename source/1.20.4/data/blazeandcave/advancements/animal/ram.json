@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:goat_horn"
+    },
+    "title": {
+      "text": "山羊冲撞"
+    },
+    "description": {
+      "color": "green",
+      "text": "使一只山羊撞进方块中以获得山羊角"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/goat_simulator",
+  "rewards": {
+    "function": "bc_rewards:animal/ram"
+  },
+  "criteria": {
+    "goat_horn": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:goat_horn"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

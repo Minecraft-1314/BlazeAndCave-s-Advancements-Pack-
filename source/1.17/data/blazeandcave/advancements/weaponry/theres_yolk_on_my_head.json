@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:zombie_head"
+    },
+    "title": {
+      "text": "是谁扔的鸡蛋？"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "向僵尸的头扔鸡蛋"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:weaponry/egging_dude",
+  "rewards": {
+    "function": "bc_rewards:weaponry/theres_yolk_on_my_head"
+  },
+  "criteria": {
+    "egg": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "type": "zombie"
+        },
+        "damage": {
+          "type": {
+            "is_projectile": true,
+            "direct_entity": {
+              "type": "minecraft:egg"
+            }
+          }
+        }
+      }
+    }
+  }
+}

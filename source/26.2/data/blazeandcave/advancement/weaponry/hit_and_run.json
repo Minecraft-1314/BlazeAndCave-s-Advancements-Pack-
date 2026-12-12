@@ -1,0 +1,84 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:minecart"
+    },
+    "title": {
+      "text": "肇事逃逸"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在乘坐高速矿车时，使用矛的冲锋攻击击杀一个生物"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:weaponry/toasted_marshmallow",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/hit_and_run"
+  },
+  "criteria": {
+    "hit_and_run_mainhand": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "blazeandcave:spear",
+              "expected": true
+            }
+          ]
+        },
+        "player": {
+          "equipment": {
+            "mainhand": {
+              "items": "#blazeandcave:spears"
+            }
+          },
+          "vehicle": {
+            "entity_type": "minecart"
+          },
+          "movement": {
+            "speed": {
+              "min": 8
+            }
+          }
+        }
+      }
+    },
+    "hit_and_run_offhand": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "blazeandcave:spear",
+              "expected": true
+            }
+          ]
+        },
+        "player": {
+          "equipment": {
+            "offhand": {
+              "items": "#blazeandcave:spears"
+            }
+          },
+          "vehicle": {
+            "entity_type": "minecart"
+          },
+          "movement": {
+            "speed": {
+              "min": 8
+            }
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "hit_and_run_mainhand",
+      "hit_and_run_offhand"
+    ]
+  ]
+}

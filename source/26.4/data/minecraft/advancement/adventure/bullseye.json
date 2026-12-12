@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:arrow"
+    },
+    "title": {
+      "text": "正中靶心"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "从至少30米外射中标靶的靶心"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:redstone/target_acquired",
+  "rewards": {
+    "function": "bacap_rewards:redstone/bullseye"
+  },
+  "criteria": {
+    "bullseye": {
+      "trigger": "minecraft:target_hit",
+      "conditions": {
+        "signal_strength": 15,
+        "projectile": {
+          "entity": "this",
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "entity_type": "minecraft:arrow",
+            "distance": {
+              "horizontal": {
+                "min": 30
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

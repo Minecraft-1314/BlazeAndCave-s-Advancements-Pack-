@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:stone"
+    },
+    "title": {
+      "text": "现出原形"
+    },
+    "description": {
+      "text": "使用熔炉将圆石烧制成石头"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:building/rock_collection",
+  "rewards": {
+    "function": "bc_rewards:building/its_original_form"
+  },
+  "criteria": {
+    "stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:stone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

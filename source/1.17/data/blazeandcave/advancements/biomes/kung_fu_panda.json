@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:leather_chestplate",
+      "nbt": "{display:{color:16383998}}"
+    },
+    "title": {
+      "text": "功夫熊猫！"
+    },
+    "description": {
+      "text": "被一只生气的熊猫攻击"
+    },
+    "hidden": "false"
+  },
+  "parent": "blazeandcave:biomes/zoologist",
+  "rewards": {
+    "function": "bc_rewards:biomes/kung_fu_panda"
+  },
+  "criteria": {
+    "panda": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "panda"
+        }
+      }
+    }
+  }
+}

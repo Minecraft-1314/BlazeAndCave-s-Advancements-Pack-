@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:repeater"
+    },
+    "title": {
+      "text": "持续的中继器"
+    },
+    "description": {
+      "text": "合成一个红石中继器来延缓信号"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:redstone/powerful_light",
+  "rewards": {
+    "function": "bc_rewards:redstone/repeating_repeater"
+  },
+  "criteria": {
+    "repeater": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:repeater"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

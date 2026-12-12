@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:chest"
+    },
+    "title": {
+      "text": "固定仓库"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成并放置一个箱子来储藏你的物品"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/your_door_was_locked",
+  "rewards": {
+    "function": "bc_rewards:building/stationary_storage"
+  },
+  "criteria": {
+    "chest": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:chest"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:ender_eye"
+    },
+    "title": {
+      "text": "隔墙有眼"
+    },
+    "description": {
+      "text": "跟随末影之眼"
+    }
+  },
+  "parent": "blazeandcave:nether/enders_chest",
+  "rewards": {
+    "function": "bc_rewards:nether/eye_spy"
+  },
+  "criteria": {
+    "in_stronghold": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "stronghold"
+      }
+    }
+  }
+}

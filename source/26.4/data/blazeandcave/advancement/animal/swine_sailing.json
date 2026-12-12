@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:jungle_boat"
+    },
+    "title": {
+      "text": "猪猪航行"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "骑着带鞍的猪在船上坐矿车"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/when_pigs_used_to_fly",
+  "rewards": {
+    "function": "bacap_rewards:animal/swine_sailing"
+  },
+  "criteria": {
+    "swine_sailing": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "vehicle": {
+              "entity_type": "pig",
+              "vehicle": {
+                "entity_type": "#blazeandcave:all_boats",
+                "vehicle": {
+                  "entity_type": "minecart"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

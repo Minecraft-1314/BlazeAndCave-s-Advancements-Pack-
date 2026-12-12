@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:respawn_anchor"
+    },
+    "title": {
+      "text": "抛锚人"
+    },
+    "description": {
+      "color": "green",
+      "text": "用哭泣的黑曜石与荧石合成重生锚，然后放置它"
+    },
+    "announce_to_chat": "true",
+    "frame": "task"
+  },
+  "parent": "minecraft:nether/obtain_crying_obsidian",
+  "rewards": {
+    "function": "bc_rewards:nether/anchorman"
+  },
+  "criteria": {
+    "respawn_anchor": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:respawn_anchor"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:potato"
+    },
+    "title": {
+      "text": "小猪猪 大 进度"
+    },
+    "description": {
+      "color": "green",
+      "text": "让两只猪繁殖，生出这只小猪仔"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/pork_chop",
+  "rewards": {
+    "function": "bacap_rewards:animal/piglets_big_advancement"
+  },
+  "criteria": {
+    "pig": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "entity_type": "minecraft:pig"
+        },
+        "partner": {
+          "entity_type": "minecraft:pig"
+        }
+      }
+    }
+  }
+}

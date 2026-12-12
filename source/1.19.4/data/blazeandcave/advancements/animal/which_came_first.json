@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:egg"
+    },
+    "title": {
+      "text": "先有鸡？"
+    },
+    "description": {
+      "color": "green",
+      "text": "还是先有蛋？"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:animal/so_good",
+  "rewards": {
+    "function": "bc_rewards:animal/which_came_first"
+  },
+  "criteria": {
+    "egg": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:egg"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

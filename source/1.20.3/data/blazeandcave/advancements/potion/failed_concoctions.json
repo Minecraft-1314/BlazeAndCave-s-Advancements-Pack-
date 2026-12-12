@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:potion",
+      "nbt": "{Potion:\"minecraft:thick\"}"
+    },
+    "title": {
+      "text": "失败的混合物"
+    },
+    "description": {
+      "color": "green",
+      "text": "酿造平凡的药水与浓稠的药水"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:potion/root",
+  "rewards": {
+    "function": "bc_rewards:potion/failed_concoctions"
+  },
+  "criteria": {
+    "thick_potion": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": "minecraft:thick"
+      }
+    },
+    "mundane_potion": {
+      "trigger": "minecraft:brewed_potion",
+      "conditions": {
+        "potion": "minecraft:mundane"
+      }
+    }
+  }
+}

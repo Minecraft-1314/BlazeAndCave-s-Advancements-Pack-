@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:snow"
+    },
+    "title": {
+      "text": "我们去猎熊咯"
+    },
+    "description": {
+      "color": "green",
+      "text": "然后被熊猎咯"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/barbearian",
+  "rewards": {
+    "function": "bacap_rewards:biomes/were_going_on_a_bear_hunt"
+  },
+  "criteria": {
+    "polar_bear": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "polar_bear"
+        }
+      }
+    }
+  }
+}

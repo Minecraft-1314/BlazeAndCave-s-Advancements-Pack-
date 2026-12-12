@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dispenser"
+    },
+    "title": {
+      "text": "暴怒的试验品"
+    },
+    "description": {
+      "text": "被一个拥有所有药水效果的生物攻击"
+    },
+    "frame": "challenge"
+  },
+  "parent": "minecraft:nether/all_potions",
+  "rewards": {
+    "function": "bc_rewards:potion/a_furious_test_subject"
+  },
+  "criteria": {
+    "phantom": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "nbt": "{ActiveEffects:[{Id:1b},{Id:2b},{Id:5b},{Id:8b},{Id:10b},{Id:11b},{Id:12b},{Id:13b},{Id:14b},{Id:16b},{Id:18b},{Id:19b},{Id:28b}]}",
+            "distance": {
+              "absolute": {
+                "min": 0.001
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

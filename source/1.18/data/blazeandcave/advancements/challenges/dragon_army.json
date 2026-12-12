@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dragon_head"
+    },
+    "title": {
+      "text": "龙族大军"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "收集一组龙首"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/creepergeddon",
+  "rewards": {
+    "function": "bc_rewards:challenges/dragon_army"
+  },
+  "criteria": {
+    "dragon_head": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dragon_head"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

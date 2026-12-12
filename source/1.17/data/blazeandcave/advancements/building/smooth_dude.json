@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:smooth_stone"
+    },
+    "title": {
+      "text": "滑啊，老兄！"
+    },
+    "description": {
+      "text": "把石头烧制成平滑石头"
+    }
+  },
+  "parent": "blazeandcave:building/its_original_form",
+  "rewards": {
+    "function": "bc_rewards:building/smooth_dude"
+  },
+  "criteria": {
+    "smooth_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:smooth_stone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

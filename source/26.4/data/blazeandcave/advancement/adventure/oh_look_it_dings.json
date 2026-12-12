@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bell"
+    },
+    "title": {
+      "text": "你看，它会响！"
+    },
+    "description": {
+      "color": "green",
+      "text": "敲响村庄里的钟"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/do_you_want_to_trade",
+  "rewards": {
+    "function": "bacap_rewards:adventure/oh_look_it_dings"
+  },
+  "criteria": {
+    "bell": {
+      "trigger": "minecraft:any_block_use",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:bell"
+              ]
+            },
+            "structures": "#blazeandcave:village"
+          }
+        }
+      }
+    }
+  }
+}

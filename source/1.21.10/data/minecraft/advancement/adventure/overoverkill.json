@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:deepslate_redstone_ore"
+    },
+    "title": {
+      "text": "绝地流星锤！"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "使用重锤一次攻击造成50颗心的伤害"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:weaponry/nice_to_mace_you",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/meteor_strike"
+  },
+  "criteria": {
+    "overoverkill": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "direct_entity": {
+              "type": "minecraft:player",
+              "equipment": {
+                "mainhand": {
+                  "items": "minecraft:mace"
+                }
+              }
+            },
+            "tags": [
+              {
+                "id": "minecraft:mace_smash",
+                "expected": true
+              }
+            ]
+          },
+          "dealt": {
+            "min": 100
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_leggings",
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "text": "沉默但致命"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "在迅捷 II 的效果下，穿着带有迅捷潜行 III 的护腿在幽匿块上潜行和冲刺，如果你勇敢的话可以尝试把这条进度的描述以红色有角六倍速的速度快速地复述六次"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:enchanting/like_a_ninja",
+  "rewards": {
+    "function": "bacap_rewards:enchanting/silent_but_deadly"
+  },
+  "criteria": {
+    "silent_but_deadly": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "predicate": {
+                "stepping_on": {
+                  "block": {
+                    "blocks": [
+                      "minecraft:sculk"
+                    ]
+                  }
+                },
+                "equipment": {
+                  "legs": {
+                    "predicates": {
+                      "enchantments": [
+                        {
+                          "enchantments": "minecraft:swift_sneak",
+                          "levels": {
+                            "min": 3
+                          }
+                        }
+                      ]
+                    }
+                  }
+                },
+                "effects": {
+                  "minecraft:speed": {
+                    "amplifier": {
+                      "min": 1
+                    }
+                  }
+                },
+                "flags": {
+                  "is_sneaking": true,
+                  "is_sprinting": true
+                }
+              },
+              "entity": "this"
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:type_specific/player": {
+                    "gamemode": [
+                      "spectator"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:piglin_spawn_egg"
+    },
+    "title": {
+      "text": "我们找到一只活的！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "把一只猪灵安全地带到主世界……然后从永恒的僵尸化过程中解救出来"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/cultural_misunderstandings",
+  "rewards": {
+    "function": "bacap_rewards:nether/we_got_a_live_one"
+  },
+  "criteria": {
+    "killed_piglin": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "entity_type": "#blazeandcave:piglins",
+              "location": {
+                "dimension": "overworld"
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

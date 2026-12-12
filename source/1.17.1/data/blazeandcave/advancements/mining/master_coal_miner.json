@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:coal_block"
+    },
+    "title": {
+      "text": "不辞辛劳的煤矿工"
+    },
+    "description": {
+      "text": "挖掘足够的煤来合成一组煤块"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/coal_miner",
+  "rewards": {
+    "function": "bc_rewards:mining/master_coal_miner"
+  },
+  "criteria": {
+    "coal": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:coal_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

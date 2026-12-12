@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dragon_breath"
+    },
+    "title": {
+      "text": "魔女审判"
+    },
+    "description": {
+      "text": "雷击一名村民"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:enchanting/zeus",
+  "rewards": {
+    "function": "bc_rewards:enchanting/very_very_frightening"
+  },
+  "criteria": {
+    "struck_villager": {
+      "trigger": "minecraft:channeled_lightning",
+      "conditions": {
+        "victims": [
+          {
+            "type": "minecraft:villager"
+          }
+        ]
+      }
+    }
+  }
+}

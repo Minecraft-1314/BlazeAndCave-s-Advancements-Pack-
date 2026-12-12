@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:mangrove_fence"
+    },
+    "title": {
+      "text": "动物王国"
+    },
+    "description": {
+      "text": "将每种动物的个体带到同一个地方（让它们都在你附近 32 个方块内）"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "minecraft:husbandry/bred_all_animals",
+  "rewards": {
+    "function": "bc_rewards:animal/animal_kingdom"
+  },
+  "criteria": {
+    "animal_kingdom": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

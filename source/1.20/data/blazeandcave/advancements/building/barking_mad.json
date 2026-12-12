@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_wood"
+    },
+    "title": {
+      "text": "韧皮纤维"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成一个树皮方块"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/a_good_start",
+  "rewards": {
+    "function": "bc_rewards:building/barking_mad"
+  },
+  "criteria": {
+    "oak_wood": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "oak_wood",
+              "spruce_wood",
+              "birch_wood",
+              "jungle_wood",
+              "acacia_wood",
+              "dark_oak_wood",
+              "mangrove_wood",
+              "cherry_wood",
+              "crimson_hyphae",
+              "warped_hyphae"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

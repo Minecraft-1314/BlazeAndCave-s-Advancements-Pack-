@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:allay_spawn_egg"
+    },
+    "title": {
+      "text": "悦灵同盟"
+    },
+    "description": {
+      "color": "green",
+      "text": "从掠夺者前哨站或林地府邸营救一只悦灵并给它一些用来玩的东西"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/out_of_posts",
+  "rewards": {
+    "function": "bacap_rewards:adventure/allayance"
+  },
+  "criteria": {
+    "allay": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "type": "minecraft:allay"
+            },
+            "entity": "this"
+          }
+        ]
+      }
+    }
+  }
+}

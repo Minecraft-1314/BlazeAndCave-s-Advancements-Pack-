@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bell"
+    },
+    "title": {
+      "text": "闹钟之声"
+    },
+    "description": {
+      "text": "当村庄被敌人入侵时敲响钟声"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:adventure/were_being_attacked",
+  "rewards": {
+    "function": "bc_rewards:adventure/sound_the_alarm"
+  },
+  "criteria": {
+    "sound_the_alarm": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

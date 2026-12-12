@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:wheat"
+    },
+    "title": {
+      "text": "种群恢复"
+    },
+    "description": {
+      "text": "使用小麦繁殖两头牛"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:animal/high_steaks",
+  "rewards": {
+    "function": "bc_rewards:animal/repopulation"
+  },
+  "criteria": {
+    "cow": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:cow"
+        },
+        "partner": {
+          "type": "minecraft:cow"
+        }
+      }
+    }
+  }
+}

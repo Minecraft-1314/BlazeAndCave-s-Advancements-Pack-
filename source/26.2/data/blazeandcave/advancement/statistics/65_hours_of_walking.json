@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_boots"
+    },
+    "title": {
+      "bold": true,
+      "extra": [
+        {
+          "text": " "
+        },
+        {
+          "bold": false,
+          "text": "小时的行走"
+        }
+      ],
+      "text": "65"
+    },
+    "description": {
+      "color": "light_purple",
+      "text": "累计行走1000千米，数据控将不再属于恶臭的超级挑战！"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge",
+    "hidden": true
+  },
+  "parent": "blazeandcave:statistics/i_enjoy_long_walks_and_playing_minecraft",
+  "rewards": {
+    "function": "bacap_rewards:statistics/65_hours_of_walking"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "minecraft:type_specific/player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:walk_one_cm",
+                "value": {
+                  "min": 100000000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

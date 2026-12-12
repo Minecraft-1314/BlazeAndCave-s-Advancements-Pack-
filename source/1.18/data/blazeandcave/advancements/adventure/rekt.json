@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_bars"
+    },
+    "title": {
+      "text": "体无完肤"
+    },
+    "description": {
+      "text": "被一只保卫村民自然生成的铁傀儡杀死"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:adventure/murderer",
+  "rewards": {
+    "function": "bc_rewards:adventure/rekt"
+  },
+  "criteria": {
+    "iron_golem": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "iron_golem"
+        }
+      }
+    }
+  }
+}

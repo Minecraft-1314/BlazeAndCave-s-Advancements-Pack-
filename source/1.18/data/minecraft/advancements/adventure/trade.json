@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:emerald"
+    },
+    "title": {
+      "text": "成交！"
+    },
+    "description": {
+      "text": "成功与一名村民进行交易"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:adventure/do_you_want_to_trade",
+  "rewards": {
+    "function": "bc_rewards:adventure/what_a_deal"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "villager": {
+          "type": "villager"
+        }
+      }
+    }
+  }
+}

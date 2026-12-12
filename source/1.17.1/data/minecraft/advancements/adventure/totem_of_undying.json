@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:totem_of_undying",
+      "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",lvl:1}]}"
+    },
+    "title": {
+      "text": "超越生死"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "利用不死图腾逃离死神"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/wololo",
+  "rewards": {
+    "function": "bc_rewards:adventure/postmortal"
+  },
+  "criteria": {
+    "used_totem": {
+      "trigger": "minecraft:used_totem",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:totem_of_undying"
+          ]
+        }
+      }
+    }
+  }
+}

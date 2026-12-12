@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:obsidian"
+    },
+    "title": {
+      "text": "黑曜石矿工"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖掘一组黑曜石（这可能需要点时间）"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "minecraft:story/enter_the_nether",
+  "rewards": {
+    "function": "bc_rewards:mining/obsidian_miner"
+  },
+  "criteria": {
+    "obsidian": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:obsidian"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

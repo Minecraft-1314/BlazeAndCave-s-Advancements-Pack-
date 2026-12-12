@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:mace"
+    },
+    "title": {
+      "text": "你这姿势不对"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在向上漂浮时用重锤击杀一只生物"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:end/unstoppable_force_vs_immovable_object",
+  "rewards": {
+    "function": "bacap_rewards:end/youre_doing_it_wrong"
+  },
+  "criteria": {
+    "ghast": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "source_entity": {
+            "equipment": {
+              "mainhand": {
+                "items": "minecraft:mace"
+              }
+            },
+            "effects": {
+              "minecraft:levitation": {
+                "amplifier": {
+                  "min": 0
+                }
+              }
+            }
+          },
+          "tags": [
+            {
+              "id": "minecraft:is_player_attack",
+              "expected": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

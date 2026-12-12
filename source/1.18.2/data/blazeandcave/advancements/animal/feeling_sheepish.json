@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cooked_mutton"
+    },
+    "title": {
+      "text": "胆小怕事的绵羊"
+    },
+    "description": {
+      "text": "这是只公羊的故事"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:animal/wooly",
+  "rewards": {
+    "function": "bc_rewards:animal/feeling_sheepish"
+  },
+  "criteria": {
+    "cooked_mutton": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:cooked_mutton"
+          ]
+        }
+      }
+    }
+  }
+}

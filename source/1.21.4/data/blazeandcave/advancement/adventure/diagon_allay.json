@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:potion",
+      "nbt": "{CustomPotionColor:8453375}"
+    },
+    "title": {
+      "text": "转角遇到悦灵"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "让悦灵在深暗之域中为您送上药水"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/budget_vex",
+  "rewards": {
+    "function": "bacap_rewards:adventure/diagon_allay"
+  },
+  "criteria": {
+    "diagon_allay": {
+      "trigger": "minecraft:thrown_item_picked_up_by_player",
+      "conditions": {
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:allay"
+            }
+          }
+        ],
+        "item": {
+          "items": [
+            "minecraft:potion",
+            "minecraft:splash_potion",
+            "minecraft:lingering_potion"
+          ]
+        },
+        "player": [
+          {
+            "condition": "minecraft:any_of",
+            "terms": [
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "biomes": "minecraft:deep_dark"
+                  }
+                }
+              },
+              {
+                "condition": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "location": {
+                    "structures": "minecraft:ancient_city"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

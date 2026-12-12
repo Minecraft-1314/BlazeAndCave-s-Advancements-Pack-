@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:shroomlight"
+    },
+    "title": {
+      "text": "光年！"
+    },
+    "description": {
+      "text": "用菌光体照亮一片区域"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:building/glowing",
+  "rewards": {
+    "function": "bc_rewards:building/shroom_lightyear"
+  },
+  "criteria": {
+    "shroomlight": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:shroomlight"
+      }
+    }
+  }
+}

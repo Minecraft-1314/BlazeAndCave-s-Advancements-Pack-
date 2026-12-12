@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:trial_key"
+    },
+    "title": {
+      "text": "珍藏密敛"
+    },
+    "description": {
+      "color": "green",
+      "text": "用试炼钥匙解锁宝库"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:adventure/minecraft_trials_edition",
+  "rewards": {
+    "function": "bacap_rewards:adventure/under_lock_and_key"
+  },
+  "criteria": {
+    "under_lock_and_key": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:location_check",
+              "predicate": {
+                "block": {
+                  "blocks": "minecraft:vault",
+                  "state": {
+                    "ominous": "false"
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "items": "minecraft:trial_key"
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

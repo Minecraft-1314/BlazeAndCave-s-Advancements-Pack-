@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:big_dripleaf"
+    },
+    "title": {
+      "text": "猝不及防"
+    },
+    "description": {
+      "text": "在大型垂滴叶上跌落"
+    }
+  },
+  "parent": "blazeandcave:adventure/this_dirt_is_dirtier",
+  "rewards": {
+    "function": "bc_rewards:adventure/leaflet_drop"
+  },
+  "criteria": {
+    "big_dripleaf": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "block": {
+          "blocks": [
+            "minecraft:big_dripleaf"
+          ],
+          "state": {
+            "tilt": "full"
+          }
+        }
+      }
+    }
+  }
+}

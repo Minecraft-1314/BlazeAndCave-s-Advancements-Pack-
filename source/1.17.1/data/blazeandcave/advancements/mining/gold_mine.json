@@ -1,0 +1,101 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:gold_ore"
+    },
+    "title": {
+      "text": "金矿脉"
+    },
+    "description": {
+      "text": "在恶地生物群系的表面找到废弃矿井"
+    }
+  },
+  "parent": "blazeandcave:mining/eeuuwww",
+  "rewards": {
+    "function": "bc_rewards:mining/gold_mine"
+  },
+  "criteria": {
+    "badlands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:badlands",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        }
+      }
+    },
+    "badlands_plateau": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:badlands_plateau",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        }
+      }
+    },
+    "wooded_badlands_plateau": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:wooded_badlands_plateau",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        }
+      }
+    },
+    "eroded_badlands": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:eroded_badlands",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        }
+      }
+    },
+    "modified_badlands_plateau": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:modified_badlands_plateau",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        }
+      }
+    },
+    "modified_wooded_badlands_plateau": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft",
+        "biome": "minecraft:modified_wooded_badlands_plateau",
+        "position": {
+          "y": {
+            "min": 64
+          }
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "badlands",
+      "badlands_plateau",
+      "wooded_badlands_plateau",
+      "eroded_badlands",
+      "modified_badlands_plateau",
+      "modified_wooded_badlands_plateau"
+    ]
+  ]
+}

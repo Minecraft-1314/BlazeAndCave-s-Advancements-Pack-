@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:pumpkin"
+    },
+    "title": {
+      "text": "天然雕琢"
+    },
+    "description": {
+      "text": "收获一些鬼脸南瓜"
+    }
+  },
+  "parent": "minecraft:husbandry/plant_seed",
+  "rewards": {
+    "function": "bc_rewards:farming/naturally_carved"
+  },
+  "criteria": {
+    "pumpkin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:pumpkin"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

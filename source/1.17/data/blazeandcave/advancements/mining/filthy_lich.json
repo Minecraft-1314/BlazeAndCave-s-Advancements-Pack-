@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:glow_lichen"
+    },
+    "title": {
+      "text": "肮脏的巫妖"
+    },
+    "description": {
+      "text": "在地下洞穴中用剪刀采集发光地衣"
+    }
+  },
+  "parent": "blazeandcave:mining/spelunker",
+  "rewards": {
+    "function": "bc_rewards:mining/filthy_lich"
+  },
+  "criteria": {
+    "glow_lichen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:glow_lichen"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

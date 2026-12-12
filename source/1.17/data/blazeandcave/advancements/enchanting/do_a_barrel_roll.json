@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:water_bucket"
+    },
+    "title": {
+      "text": "像个桶一样滚一圈！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "使用三叉戟获得激流，这样你就可以在水中射击自己"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/boomerang",
+  "rewards": {
+    "function": "bc_rewards:enchanting/do_a_barrel_roll"
+  },
+  "criteria": {
+    "riptide": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:trident"
+            ],
+            "enchantments": [
+              {
+                "enchantment": "minecraft:riptide"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:beehive"
+    },
+    "title": {
+      "text": "蜂窝意识"
+    },
+    "description": {
+      "color": "green",
+      "text": "用木板和蜂巢合成一个蜂箱并放置它"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/safely_harvest_honey",
+  "rewards": {
+    "function": "bacap_rewards:animal/hive_mind"
+  },
+  "criteria": {
+    "beehive": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:beehive"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bow"
+    },
+    "title": {
+      "text": "离我远点！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用箭杀死一只苦力怕"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:monsters/what_a_creep",
+  "rewards": {
+    "function": "bc_rewards:monsters/keep_your_distance"
+  },
+  "criteria": {
+    "creeper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "minecraft:is_projectile",
+              "expected": true
+            }
+          ],
+          "direct_entity": {
+            "type": "#blazeandcave:arrows"
+          }
+        },
+        "entity": {
+          "type": "creeper"
+        }
+      }
+    }
+  }
+}

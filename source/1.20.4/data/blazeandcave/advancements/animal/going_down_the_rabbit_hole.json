@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:rabbit_hide"
+    },
+    "title": {
+      "text": "沉沦于这迷幻的兔窝"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "把一只兔子带到世界的底层，然后杀掉它"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/getting_into_a_stew",
+  "rewards": {
+    "function": "bc_rewards:animal/going_down_the_rabbit_hole"
+  },
+  "criteria": {
+    "rabbit": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "rabbit",
+          "location": {
+            "position": {
+              "y": {
+                "max": -59.5
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

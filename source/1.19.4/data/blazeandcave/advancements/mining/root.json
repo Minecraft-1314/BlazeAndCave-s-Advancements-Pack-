@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cobblestone"
+    },
+    "title": {
+      "text": "采矿"
+    },
+    "description": {
+      "color": "green",
+      "text": "挖掘地下，收集资源"
+    },
+    "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+    "show_toast": false,
+    "announce_to_chat": "false"
+  },
+  "rewards": {
+    "function": "bc_rewards:mining/root"
+  },
+  "criteria": {
+    "pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:pickaxes"
+          }
+        ]
+      }
+    }
+  }
+}

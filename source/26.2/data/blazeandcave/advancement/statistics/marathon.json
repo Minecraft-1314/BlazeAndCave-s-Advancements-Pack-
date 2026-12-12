@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:grass_block"
+    },
+    "title": {
+      "text": "马拉松"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "跑步42.195公里"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:statistics/natural_sprinter",
+  "rewards": {
+    "function": "bacap_rewards:statistics/marathon"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "minecraft:type_specific/player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:sprint_one_cm",
+                "value": {
+                  "min": 4219500
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

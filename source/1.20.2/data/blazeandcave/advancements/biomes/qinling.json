@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:brown_dye"
+    },
+    "title": {
+      "text": "秦岭"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "繁殖一只少见的棕色熊猫"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/zoologist",
+  "rewards": {
+    "function": "bc_rewards:biomes/qinling"
+  },
+  "criteria": {
+    "panda": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "child": {
+          "type": "minecraft:panda",
+          "nbt": "{MainGene:\"brown\",HiddenGene:\"brown\"}"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:tuff"
+    },
+    "title": {
+      "text": "凝灰岩凝灰"
+    },
+    "description": {
+      "color": "green",
+      "text": "在地下深处开采一些凝灰岩"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:mining/deep_slate_nine",
+  "rewards": {
+    "function": "bc_rewards:mining/tuff_stuff"
+  },
+  "criteria": {
+    "tuff": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:tuff"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

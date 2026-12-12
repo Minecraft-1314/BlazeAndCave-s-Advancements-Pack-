@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cobweb"
+    },
+    "title": {
+      "text": "噫！呜！"
+    },
+    "description": {
+      "color": "green",
+      "text": "被蜘蛛网粘住"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/this_is_mine_now",
+  "rewards": {
+    "function": "bacap_rewards:mining/eeuuwww"
+  },
+  "criteria": {
+    "cobweb": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "blocks": "minecraft:cobweb"
+      }
+    }
+  }
+}

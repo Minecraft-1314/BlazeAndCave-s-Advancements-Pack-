@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_boat"
+    },
+    "title": {
+      "text": "雪龙号"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成并乘坐一艘船在公海上航行"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/just_keep_swimming",
+  "rewards": {
+    "function": "bacap_rewards:biomes/boaty_mcboatface"
+  },
+  "criteria": {
+    "boat": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "vehicle": {
+              "entity_type": "#blazeandcave:all_boats"
+            }
+          },
+          "entity": "this"
+        }
+      }
+    }
+  }
+}

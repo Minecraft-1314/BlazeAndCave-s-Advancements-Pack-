@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:turtle_spawn_egg"
+    },
+    "title": {
+      "text": "海龟军团"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一堆盾片"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/save_the_turtles",
+  "rewards": {
+    "function": "bc_rewards:animal/turtle_army"
+  },
+  "criteria": {
+    "scute": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:scute"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

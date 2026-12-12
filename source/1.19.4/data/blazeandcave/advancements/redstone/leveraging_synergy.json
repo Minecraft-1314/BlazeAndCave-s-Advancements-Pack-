@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lever"
+    },
+    "title": {
+      "text": "杠杆原理"
+    },
+    "description": {
+      "color": "green",
+      "text": "拉下拉杆"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:redstone/click",
+  "rewards": {
+    "function": "bc_rewards:redstone/leveraging_synergy"
+  },
+  "criteria": {
+    "lever": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "block": {
+            "blocks": [
+              "minecraft:lever"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

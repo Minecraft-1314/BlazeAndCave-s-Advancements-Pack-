@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cauldron"
+    },
+    "title": {
+      "text": "巫师之战"
+    },
+    "description": {
+      "text": "在沼泽中找到女巫小屋"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:adventure/tomb_raider",
+  "rewards": {
+    "function": "bc_rewards:adventure/witchcraft"
+  },
+  "criteria": {
+    "swamp_hut": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "swamp_hut",
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

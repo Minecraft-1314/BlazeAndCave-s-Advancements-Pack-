@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:composter"
+    },
+    "title": {
+      "text": "垃圾也行！"
+    },
+    "description": {
+      "text": "用木板合成一个堆肥桶并放置它"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "minecraft:husbandry/plant_seed",
+  "rewards": {
+    "function": "bc_rewards:farming/the_garbage_will_do"
+  },
+  "criteria": {
+    "composter": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:composter"
+      }
+    }
+  }
+}

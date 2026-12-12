@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:copper_golem_statue",
+      "components": {
+        "minecraft:block_state": {
+          "copper_golem_pose": "running"
+        }
+      }
+    },
+    "title": {
+      "text": "哔哔啵啵"
+    },
+    "description": {
+      "color": "green",
+      "text": "建造一个铜傀儡"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/youll_never_take_me_alive_copper",
+  "rewards": {
+    "function": "bacap_rewards:mining/beep_bop"
+  },
+  "criteria": {
+    "summoned": {
+      "trigger": "minecraft:summoned_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:copper_golem"
+          }
+        }
+      }
+    }
+  }
+}

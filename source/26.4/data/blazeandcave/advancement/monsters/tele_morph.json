@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": {
+      "text": "传送形态"
+    },
+    "description": {
+      "color": "green",
+      "text": "传送到一只生物中来伤害它"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:monsters/ender_worm",
+  "rewards": {
+    "function": "bacap_rewards:monsters/tele_morph"
+  },
+  "criteria": {
+    "ender_pearl": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "tags": [
+              {
+                "id": "#minecraft:is_projectile",
+                "expected": true
+              }
+            ],
+            "direct_entity": {
+              "entity_type": "minecraft:ender_pearl"
+            }
+          }
+        }
+      }
+    }
+  }
+}

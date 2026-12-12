@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:honeycomb"
+    },
+    "title": {
+      "text": "就此停笔"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用蜂蜡给告示牌涂蜡，使字迹定型"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/hanging_around",
+  "rewards": {
+    "function": "bacap_rewards:building/sign_off"
+  },
+  "criteria": {
+    "honeycomb": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "#minecraft:all_signs"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": [
+                "minecraft:honeycomb"
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

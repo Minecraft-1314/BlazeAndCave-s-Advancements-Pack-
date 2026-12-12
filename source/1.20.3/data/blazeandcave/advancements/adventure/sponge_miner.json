@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sponge"
+    },
+    "title": {
+      "text": "海绵宝宝"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "从海底神殿收集一组海绵"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/dry_spell",
+  "rewards": {
+    "function": "bc_rewards:adventure/sponge_miner"
+  },
+  "criteria": {
+    "sponge": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sponge"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

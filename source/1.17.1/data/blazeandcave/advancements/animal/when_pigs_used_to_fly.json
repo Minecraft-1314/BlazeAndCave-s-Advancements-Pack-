@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:carrot_on_a_stick"
+    },
+    "title": {
+      "text": "当猪飞的时候"
+    },
+    "description": {
+      "text": "制作一个胡萝卜钓竿，这样你就可以骑着猪跳下悬崖"
+    }
+  },
+  "parent": "blazeandcave:animal/pork_chop",
+  "rewards": {
+    "function": "bc_rewards:animal/when_pigs_used_to_fly"
+  },
+  "criteria": {
+    "tropical_fish": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:carrot_on_a_stick"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

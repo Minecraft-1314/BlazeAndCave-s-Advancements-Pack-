@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dark_oak_door"
+    },
+    "title": {
+      "text": "精神病院"
+    },
+    "description": {
+      "text": "找到林地府邸"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:adventure/treasure_map",
+  "rewards": {
+    "function": "bc_rewards:adventure/house_of_psychos"
+  },
+  "criteria": {
+    "mansion": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mansion",
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:piston"
+    },
+    "title": {
+      "text": "盗梦空间"
+    },
+    "description": {
+      "text": "建造一个可以破下界基岩层的机器"
+    },
+    "frame": "challenge"
+  },
+  "parent": "minecraft:nether/fast_travel",
+  "rewards": {
+    "function": "bc_rewards:nether/inception"
+  },
+  "criteria": {
+    "enter_cave": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "block": {
+          "tag": "minecraft:non_underwater_blocks"
+        },
+        "position": {
+          "y": {
+            "min": 127,
+            "max": 127.9999
+          }
+        },
+        "dimension": "the_nether"
+      }
+    }
+  }
+}

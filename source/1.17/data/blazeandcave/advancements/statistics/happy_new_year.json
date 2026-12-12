@@ -1,0 +1,23 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:firework_rocket"
+    },
+    "title": {
+      "text": "新年快乐!"
+    },
+    "description": {
+      "text": "玩《我的世界》一整年"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/passing_the_time",
+  "rewards": {
+    "function": "bc_rewards:statistics/happy_new_year"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

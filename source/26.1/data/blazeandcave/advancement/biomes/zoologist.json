@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:panda_spawn_egg"
+    },
+    "title": {
+      "text": "动物学家"
+    },
+    "description": {
+      "color": "green",
+      "text": "繁殖两只熊猫以获得一只熊猫宝宝"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/construction_worker",
+  "rewards": {
+    "function": "bacap_rewards:biomes/zoologist"
+  },
+  "criteria": {
+    "panda": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:panda"
+        },
+        "partner": {
+          "type": "minecraft:panda"
+        }
+      }
+    }
+  }
+}

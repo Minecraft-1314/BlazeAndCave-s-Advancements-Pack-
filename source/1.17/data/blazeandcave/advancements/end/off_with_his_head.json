@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dragon_head"
+    },
+    "title": {
+      "text": "拖出去，斩了！"
+    },
+    "description": {
+      "text": "从末地船的船首收集一个龙首"
+    }
+  },
+  "parent": "minecraft:end/find_end_city",
+  "rewards": {
+    "function": "bc_rewards:end/off_with_his_head"
+  },
+  "criteria": {
+    "chorus_fruit": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dragon_head"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

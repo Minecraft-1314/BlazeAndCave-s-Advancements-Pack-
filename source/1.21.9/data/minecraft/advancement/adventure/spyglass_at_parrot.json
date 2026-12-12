@@ -1,0 +1,45 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spyglass"
+    },
+    "title": {
+      "text": "那是鸟吗？"
+    },
+    "description": {
+      "color": "green",
+      "text": "透过望远镜观察鹦鹉"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/chatterbox",
+  "rewards": {
+    "function": "bacap_rewards:animal/is_it_a_bird"
+  },
+  "criteria": {
+    "spyglass_at_parrot": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "looking_at": {
+                  "type": "minecraft:parrot"
+                }
+              }
+            },
+            "entity": "this"
+          }
+        ],
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        }
+      }
+    }
+  }
+}

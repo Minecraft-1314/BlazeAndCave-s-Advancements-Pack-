@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:powder_snow_bucket"
+    },
+    "title": {
+      "text": "两极对立"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在下界里冻伤"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/hells_bells",
+  "rewards": {
+    "function": "bc_rewards:nether/polar_opposites"
+  },
+  "criteria": {
+    "nether_freeze": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:powder_snow",
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "dimension": "the_nether"
+              },
+              "nbt": "{TicksFrozen:140}"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

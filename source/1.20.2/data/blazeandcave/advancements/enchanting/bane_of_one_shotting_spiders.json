@@ -1,0 +1,62 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:spider_eye"
+    },
+    "title": {
+      "text": "秒蛛杀手"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "获得节肢杀手V魔咒"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/undead_slayer",
+  "rewards": {
+    "function": "bc_rewards:enchanting/bane_of_one_shotting_spiders"
+  },
+  "criteria": {
+    "bane_of_arthropods": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "enchantments": [
+              {
+                "enchantment": "minecraft:bane_of_arthropods",
+                "levels": {
+                  "min": 5
+                }
+              }
+            ]
+          }
+        ]
+      }
+    },
+    "bane_of_arthropods_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "stored_enchantments": [
+              {
+                "enchantment": "minecraft:bane_of_arthropods",
+                "levels": {
+                  "min": 5
+                }
+              }
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "bane_of_arthropods",
+      "bane_of_arthropods_book"
+    ]
+  ]
+}

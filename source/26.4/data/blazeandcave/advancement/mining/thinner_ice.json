@@ -1,0 +1,59 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:brittle_ice"
+    },
+    "title": {
+      "text": "冰更薄！"
+    },
+    "description": {
+      "color": "green",
+      "text": "站在即将破裂的脆冰上"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/glaciator",
+  "rewards": {
+    "function": "bacap_rewards:mining/thinner_ice"
+  },
+  "criteria": {
+    "thinner_ice": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "stepping_on": {
+                  "block": {
+                    "blocks": "minecraft:brittle_ice",
+                    "state": {
+                      "age": "3"
+                    }
+                  }
+                }
+              }
+            },
+            {
+              "type": "minecraft:inverted",
+              "term": {
+                "type": "minecraft:entity_properties",
+                "entity": "this",
+                "predicate": {
+                  "minecraft:type_specific/player": {
+                    "gamemode": [
+                      "spectator"
+                    ]
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cake"
+    },
+    "title": {
+      "text": "生日快乐！"
+    },
+    "description": {
+      "color": "green",
+      "text": "将蜡烛插在蛋糕上"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/setting_up_the_mood",
+  "rewards": {
+    "function": "bc_rewards:building/happy_birthday"
+  },
+  "criteria": {
+    "candle_cake": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": {
+          "block": {
+            "tag": "minecraft:candle_cakes"
+          }
+        },
+        "item": {
+          "tag": "minecraft:candles"
+        }
+      }
+    }
+  }
+}

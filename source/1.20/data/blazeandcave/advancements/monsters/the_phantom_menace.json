@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:phantom_membrane"
+    },
+    "title": {
+      "text": "幻翼恐吓"
+    },
+    "description": {
+      "color": "green",
+      "text": "被幻翼攻击"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:adventure/kill_a_mob",
+  "rewards": {
+    "function": "bc_rewards:monsters/the_phantom_menace"
+  },
+  "criteria": {
+    "phantom": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "source_entity": {
+            "type": "phantom"
+          }
+        }
+      }
+    }
+  }
+}

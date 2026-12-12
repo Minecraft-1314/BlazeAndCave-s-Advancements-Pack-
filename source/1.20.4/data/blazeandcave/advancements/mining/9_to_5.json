@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:music_disc_5"
+    },
+    "title": {
+      "text": "造九完五"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集足够的唱片碎片来合成一张发出神秘声响的唱片"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/death_pointer",
+  "rewards": {
+    "function": "bc_rewards:mining/9_to_5"
+  },
+  "criteria": {
+    "music_disc_5": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:music_disc_5"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

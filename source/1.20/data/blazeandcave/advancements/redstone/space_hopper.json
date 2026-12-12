@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:hopper"
+    },
+    "title": {
+      "text": "空间漏斗"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成一个漏斗用来传输物品"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:redstone/repeating_repeater",
+  "rewards": {
+    "function": "bc_rewards:redstone/space_hopper"
+  },
+  "criteria": {
+    "hopper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:hopper"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

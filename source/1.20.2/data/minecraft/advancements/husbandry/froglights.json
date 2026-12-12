@@ -1,0 +1,73 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:verdant_froglight"
+    },
+    "title": {
+      "text": "炽热！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用三种颜色的蛙明灯照亮一片区域"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:building/cerulean",
+  "rewards": {
+    "function": "bc_rewards:building/incandescent"
+  },
+  "criteria": {
+    "verdant_froglight": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:verdant_froglight"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "ochre_froglight": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:ochre_froglight"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    },
+    "pearlescent_froglight": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:pearlescent_froglight"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "把你打得满地找牙"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "获得击退和冲击魔咒"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/armor_for_the_masses",
+  "rewards": {
+    "function": "bc_rewards:enchanting/knocking_your_socks_off"
+  },
+  "criteria": {
+    "knockback": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "enchantments": [
+                {
+                  "enchantment": "minecraft:knockback"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "punch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "enchantments": [
+                {
+                  "enchantment": "minecraft:punch"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "knockback_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "stored_enchantments": [
+                {
+                  "enchantment": "minecraft:knockback"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    },
+    "punch_book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "predicates": {
+              "stored_enchantments": [
+                {
+                  "enchantment": "minecraft:punch"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "knockback",
+      "knockback_book"
+    ],
+    [
+      "punch",
+      "punch_book"
+    ]
+  ]
+}

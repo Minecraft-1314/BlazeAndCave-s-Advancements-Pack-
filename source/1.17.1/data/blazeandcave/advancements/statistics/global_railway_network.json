@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:command_block_minecart"
+    },
+    "title": {
+      "text": "全球铁道"
+    },
+    "description": {
+      "text": "乘坐矿车行驶 100 公里"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/i_like_trains",
+  "rewards": {
+    "function": "bc_rewards:statistics/global_railway_network"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:minecart_one_cm",
+                "value": {
+                  "min": 10000000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

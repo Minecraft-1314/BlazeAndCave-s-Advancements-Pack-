@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:leather_leggings",
+      "nbt": "{display:{color:3847130}}"
+    },
+    "title": {
+      "text": "深水炸弹"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "从至少50格高的山崖上下落，然后潜入水中"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/boaty_mcboatface",
+  "rewards": {
+    "function": "bc_rewards:biomes/dive_bomb"
+  },
+  "criteria": {
+    "dive_bomb": {
+      "trigger": "minecraft:fall_from_height",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "stepping_on": {
+                "block": {
+                  "blocks": [
+                    "minecraft:water"
+                  ]
+                }
+              }
+            },
+            "entity": "this"
+          }
+        ],
+        "distance": {
+          "y": {
+            "min": 50
+          }
+        }
+      }
+    }
+  }
+}

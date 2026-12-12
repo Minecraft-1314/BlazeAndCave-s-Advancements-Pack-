@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bowl"
+    },
+    "title": {
+      "text": "已经在做了"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "吃炖兔肉，然后在接下来的 3 个游戏天内避免进食"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:animal/going_down_the_rabbit_hole",
+  "rewards": {
+    "function": "bc_rewards:animal/just_keeps_going"
+  },
+  "criteria": {
+    "just_keeps_going": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

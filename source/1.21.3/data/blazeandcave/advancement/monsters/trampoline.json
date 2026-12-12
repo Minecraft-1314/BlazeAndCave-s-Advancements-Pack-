@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:slime_block"
+    },
+    "title": {
+      "text": "蹦床"
+    },
+    "description": {
+      "color": "green",
+      "text": "从至少30个方块高的地方跳到一个黏液块上"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:monsters/gelatinous_cube",
+  "rewards": {
+    "function": "bc_rewards:monsters/trampoline"
+  },
+  "criteria": {
+    "slime_block": {
+      "trigger": "minecraft:fall_from_height",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "stepping_on": {
+                "block": {
+                  "blocks": [
+                    "minecraft:slime_block"
+                  ]
+                }
+              }
+            },
+            "entity": "this"
+          }
+        ],
+        "distance": {
+          "y": {
+            "min": 30
+          }
+        }
+      }
+    }
+  }
+}

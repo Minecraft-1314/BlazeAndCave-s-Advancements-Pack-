@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_ingot"
+    },
+    "title": {
+      "text": "日常修缮"
+    },
+    "description": {
+      "color": "green",
+      "text": "用铁锭修复一个破损的铁傀儡"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:adventure/summon_iron_golem",
+  "rewards": {
+    "function": "bc_rewards:adventure/your_daily_fix"
+  },
+  "criteria": {
+    "iron_golem": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:iron_ingot"
+          ]
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:iron_golem"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

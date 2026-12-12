@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:gold_ore"
+    },
+    "title": {
+      "text": "金矿脉"
+    },
+    "description": {
+      "text": "在恶地生物群系的表面找到废弃矿井"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:mining/eeuuwww",
+  "rewards": {
+    "function": "bc_rewards:mining/gold_mine"
+  },
+  "criteria": {
+    "mineshaft_mesa": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "mineshaft_mesa",
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

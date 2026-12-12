@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:powered_rail"
+    },
+    "title": {
+      "text": "电动铁轨"
+    },
+    "description": {
+      "text": "使动力矿车完全失去用途"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:redstone/fuel_engine",
+  "rewards": {
+    "function": "bc_rewards:redstone/electric_rails"
+  },
+  "criteria": {
+    "powered_rail": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:powered_rail"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

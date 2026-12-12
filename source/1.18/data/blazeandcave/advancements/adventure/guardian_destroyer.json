@@ -1,0 +1,48 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:guardian_spawn_egg"
+    },
+    "title": {
+      "text": "守卫者消灭者"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一组海晶碎片和海晶砂粒"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/spear_fishing",
+  "rewards": {
+    "function": "bc_rewards:adventure/guardian_destroyer"
+  },
+  "criteria": {
+    "prismarine_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:prismarine_shard"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    },
+    "prismarine_crystals": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:prismarine_crystals"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

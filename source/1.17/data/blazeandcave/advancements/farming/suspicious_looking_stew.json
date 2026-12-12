@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:suspicious_stew"
+    },
+    "title": {
+      "text": "像炖菜一样可疑"
+    },
+    "description": {
+      "text": "喝掉一碗谜之炖菜然后祈祷你不会突然看见天空中飞过的巨大眼球"
+    }
+  },
+  "parent": "blazeandcave:farming/mushroom_mushroom",
+  "rewards": {
+    "function": "bc_rewards:farming/suspicious_looking_stew"
+  },
+  "criteria": {
+    "suspicious_stew": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:suspicious_stew"
+          ]
+        }
+      }
+    }
+  }
+}

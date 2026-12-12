@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:splash_potion",
+      "components": {
+        "minecraft:potion_contents": {
+          "potion": "minecraft:water"
+        }
+      }
+    },
+    "title": {
+      "text": "水气球"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用喷溅型水瓶击杀一个生物。所以你在干水么？"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:potion/death_by_magic",
+  "rewards": {
+    "function": "bacap_rewards:potion/water_balloon"
+  },
+  "criteria": {
+    "kill_magic": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "direct_entity": {
+            "entity_type": "minecraft:splash_potion",
+            "nbt": "{Item:{components:{\"minecraft:potion_contents\":{potion:\"minecraft:water\"}}}}"
+          }
+        }
+      }
+    }
+  }
+}

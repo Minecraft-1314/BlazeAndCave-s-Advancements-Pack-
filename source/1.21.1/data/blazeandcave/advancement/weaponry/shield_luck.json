@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:rotten_flesh"
+    },
+    "title": {
+      "text": "幸运护盾"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用盾牌格挡一次攻击"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/sir_knight",
+  "rewards": {
+    "function": "bc_rewards:weaponry/shield_luck"
+  },
+  "criteria": {
+    "deflected_trident": {
+      "trigger": "minecraft:entity_hurt_player",
+      "conditions": {
+        "damage": {
+          "blocked": true
+        }
+      }
+    }
+  }
+}

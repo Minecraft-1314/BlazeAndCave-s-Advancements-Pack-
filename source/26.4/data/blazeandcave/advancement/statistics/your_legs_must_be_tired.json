@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:chainmail_leggings"
+    },
+    "title": {
+      "text": "你的腿肯定酸了"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "跑250公里"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/marathon",
+  "rewards": {
+    "function": "bacap_rewards:statistics/your_legs_must_be_tired"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "stats": [
+                {
+                  "type": "minecraft:custom",
+                  "stat": "minecraft:sprint_one_cm",
+                  "value": {
+                    "min": 25000000
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

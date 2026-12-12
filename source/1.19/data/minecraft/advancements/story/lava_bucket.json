@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lava_bucket"
+    },
+    "title": {
+      "text": "热腾腾的"
+    },
+    "description": {
+      "text": "用铁桶装点熔岩"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:mining/iconic_merchandising_prop",
+  "rewards": {
+    "function": "bc_rewards:mining/hot_stuff"
+  },
+  "criteria": {
+    "lava_bucket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:lava_bucket"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

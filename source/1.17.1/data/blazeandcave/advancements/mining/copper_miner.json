@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:raw_copper"
+    },
+    "title": {
+      "text": "铜矿矿工"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "采集一组粗铜"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/dont_come_a_copper",
+  "rewards": {
+    "function": "bc_rewards:mining/copper_miner"
+  },
+  "criteria": {
+    "raw_copper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:raw_copper"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

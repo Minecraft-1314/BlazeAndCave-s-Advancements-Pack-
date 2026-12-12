@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:sugar_cane"
+    },
+    "title": {
+      "text": "我爱白糖"
+    },
+    "description": {
+      "color": "green",
+      "text": "从河边或海边收集一些甘蔗"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/care_for_the_environment",
+  "rewards": {
+    "function": "bacap_rewards:farming/sugar_sugar"
+  },
+  "criteria": {
+    "sugar_cane": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:sugar_cane"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:name_tag"
+    },
+    "title": {
+      "text": "朕在此赐汝此号"
+    },
+    "description": {
+      "text": "获得一个命名牌"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "minecraft:adventure/root",
+  "rewards": {
+    "function": "bc_rewards:adventure/i_hereby_dub_thee"
+  },
+  "criteria": {
+    "name_tag": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:name_tag"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

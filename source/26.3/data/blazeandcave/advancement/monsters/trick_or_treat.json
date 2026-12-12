@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:carved_pumpkin"
+    },
+    "title": {
+      "text": "不给糖就捣乱"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "杀死一只佩戴雕刻南瓜的生物"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:monsters/desert_nomad",
+  "rewards": {
+    "function": "bacap_rewards:monsters/trick_or_treat"
+  },
+  "criteria": {
+    "trick_or_treat": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "head": {
+                "items": [
+                  "minecraft:carved_pumpkin"
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

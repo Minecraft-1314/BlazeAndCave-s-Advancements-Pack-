@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:wither_rose"
+    },
+    "title": {
+      "text": "凋零之美"
+    },
+    "description": {
+      "color": "green",
+      "text": "从凋灵在你的世界造成的破坏中捡起一些凋灵玫瑰"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:nether/summon_wither",
+  "rewards": {
+    "function": "bc_rewards:nether/decaying_beauty"
+  },
+  "criteria": {
+    "wither_rose": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:wither_rose"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:carrot"
+    },
+    "title": {
+      "text": "繁殖得跟兔子一样快！"
+    },
+    "description": {
+      "color": "green",
+      "text": "让两只兔子繁殖"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/rabbit_season",
+  "rewards": {
+    "function": "bacap_rewards:animal/theyre_breeding_like_rabbits"
+  },
+  "criteria": {
+    "rabbit": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:rabbit"
+        },
+        "partner": {
+          "type": "minecraft:rabbit"
+        }
+      }
+    }
+  }
+}

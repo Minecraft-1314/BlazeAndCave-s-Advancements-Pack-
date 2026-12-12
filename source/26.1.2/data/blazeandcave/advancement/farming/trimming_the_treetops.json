@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:oak_leaves"
+    },
+    "title": {
+      "text": "修剪树梢"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用剪刀获得树叶"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/bapple",
+  "rewards": {
+    "function": "bacap_rewards:farming/trimming_the_treetops"
+  },
+  "criteria": {
+    "leaves": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:leaves"
+          }
+        ]
+      }
+    }
+  }
+}

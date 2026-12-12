@@ -1,0 +1,44 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:red_harness"
+    },
+    "title": {
+      "text": "飞艇狂热者"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "骑乘快乐恶魂飞行10公里"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/who_needs_elytra",
+  "rewards": {
+    "function": "bacap_rewards:statistics/big_blimp_enthusiast"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "minecraft:type_specific/player": {
+              "stats": [
+                {
+                  "type": "minecraft:custom",
+                  "stat": "minecraft:happy_ghast_one_cm",
+                  "value": {
+                    "min": 1000000
+                  }
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

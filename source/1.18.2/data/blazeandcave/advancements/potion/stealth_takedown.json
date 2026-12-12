@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "暗杀"
+    },
+    "description": {
+      "text": "在近战范围内以隐身形态干掉一只苦力怕"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:potion/the_invisible_player",
+  "rewards": {
+    "function": "bc_rewards:potion/stealth_takedown"
+  },
+  "criteria": {
+    "creeper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "creeper",
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "effects": {
+                "minecraft:invisibility": {
+                  "amplifier": {
+                    "min": 0
+                  },
+                  "duration": {
+                    "min": 1
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

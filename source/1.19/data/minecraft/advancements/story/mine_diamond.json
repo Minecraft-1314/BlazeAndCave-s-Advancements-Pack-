@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_ore"
+    },
+    "title": {
+      "text": "钻石！"
+    },
+    "description": {
+      "text": "获得钻石"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:story/iron_tools",
+  "rewards": {
+    "function": "bc_rewards:mining/diamonds"
+  },
+  "criteria": {
+    "diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:diamond"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

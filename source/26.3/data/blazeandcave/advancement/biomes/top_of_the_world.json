@@ -1,0 +1,78 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:light_blue_dye"
+    },
+    "title": {
+      "text": "世界之巅"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用脚手架搭到最高建筑限制"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/construction_worker",
+  "rewards": {
+    "function": "bacap_rewards:biomes/top_of_the_world"
+  },
+  "criteria": {
+    "scaffolding": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:all_of",
+          "terms": [
+            {
+              "type": "minecraft:match_tool",
+              "predicate": {
+                "items": [
+                  "minecraft:scaffolding"
+                ]
+              }
+            },
+            {
+              "type": "minecraft:any_of",
+              "terms": [
+                {
+                  "type": "minecraft:location_check",
+                  "predicate": {
+                    "position": {
+                      "y": {
+                        "min": 319
+                      }
+                    },
+                    "dimension": "minecraft:overworld"
+                  }
+                },
+                {
+                  "type": "minecraft:location_check",
+                  "predicate": {
+                    "position": {
+                      "y": {
+                        "min": 255
+                      }
+                    },
+                    "dimension": "minecraft:the_nether"
+                  }
+                },
+                {
+                  "type": "minecraft:location_check",
+                  "predicate": {
+                    "position": {
+                      "y": {
+                        "min": 255
+                      }
+                    },
+                    "dimension": "minecraft:the_end"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  }
+}

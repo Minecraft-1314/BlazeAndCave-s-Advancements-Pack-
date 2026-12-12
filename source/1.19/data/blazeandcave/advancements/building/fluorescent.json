@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:end_rod"
+    },
+    "title": {
+      "text": "荧光！"
+    },
+    "description": {
+      "text": "用末地烛照亮一片区域"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/expensive",
+  "rewards": {
+    "function": "bc_rewards:building/fluorescent"
+  },
+  "criteria": {
+    "end_rod": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:end_rod"
+      }
+    }
+  }
+}

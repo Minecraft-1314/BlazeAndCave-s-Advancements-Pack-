@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:rotten_flesh"
+    },
+    "title": {
+      "text": "僵尸疣猪排"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "将一只疣猪兽带到主世界，然后进行僵尸化，最后砍了它"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/giddy_up",
+  "rewards": {
+    "function": "bc_rewards:nether/zork_chop"
+  },
+  "criteria": {
+    "zoglin": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "zoglin"
+        }
+      }
+    }
+  }
+}

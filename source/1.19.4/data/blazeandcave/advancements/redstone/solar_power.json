@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:daylight_detector"
+    },
+    "title": {
+      "text": "太阳能源"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成一个阳光传感器"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:redstone/comparing_comparator",
+  "rewards": {
+    "function": "bc_rewards:redstone/solar_power"
+  },
+  "criteria": {
+    "daylight_detector": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:daylight_detector"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fox_spawn_egg"
+    },
+    "title": {
+      "text": "狐狸怎么叫"
+    },
+    "description": {
+      "text": "用甜浆果繁殖两只红狐狸"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:animal/puppies_yipe",
+  "rewards": {
+    "function": "bc_rewards:animal/what_does_the_fox_say"
+  },
+  "criteria": {
+    "fox": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:fox",
+          "nbt": "{Type:red}"
+        },
+        "partner": {
+          "type": "minecraft:fox",
+          "nbt": "{Type:red}"
+        }
+      }
+    }
+  }
+}

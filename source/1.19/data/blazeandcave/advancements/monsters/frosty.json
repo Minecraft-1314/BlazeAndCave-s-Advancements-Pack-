@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:snowball"
+    },
+    "title": {
+      "text": "冰冻骨架"
+    },
+    "description": {
+      "text": "杀死一只流浪者"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:story/deflect_arrow",
+  "rewards": {
+    "function": "bc_rewards:monsters/frosty"
+  },
+  "criteria": {
+    "stray": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "stray"
+        }
+      }
+    }
+  }
+}

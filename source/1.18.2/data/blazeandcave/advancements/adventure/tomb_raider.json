@@ -1,0 +1,40 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:mossy_cobblestone"
+    },
+    "title": {
+      "text": "坟墓入侵者"
+    },
+    "description": {
+      "text": "进入丛林神殿"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:adventure/grave_robber",
+  "rewards": {
+    "function": "bc_rewards:adventure/tomb_raider"
+  },
+  "criteria": {
+    "jungle_pyramid": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "jungle_pyramid",
+        "player": [
+          {
+            "condition": "minecraft:inverted",
+            "term": {
+              "condition": "minecraft:entity_properties",
+              "entity": "this",
+              "predicate": {
+                "player": {
+                  "gamemode": "spectator"
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

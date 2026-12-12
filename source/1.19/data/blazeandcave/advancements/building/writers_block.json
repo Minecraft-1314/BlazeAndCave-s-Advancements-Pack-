@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:lectern"
+    },
+    "title": {
+      "text": "作家的方块"
+    },
+    "description": {
+      "text": "用木板和书架制作一个讲台，然后将其进行放置"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/barrel_rider",
+  "rewards": {
+    "function": "bc_rewards:building/writers_block"
+  },
+  "criteria": {
+    "lectern": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:lectern"
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:shulker_shell"
+    },
+    "title": {
+      "text": "这上面的风景不错"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "利用潜影贝的攻击向上漂浮50个方块"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:end/shulker_breaker",
+  "rewards": {
+    "function": "bc_rewards:end/great_view_from_up_here"
+  },
+  "criteria": {
+    "levitated": {
+      "trigger": "minecraft:levitation",
+      "conditions": {
+        "distance": {
+          "y": {
+            "min": 50
+          }
+        }
+      }
+    }
+  }
+}

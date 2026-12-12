@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_door"
+    },
+    "title": {
+      "text": "芝麻开门！"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成并放置一扇铁门"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/its_a_trap",
+  "rewards": {
+    "function": "bc_rewards:building/and_open"
+  },
+  "criteria": {
+    "iron_door": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": [
+                  "minecraft:iron_door"
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

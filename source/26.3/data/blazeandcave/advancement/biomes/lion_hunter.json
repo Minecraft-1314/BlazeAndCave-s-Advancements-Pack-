@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cod"
+    },
+    "title": {
+      "text": "鬃狮猎人"
+    },
+    "description": {
+      "color": "green",
+      "text": "喂食一只豹猫，并试着获取它的信任"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/the_mighty_jungle",
+  "rewards": {
+    "function": "bacap_rewards:biomes/lion_hunter"
+  },
+  "criteria": {
+    "ocelot": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "#blazeandcave:ocelot_feedable"
+        },
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:ocelot"
+          }
+        }
+      }
+    }
+  }
+}

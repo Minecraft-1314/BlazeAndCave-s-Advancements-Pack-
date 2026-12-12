@@ -1,0 +1,4 @@
+# o7
+#tellraw @a {"translate":"%1$s has found the hidden advancement %2$s%3$s%4$s","with":[{"selector":"@s"},{"color":"light_purple","text":"["},{"color":"light_purple","color":"light_purple","translate":"Humble Bundle","hover_event":{"action":"show_text","value":{"color":"light_purple","translate":"Humble Bundle","extra":[{"text":"\n"},{"color":"#DE4ADC","translate":"Craft a Bundle using Rabbit Hide and String"},{"text":"\n\n"},{"color":"gray","italic":true,"translate":"%1$s tab","with":[{"translate":"Animals"}]}]}}},{"color":"light_purple","text":"]"}]}
+
+tellraw @a {"translate":"%1$s 达成了进度 %2$s%3$s%4$s","with":[{"selector":"@s"},{"color":"green","text":"["},{"color":"green","hover_event":{"action":"show_text","value":{"color":"green","extra":[{"text":"\n"},{"color":"#49DB49","text":"使用皮革和线合成一个收纳袋"},{"text":"\n\n"},{"color":"gray","italic":true,"translate":"%1$s 选项卡","with":[{"text":"动物"}]}],"text":"喜加一袋"}},"text":"喜加一袋"},{"color":"green","text":"]"}]}

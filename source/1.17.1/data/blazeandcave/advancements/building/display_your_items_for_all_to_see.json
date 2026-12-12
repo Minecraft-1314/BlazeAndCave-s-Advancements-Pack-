@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:item_frame"
+    },
+    "title": {
+      "text": "救命，我被养了！"
+    },
+    "description": {
+      "text": "合成物品展示框来展示你的物品"
+    }
+  },
+  "parent": "blazeandcave:building/a_masterpiece",
+  "rewards": {
+    "function": "bc_rewards:building/display_your_items_for_all_to_see"
+  },
+  "criteria": {
+    "item_frame": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:item_frame"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

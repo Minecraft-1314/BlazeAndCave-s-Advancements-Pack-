@@ -1,0 +1,66 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spectral_arrow"
+    },
+    "title": {
+      "text": "祝愿你能得到这个机会"
+    },
+    "description": {
+      "color": "light_purple",
+      "text": "在末地中，仅用一根穿透箭杀死一只幼年海龟，一位女巫，一只幻翼，一个远古守卫者与一个猪灵蛮兵"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge",
+    "hidden": true
+  },
+  "parent": "blazeandcave:end/anti_gravity_generator",
+  "rewards": {
+    "function": "bacap_rewards:end/good_luck_getting_this_one"
+  },
+  "criteria": {
+    "good_luck_getting_this_one": {
+      "trigger": "minecraft:killed_by_arrow",
+      "conditions": {
+        "victims": [
+          {
+            "entity_type": "minecraft:turtle",
+            "flags": {
+              "is_baby": true
+            },
+            "location": {
+              "dimension": "the_end"
+            }
+          },
+          {
+            "entity_type": "minecraft:witch",
+            "location": {
+              "dimension": "the_end"
+            }
+          },
+          {
+            "entity_type": "minecraft:phantom",
+            "location": {
+              "dimension": "the_end"
+            }
+          },
+          {
+            "entity_type": "minecraft:elder_guardian",
+            "location": {
+              "dimension": "the_end"
+            }
+          },
+          {
+            "entity_type": "minecraft:piglin_brute",
+            "location": {
+              "dimension": "the_end"
+            }
+          }
+        ],
+        "fired_from_weapon": {
+          "items": "minecraft:crossbow"
+        }
+      }
+    }
+  }
+}

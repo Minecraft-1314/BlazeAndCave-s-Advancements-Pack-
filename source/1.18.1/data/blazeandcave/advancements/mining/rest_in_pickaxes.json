@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_pickaxe"
+    },
+    "title": {
+      "text": "安息吧镐子"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用坏你的第一个钻石镐"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/even_moar_tools",
+  "rewards": {
+    "function": "bc_rewards:mining/rest_in_pickaxes"
+  },
+  "criteria": {
+    "break_pickaxe": {
+      "trigger": "minecraft:item_durability_changed",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:diamond_pickaxe"
+          ]
+        },
+        "durability": {
+          "max": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:packed_ice"
+    },
+    "title": {
+      "text": "冰刺之地"
+    },
+    "description": {
+      "color": "green",
+      "text": "用精准采集的镐子瓦解一个冰刺"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/thin_ice",
+  "rewards": {
+    "function": "bacap_rewards:biomes/spike_ice"
+  },
+  "criteria": {
+    "packed_ice": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:packed_ice"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

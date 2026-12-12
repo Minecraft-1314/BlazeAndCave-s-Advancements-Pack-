@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:mangrove_propagule"
+    },
+    "title": {
+      "text": "红树之森"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在雪林中种植红树胎生苗"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:farming/ecologist",
+  "rewards": {
+    "function": "bacap_rewards:farming/a_mangrove_grove"
+  },
+  "criteria": {
+    "mangrove_propagule": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:mangrove_propagule"
+              ]
+            },
+            "biomes": "minecraft:grove"
+          }
+        }
+      }
+    }
+  }
+}

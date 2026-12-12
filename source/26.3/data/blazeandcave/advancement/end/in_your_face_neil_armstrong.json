@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:potato"
+    },
+    "title": {
+      "text": "你牛什么啊，阿姆斯特朗"
+    },
+    "description": {
+      "color": "green",
+      "text": "在末地里建造属于土豆的“殖民地”"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:end/extrabiologist",
+  "rewards": {
+    "function": "bacap_rewards:end/in_your_face_neil_armstrong"
+  },
+  "criteria": {
+    "potato": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "location": {
+          "type": "minecraft:location_check",
+          "predicate": {
+            "block": {
+              "blocks": [
+                "minecraft:potatoes"
+              ]
+            },
+            "dimension": "the_end"
+          }
+        }
+      }
+    }
+  }
+}

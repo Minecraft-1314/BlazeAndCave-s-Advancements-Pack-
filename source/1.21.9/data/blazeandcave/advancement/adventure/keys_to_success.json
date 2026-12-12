@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:trial_key",
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "text": "成功之钥"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "收集一组所有种类的钥匙"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:adventure/vault_hunter",
+  "rewards": {
+    "function": "bacap_rewards:adventure/keys_to_success"
+  },
+  "criteria": {
+    "trial_key": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:trial_key"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    },
+    "ominous_trial_key": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ominous_trial_key"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:armor_stand"
+    },
+    "title": {
+      "text": "服装模特儿"
+    },
+    "description": {
+      "text": "合成盔甲架来展示你的盔甲"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/a_masterpiece",
+  "rewards": {
+    "function": "bc_rewards:building/mannequin"
+  },
+  "criteria": {
+    "armor_stand": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:armor_stand"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

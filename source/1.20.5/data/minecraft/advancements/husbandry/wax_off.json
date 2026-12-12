@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:stone_axe"
+    },
+    "title": {
+      "text": "脱蜡"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用斧头刮掉铜块上的蜡"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/wax_on",
+  "rewards": {
+    "function": "bc_rewards:mining/wax_off"
+  },
+  "criteria": {
+    "wax_off": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "location": [
+          {
+            "condition": "minecraft:location_check",
+            "predicate": {
+              "block": {
+                "blocks": "#blazeandcave:waxed_copper_blocks"
+              }
+            }
+          },
+          {
+            "condition": "minecraft:match_tool",
+            "predicate": {
+              "items": "#blazeandcave:axes"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

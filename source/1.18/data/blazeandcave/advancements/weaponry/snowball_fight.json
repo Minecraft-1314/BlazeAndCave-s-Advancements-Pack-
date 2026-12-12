@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:snowball"
+    },
+    "title": {
+      "text": "雪球大战"
+    },
+    "description": {
+      "text": "圣诞节的精神......被一场大战淹没了"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:weaponry/root",
+  "rewards": {
+    "function": "bc_rewards:weaponry/snowball_fight"
+  },
+  "criteria": {
+    "snowball": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "type": {
+            "is_projectile": true,
+            "direct_entity": {
+              "type": "minecraft:snowball"
+            }
+          }
+        }
+      }
+    }
+  }
+}

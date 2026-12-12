@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:allium"
+    },
+    "title": {
+      "text": "阿瓦隆的花园"
+    },
+    "description": {
+      "text": "找到一个繁花森林"
+    }
+  },
+  "parent": "blazeandcave:biomes/theres_a_zombie_on_the_lawn",
+  "rewards": {
+    "function": "bc_rewards:biomes/enchanted_forest"
+  },
+  "criteria": {
+    "flower_forest": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "biome": "minecraft:flower_forest"
+      }
+    }
+  }
+}

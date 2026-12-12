@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:anvil"
+    },
+    "title": {
+      "text": "重金属"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成一个铁砧"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:enchanting/root",
+  "rewards": {
+    "function": "bacap_rewards:enchanting/heavy_metal"
+  },
+  "criteria": {
+    "anvil": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:anvil"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

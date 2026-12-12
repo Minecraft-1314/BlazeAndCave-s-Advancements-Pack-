@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:turtle_egg"
+    },
+    "title": {
+      "text": "嘿，看，妈妈！"
+    },
+    "description": {
+      "text": "使用海草让海龟下蛋"
+    }
+  },
+  "parent": "blazeandcave:animal/poacher",
+  "rewards": {
+    "function": "bc_rewards:animal/hey_look_mom"
+  },
+  "criteria": {
+    "turtle": {
+      "trigger": "minecraft:bred_animals",
+      "conditions": {
+        "parent": {
+          "type": "minecraft:turtle"
+        },
+        "partner": {
+          "type": "minecraft:turtle"
+        }
+      }
+    }
+  }
+}

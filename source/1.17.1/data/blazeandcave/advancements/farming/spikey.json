@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cactus"
+    },
+    "title": {
+      "text": "浑身是刺！"
+    },
+    "description": {
+      "text": "撞上仙人掌"
+    },
+    "hidden": "false"
+  },
+  "parent": "blazeandcave:farming/its_a_cactus",
+  "rewards": {
+    "function": "bc_rewards:farming/spikey"
+  },
+  "criteria": {
+    "cactus": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:cactus"
+      }
+    }
+  }
+}

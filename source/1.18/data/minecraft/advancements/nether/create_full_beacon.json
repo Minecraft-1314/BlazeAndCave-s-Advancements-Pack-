@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:beacon"
+    },
+    "title": {
+      "text": "信标工程师"
+    },
+    "description": {
+      "text": "让一个信标发挥最大功效"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "minecraft:nether/create_beacon",
+  "rewards": {
+    "function": "bc_rewards:nether/beaconator"
+  },
+  "criteria": {
+    "beacon": {
+      "trigger": "minecraft:construct_beacon",
+      "conditions": {
+        "level": 4
+      }
+    }
+  }
+}

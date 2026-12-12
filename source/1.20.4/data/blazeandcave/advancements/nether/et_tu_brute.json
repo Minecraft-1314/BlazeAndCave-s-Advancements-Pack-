@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:chain"
+    },
+    "title": {
+      "text": "来骗！来偷袭！"
+    },
+    "description": {
+      "color": "green",
+      "text": "被猪灵蛮兵杀死"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:nether/brute_force",
+  "rewards": {
+    "function": "bc_rewards:nether/et_tu_brute"
+  },
+  "criteria": {
+    "piglin_brute": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "piglin_brute"
+        }
+      }
+    }
+  }
+}

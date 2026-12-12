@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dark_oak_planks"
+    },
+    "title": {
+      "text": "不在范围内"
+    },
+    "description": {
+      "text": "进入一个掠夺者前哨站"
+    }
+  },
+  "parent": "minecraft:adventure/root",
+  "rewards": {
+    "function": "bc_rewards:adventure/out_of_posts"
+  },
+  "criteria": {
+    "pillager_outpost": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "pillager_outpost"
+      }
+    }
+  }
+}

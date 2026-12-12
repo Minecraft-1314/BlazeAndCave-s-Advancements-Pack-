@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:beacon"
+    },
+    "title": {
+      "text": "带信标回家"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "建造并放置一个信标"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "minecraft:nether/summon_wither",
+  "rewards": {
+    "function": "bacap_rewards:nether/bring_home_the_beacon"
+  },
+  "criteria": {
+    "beacon": {
+      "trigger": "minecraft:construct_beacon",
+      "conditions": {
+        "level": {
+          "min": 1
+        }
+      }
+    }
+  }
+}

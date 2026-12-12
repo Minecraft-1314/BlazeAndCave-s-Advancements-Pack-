@@ -1,0 +1,22 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:red_bed"
+    },
+    "title": {
+      "text": "甜蜜的梦"
+    },
+    "description": {
+      "text": "在床上睡觉以改变你的重生点"
+    }
+  },
+  "parent": "blazeandcave:building/your_door_was_locked",
+  "rewards": {
+    "function": "bc_rewards:building/sweet_dreams"
+  },
+  "criteria": {
+    "slept_in_bed": {
+      "trigger": "minecraft:slept_in_bed"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:oak_trapdoor"
+    },
+    "title": {
+      "text": "这是个陷阱！"
+    },
+    "description": {
+      "text": "合成并放置一个活板门"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:building/ladder_climbers_inc",
+  "rewards": {
+    "function": "bc_rewards:building/its_a_trap"
+  },
+  "criteria": {
+    "trapdoor": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "item": {
+          "tag": "minecraft:trapdoors"
+        }
+      }
+    }
+  }
+}

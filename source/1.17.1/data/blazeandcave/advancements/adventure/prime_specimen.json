@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:large_fern"
+    },
+    "title": {
+      "text": "植物标本"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在村庄的箱子里找到高草丛或大型蕨"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:adventure/do_you_want_to_trade",
+  "rewards": {
+    "function": "bc_rewards:adventure/all_chained_up"
+  },
+  "criteria": {
+    "tall_grass": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:tall_grass"
+            ]
+          }
+        ]
+      }
+    },
+    "large_fern": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:large_fern"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tall_grass",
+      "large_fern"
+    ]
+  ]
+}

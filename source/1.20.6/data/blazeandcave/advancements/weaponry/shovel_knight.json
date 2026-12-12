@@ -1,0 +1,172 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_shovel"
+    },
+    "title": {
+      "text": "锹骑士"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "使用所有六种铲子打击暴徒"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:weaponry/axeman",
+  "rewards": {
+    "function": "bc_rewards:weaponry/shovel_knight"
+  },
+  "criteria": {
+    "wooden_shovel": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:wooden_shovel"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "stone_shovel": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:stone_shovel"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "iron_shovel": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:iron_shovel"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "golden_shovel": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:golden_shovel"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "diamond_shovel": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:diamond_shovel"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "netherite_shovel": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "entity": {
+          "distance": {
+            "absolute": {
+              "max": 5
+            }
+          }
+        },
+        "damage": {
+          "type": {
+            "source_entity": {
+              "equipment": {
+                "mainhand": {
+                  "items": [
+                    "minecraft:netherite_shovel"
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

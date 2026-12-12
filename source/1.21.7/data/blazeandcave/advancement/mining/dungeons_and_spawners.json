@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:mossy_cobblestone"
+    },
+    "title": {
+      "text": "地牢与刷怪笼"
+    },
+    "description": {
+      "color": "green",
+      "text": "打开地牢里的箱子"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/heart_of_darkness",
+  "rewards": {
+    "function": "bacap_rewards:mining/dungeons_and_spawners"
+  },
+  "criteria": {
+    "dungeon": {
+      "trigger": "minecraft:player_generates_container_loot",
+      "conditions": {
+        "loot_table": "minecraft:chests/simple_dungeon"
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:netherite_scrap"
+    },
+    "title": {
+      "text": "拆解专家"
+    },
+    "description": {
+      "color": "green",
+      "text": "将远古残骸冶炼成下界合金碎片"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:nether/obtain_ancient_debris",
+  "rewards": {
+    "function": "bc_rewards:nether/holy_scrap"
+  },
+  "criteria": {
+    "netherite_scrap": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:netherite_scrap"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

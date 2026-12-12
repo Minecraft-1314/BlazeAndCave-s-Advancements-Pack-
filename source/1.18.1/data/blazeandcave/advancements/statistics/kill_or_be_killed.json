@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_sword"
+    },
+    "title": {
+      "text": "杀戮或者被杀"
+    },
+    "description": {
+      "text": "击败25000只生物"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:statistics/bloodthirsty",
+  "rewards": {
+    "function": "bc_rewards:statistics/kill_or_be_killed"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:mob_kills",
+                "value": {
+                  "min": 25000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

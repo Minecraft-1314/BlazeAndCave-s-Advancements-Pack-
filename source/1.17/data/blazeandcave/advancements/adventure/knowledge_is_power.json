@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:enchanted_book"
+    },
+    "title": {
+      "text": "书中自有黄金屋"
+    },
+    "description": {
+      "text": "交易获得附魔书"
+    }
+  },
+  "parent": "minecraft:adventure/trade",
+  "rewards": {
+    "function": "bc_rewards:adventure/knowledge_is_power"
+  },
+  "criteria": {
+    "trade": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:enchanted_book"
+          ]
+        }
+      }
+    }
+  }
+}

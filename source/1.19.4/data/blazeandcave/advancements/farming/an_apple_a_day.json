@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:apple"
+    },
+    "title": {
+      "text": "一天一苹果"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "游戏内 30 天每天吃一个苹果"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:farming/ultra_hardcore",
+  "rewards": {
+    "function": "bc_rewards:farming/an_apple_a_day"
+  },
+  "criteria": {
+    "an_apple_a_day": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

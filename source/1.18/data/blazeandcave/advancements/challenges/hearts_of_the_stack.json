@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:heart_of_the_sea"
+    },
+    "title": {
+      "text": "成组的心"
+    },
+    "description": {
+      "color": "#FF2A2A",
+      "text": "收集一组海洋之心"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:challenges/warlock",
+  "rewards": {
+    "function": "bc_rewards:challenges/hearts_of_the_stack"
+  },
+  "criteria": {
+    "heart_of_the_sea": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:heart_of_the_sea"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

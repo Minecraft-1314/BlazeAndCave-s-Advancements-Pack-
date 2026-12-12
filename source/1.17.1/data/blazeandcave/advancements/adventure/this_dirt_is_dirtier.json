@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:rooted_dirt"
+    },
+    "title": {
+      "text": "这泥土太土了！"
+    },
+    "description": {
+      "text": "从流浪商人那里换取一些根土"
+    }
+  },
+  "parent": "blazeandcave:adventure/florist",
+  "rewards": {
+    "function": "bc_rewards:adventure/this_dirt_is_dirtier"
+  },
+  "criteria": {
+    "rooted_dirt": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:rooted_dirt"
+          ]
+        },
+        "villager": {
+          "type": "wandering_trader"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:white_cushion"
+    },
+    "title": {
+      "text": "休息一下"
+    },
+    "description": {
+      "color": "green",
+      "text": "制作一个靠垫并坐下"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/change_of_sheets",
+  "rewards": {
+    "function": "bacap_rewards:building/taking_a_break"
+  },
+  "criteria": {
+    "cushion": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:cushion"
+          }
+        }
+      }
+    }
+  }
+}

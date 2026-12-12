@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:black_concrete_powder"
+    },
+    "title": {
+      "text": "不觉山高几许寻"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "将监守者带到世界最高点，看不见也就不恐高"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/stealth_is_optional",
+  "rewards": {
+    "function": "bacap_rewards:monsters/not_afraid_of_heights"
+  },
+  "criteria": {
+    "not_afraid_of_heights": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:ink_sac"
+    },
+    "title": {
+      "text": "它充满墨水"
+    },
+    "description": {
+      "color": "green",
+      "text": "捕猎鱿鱼来获得墨囊"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/sugar_sugar",
+  "rewards": {
+    "function": "bc_rewards:farming/its_full_of_ink"
+  },
+  "criteria": {
+    "ink_sac": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ink_sac"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

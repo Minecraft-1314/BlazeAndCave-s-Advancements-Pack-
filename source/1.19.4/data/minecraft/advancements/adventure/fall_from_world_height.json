@@ -1,0 +1,54 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:water_bucket"
+    },
+    "title": {
+      "text": "上天入地"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "从世界顶部（建筑高度限制处）自由落体，坠至世界底部并存活下来"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/lucky_break",
+  "rewards": {
+    "function": "bc_rewards:mining/caves_and_cliffs"
+  },
+  "criteria": {
+    "fall_from_world_height": {
+      "trigger": "minecraft:fall_from_height",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "location": {
+                "position": {
+                  "y": {
+                    "max": -59
+                  }
+                }
+              }
+            },
+            "entity": "this"
+          }
+        ],
+        "start_position": {
+          "position": {
+            "y": {
+              "min": 319
+            }
+          }
+        },
+        "distance": {
+          "y": {
+            "min": 379
+          }
+        }
+      }
+    }
+  }
+}

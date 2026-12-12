@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:carved_pumpkin"
+    },
+    "title": {
+      "text": "南瓜王"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "雕刻一整组南瓜"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:farming/unmasked",
+  "rewards": {
+    "function": "bc_rewards:farming/pumpa_kungen"
+  },
+  "criteria": {
+    "carved_pumpkin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:carved_pumpkin"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

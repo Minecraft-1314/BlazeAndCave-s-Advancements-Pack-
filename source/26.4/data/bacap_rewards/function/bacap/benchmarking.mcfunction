@@ -1,0 +1,1 @@
+function bacap_rewards:advancement_made_macro {adv_id:"minecraft:story/root",reward_id:"bacap/benchmarking",tier:"task"}

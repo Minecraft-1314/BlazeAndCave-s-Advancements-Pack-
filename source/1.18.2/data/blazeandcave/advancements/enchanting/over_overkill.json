@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:netherite_axe"
+    },
+    "title": {
+      "text": "过度杀戮"
+    },
+    "description": {
+      "text": "单次近战攻击造成十六心伤害"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:enchanting/overkill",
+  "rewards": {
+    "function": "bc_rewards:enchanting/over_overkill"
+  },
+  "criteria": {
+    "overkill": {
+      "trigger": "minecraft:player_hurt_entity",
+      "conditions": {
+        "damage": {
+          "dealt": {
+            "min": 32
+          },
+          "type": {
+            "is_explosion": "false",
+            "is_projectile": "false",
+            "is_magic": "false",
+            "is_fire": "false",
+            "is_lightning": "false"
+          }
+        }
+      }
+    }
+  }
+}

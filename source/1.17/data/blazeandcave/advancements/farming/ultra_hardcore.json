@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:golden_apple"
+    },
+    "title": {
+      "text": "极限生存冠军"
+    },
+    "description": {
+      "text": "合成并食用一个金苹果"
+    }
+  },
+  "parent": "blazeandcave:farming/bapple",
+  "rewards": {
+    "function": "bc_rewards:farming/ultra_hardcore"
+  },
+  "criteria": {
+    "golden_apple": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:golden_apple"
+          ]
+        }
+      }
+    }
+  }
+}

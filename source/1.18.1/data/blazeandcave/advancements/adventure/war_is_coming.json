@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "战争就要来了"
+    },
+    "description": {
+      "text": "击败足够多的灾厄巡逻队首领以达到不祥之兆的最高等级"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:adventure/buy_low_sell_high",
+  "rewards": {
+    "function": "bc_rewards:adventure/war_is_coming"
+  },
+  "criteria": {
+    "bad_omen": {
+      "trigger": "minecraft:effects_changed",
+      "conditions": {
+        "effects": {
+          "minecraft:bad_omen": {
+            "amplifier": {
+              "min": 4
+            }
+          }
+        }
+      }
+    }
+  }
+}

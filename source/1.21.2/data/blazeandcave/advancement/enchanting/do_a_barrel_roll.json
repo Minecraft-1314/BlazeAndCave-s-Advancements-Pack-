@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:water_bucket"
+    },
+    "title": {
+      "text": "像个桶一样滚一圈！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "通过激流魔咒来给自己加个速"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:enchanting/boomerang",
+  "rewards": {
+    "function": "bc_rewards:enchanting/do_a_barrel_roll"
+  },
+  "criteria": {
+    "riptide": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:trident"
+          ],
+          "predicates": {
+            "enchantments": [
+              {
+                "enchantments": "minecraft:riptide"
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

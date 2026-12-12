@@ -1,0 +1,52 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:red_tulip"
+    },
+    "title": {
+      "text": "嘿，你们两个该就地结婚的!"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "用望远镜从至少50个方块外观察坐在船上的两个村民"
+    },
+    "announce_to_chat": "true",
+    "frame": "goal"
+  },
+  "parent": "minecraft:adventure/trade",
+  "rewards": {
+    "function": "bc_rewards:adventure/hey_you_two_should_kiss"
+  },
+  "criteria": {
+    "how_romantic": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "type_specific": {
+                "type": "player",
+                "looking_at": {
+                  "type": "minecraft:boat",
+                  "nbt": "{Passengers:[{id:\"minecraft:villager\"},{id:\"minecraft:villager\"}]}",
+                  "distance": {
+                    "absolute": {
+                      "min": 50
+                    }
+                  }
+                }
+              }
+            },
+            "entity": "this"
+          }
+        ],
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:tnt_minecart"
+    },
+    "title": {
+      "text": "移动爆炸装置"
+    },
+    "description": {
+      "text": "在矿车里装上TNT"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:redstone/moving_moving_storage",
+  "rewards": {
+    "function": "bc_rewards:redstone/mobile_explosion"
+  },
+  "criteria": {
+    "tnt_minecart": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:tnt_minecart"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

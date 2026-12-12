@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:potato"
+    },
+    "title": {
+      "text": "去死，马铃薯！"
+    },
+    "description": {
+      "text": "挤扁并吃下一个马铃薯"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "minecraft:husbandry/plant_seed",
+  "rewards": {
+    "function": "bc_rewards:farming/die_potato"
+  },
+  "criteria": {
+    "potato": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:potato"
+          ]
+        }
+      }
+    },
+    "baked_potato": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:baked_potato"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "potato",
+      "baked_potato"
+    ]
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_boots"
+    },
+    "title": {
+      "text": "车？听都没听说过！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "行走50公里"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:statistics/out_for_a_stroll",
+  "rewards": {
+    "function": "bc_rewards:statistics/who_needs_cars"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:walk_one_cm",
+                "value": {
+                  "min": 5000000
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:fishing_rod"
+    },
+    "title": {
+      "text": "印第安纳琼斯"
+    },
+    "description": {
+      "color": "green",
+      "text": "用鱼竿把一个怪物勾过来"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/pig_fishing_tournament",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/indiana_jones"
+  },
+  "criteria": {
+    "indiana_jones": {
+      "trigger": "minecraft:fishing_rod_hooked",
+      "conditions": {
+        "entity": {
+          "entity_type": "#blazeandcave:hostile_monsters"
+        }
+      }
+    }
+  }
+}

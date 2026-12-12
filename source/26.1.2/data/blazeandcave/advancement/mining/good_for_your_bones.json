@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:calcite"
+    },
+    "title": {
+      "text": "对骨有益"
+    },
+    "description": {
+      "color": "green",
+      "text": "挖取一些包围住紫晶洞的方解石"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/gi_geode",
+  "rewards": {
+    "function": "bacap_rewards:mining/good_for_your_bones"
+  },
+  "criteria": {
+    "calcite": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:calcite"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

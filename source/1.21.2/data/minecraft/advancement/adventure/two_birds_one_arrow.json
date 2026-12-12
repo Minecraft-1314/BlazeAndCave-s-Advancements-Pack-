@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:crossbow"
+    },
+    "title": {
+      "text": "一箭双雕"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "用一支穿透箭射杀两只幻翼"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/anti_air",
+  "rewards": {
+    "function": "bc_rewards:monsters/two_birds_one_arrow"
+  },
+  "criteria": {
+    "two_birds": {
+      "trigger": "minecraft:killed_by_arrow",
+      "conditions": {
+        "victims": [
+          {
+            "type": "minecraft:phantom"
+          },
+          {
+            "type": "minecraft:phantom"
+          }
+        ],
+        "fired_from_weapon": {
+          "items": "minecraft:crossbow"
+        }
+      }
+    }
+  }
+}

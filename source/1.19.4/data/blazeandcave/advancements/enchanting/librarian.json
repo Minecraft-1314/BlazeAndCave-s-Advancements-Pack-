@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bookshelf"
+    },
+    "title": {
+      "text": "图书管理员"
+    },
+    "description": {
+      "color": "green",
+      "text": "为你的附魔台建造书架"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:enchanting/root",
+  "rewards": {
+    "function": "bc_rewards:enchanting/librarian"
+  },
+  "criteria": {
+    "bookshelf": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:bookshelf"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

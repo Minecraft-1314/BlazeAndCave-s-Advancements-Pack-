@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:chainmail_boots"
+    },
+    "title": {
+      "text": "不幸中的大幸"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在仅剩一丝血的情况下，从高处坠落并幸存下来"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/dripstone_drop",
+  "rewards": {
+    "function": "bc_rewards:mining/lucky_break"
+  },
+  "criteria": {
+    "lucky_break": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

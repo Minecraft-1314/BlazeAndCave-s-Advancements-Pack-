@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:wooden_hoe"
+    },
+    "title": {
+      "text": "耕种时间到！"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用木板和木棍来制作一把锄"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:bacap/time_to_dig",
+  "rewards": {
+    "function": "bacap_rewards:bacap/time_to_farm"
+  },
+  "criteria": {
+    "hoe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#blazeandcave:hoes"
+          }
+        ]
+      }
+    }
+  }
+}

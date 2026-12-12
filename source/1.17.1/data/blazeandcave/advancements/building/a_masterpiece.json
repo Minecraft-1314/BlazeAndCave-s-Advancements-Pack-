@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:painting"
+    },
+    "title": {
+      "text": "绝世神作"
+    },
+    "description": {
+      "text": "挂上一幅画"
+    }
+  },
+  "parent": "blazeandcave:building/its_a_sign",
+  "rewards": {
+    "function": "bc_rewards:building/a_masterpiece"
+  },
+  "criteria": {
+    "painting": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:painting"
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dead_horn_coral_fan"
+    },
+    "title": {
+      "text": "模拟山羊"
+    },
+    "description": {
+      "color": "green",
+      "extra": [
+        {
+          "text": " "
+        },
+        {
+          "italic": true,
+          "text": "你一定是在跟我开玩笑!"
+        }
+      ],
+      "text": "被一只撞向你的山羊撞死"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/billy_the_kid",
+  "rewards": {
+    "function": "bc_rewards:animal/goat_simulator"
+  },
+  "criteria": {
+    "goat": {
+      "trigger": "minecraft:entity_killed_player",
+      "conditions": {
+        "entity": {
+          "type": "goat"
+        }
+      }
+    }
+  }
+}

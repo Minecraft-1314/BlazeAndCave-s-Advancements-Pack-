@@ -1,0 +1,38 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cod"
+    },
+    "title": {
+      "text": "声呐"
+    },
+    "description": {
+      "color": "green",
+      "text": "喂食一只海豚，使他带领你到宝藏处"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:biomes/dolphin_dasher",
+  "rewards": {
+    "function": "bacap_rewards:biomes/echolocation"
+  },
+  "criteria": {
+    "echolocation": {
+      "trigger": "minecraft:player_interacted_with_entity",
+      "conditions": {
+        "item": {
+          "items": "#blazeandcave:dolphin_feedable"
+        },
+        "entity": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "type": "minecraft:dolphin"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

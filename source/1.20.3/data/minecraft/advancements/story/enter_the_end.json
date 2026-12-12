@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:end_portal_frame"
+    },
+    "title": {
+      "text": "结束了？"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "进入末地传送门"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "minecraft:story/follow_ender_eye",
+  "rewards": {
+    "function": "bc_rewards:nether/the_end"
+  },
+  "criteria": {
+    "entered_end_portal": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:end_portal"
+      }
+    }
+  }
+}

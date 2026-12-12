@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:warped_fungus"
+    },
+    "title": {
+      "text": "这是真的菌！"
+    },
+    "description": {
+      "text": "采集绯红菌或诡异菌"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "blazeandcave:nether/stem_research",
+  "rewards": {
+    "function": "bc_rewards:nether/what_a_fungi"
+  },
+  "criteria": {
+    "nether_fungus": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:nether_fungus"
+          }
+        ]
+      }
+    }
+  }
+}

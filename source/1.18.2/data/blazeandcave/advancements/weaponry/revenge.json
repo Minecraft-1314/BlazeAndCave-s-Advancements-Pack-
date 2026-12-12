@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:creeper_head"
+    },
+    "title": {
+      "text": "复仇！"
+    },
+    "description": {
+      "text": "用TNT炸死一只苦力怕"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:weaponry/bombs_away",
+  "rewards": {
+    "function": "bc_rewards:weaponry/revenge"
+  },
+  "criteria": {
+    "creeper": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "creeper"
+        },
+        "killing_blow": {
+          "is_explosion": true
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:porkchop"
+    },
+    "title": {
+      "text": "送子鸟的礼物"
+    },
+    "description": {
+      "color": "green",
+      "text": "繁育100只动物"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:technical/you_are_a_big_cheater",
+  "rewards": {
+    "function": "bacap_rewards:statistics/the_parrots_and_the_bats"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "minecraft:type_specific/player": {
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:animals_bred",
+                "value": {
+                  "min": 100
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

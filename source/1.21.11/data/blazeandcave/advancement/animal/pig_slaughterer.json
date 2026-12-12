@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:pig_spawn_egg"
+    },
+    "title": {
+      "text": "猪屠猛进"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一整组生猪肉"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:animal/piglets_big_advancement",
+  "rewards": {
+    "function": "bacap_rewards:animal/pig_slaughterer"
+  },
+  "criteria": {
+    "porkchop": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:porkchop"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

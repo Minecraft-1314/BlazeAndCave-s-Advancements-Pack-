@@ -1,0 +1,47 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:bow"
+    },
+    "title": {
+      "text": "防空作战"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "从 30 个街区外用弓箭击落一个幻影"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:monsters/phantom_slayer",
+  "rewards": {
+    "function": "bacap_rewards:monsters/anti_air"
+  },
+  "criteria": {
+    "killed_phantom": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "minecraft:is_projectile",
+              "expected": true
+            }
+          ],
+          "direct_entity": {
+            "type": "#blazeandcave:arrows",
+            "nbt": "{weapon:{id:\"minecraft:bow\"}}"
+          }
+        },
+        "entity": {
+          "type": "phantom",
+          "distance": {
+            "absolute": {
+              "min": 30
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:copper_nautilus_armor"
+    },
+    "title": {
+      "text": "潜艇舰队"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "骑乘装备了每一种鹦鹉螺护甲的鹦鹉螺"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:biomes/coralful_shell",
+  "rewards": {
+    "function": "bacap_rewards:biomes/submarine_fleet"
+  },
+  "criteria": {
+    "copper_nautilus_armor": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "vehicle": {
+              "entity_type": "#blazeandcave:nautiluses",
+              "equipment": {
+                "body": {
+                  "items": "minecraft:copper_nautilus_armor"
+                }
+              }
+            }
+          },
+          "entity": "this"
+        }
+      }
+    },
+    "iron_nautilus_armor": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "vehicle": {
+              "entity_type": "#blazeandcave:nautiluses",
+              "equipment": {
+                "body": {
+                  "items": "minecraft:iron_nautilus_armor"
+                }
+              }
+            }
+          },
+          "entity": "this"
+        }
+      }
+    },
+    "golden_nautilus_armor": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "vehicle": {
+              "entity_type": "#blazeandcave:nautiluses",
+              "equipment": {
+                "body": {
+                  "items": "minecraft:golden_nautilus_armor"
+                }
+              }
+            }
+          },
+          "entity": "this"
+        }
+      }
+    },
+    "diamond_nautilus_armor": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "vehicle": {
+              "entity_type": "#blazeandcave:nautiluses",
+              "equipment": {
+                "body": {
+                  "items": "minecraft:diamond_nautilus_armor"
+                }
+              }
+            }
+          },
+          "entity": "this"
+        }
+      }
+    },
+    "netherite_nautilus_armor": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": {
+          "type": "minecraft:entity_properties",
+          "predicate": {
+            "vehicle": {
+              "entity_type": "#blazeandcave:nautiluses",
+              "equipment": {
+                "body": {
+                  "items": "minecraft:netherite_nautilus_armor"
+                }
+              }
+            }
+          },
+          "entity": "this"
+        }
+      }
+    }
+  }
+}

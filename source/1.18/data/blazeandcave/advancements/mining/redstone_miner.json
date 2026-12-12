@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:redstone_block"
+    },
+    "title": {
+      "text": "红石矿工"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "挖掘足够多的红石来合成一整组红石块"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:mining/whats_the_time_mr_wolf",
+  "rewards": {
+    "function": "bc_rewards:mining/redstone_miner"
+  },
+  "criteria": {
+    "redstone_block": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:redstone_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

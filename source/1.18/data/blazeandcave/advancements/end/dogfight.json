@@ -1,0 +1,99 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:bow"
+    },
+    "title": {
+      "text": "狗咬狗一嘴毛"
+    },
+    "description": {
+      "text": "当你和骷髅或流浪者都处于悬浮状态时杀死它"
+    },
+    "announce_to_chat": false,
+    "frame": "challenge"
+  },
+  "parent": "minecraft:end/levitate",
+  "rewards": {
+    "function": "bc_rewards:end/dogfight"
+  },
+  "criteria": {
+    "skeleton": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "skeleton",
+          "effects": {
+            "minecraft:levitation": {
+              "amplifier": {
+                "min": 0
+              },
+              "duration": {
+                "min": 1
+              }
+            }
+          }
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "effects": {
+                "minecraft:levitation": {
+                  "amplifier": {
+                    "min": 0
+                  },
+                  "duration": {
+                    "min": 1
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    "stray": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "stray",
+          "effects": {
+            "minecraft:levitation": {
+              "amplifier": {
+                "min": 0
+              },
+              "duration": {
+                "min": 1
+              }
+            }
+          }
+        },
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "effects": {
+                "minecraft:levitation": {
+                  "amplifier": {
+                    "min": 0
+                  },
+                  "duration": {
+                    "min": 1
+                  }
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "skeleton",
+      "stray"
+    ]
+  ]
+}

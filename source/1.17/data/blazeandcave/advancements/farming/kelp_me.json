@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:kelp"
+    },
+    "title": {
+      "text": "“带”我"
+    },
+    "description": {
+      "text": "从海洋中获得一些海带"
+    }
+  },
+  "parent": "blazeandcave:farming/sugar_sugar",
+  "rewards": {
+    "function": "bc_rewards:farming/kelp_me"
+  },
+  "criteria": {
+    "kelp": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:kelp"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

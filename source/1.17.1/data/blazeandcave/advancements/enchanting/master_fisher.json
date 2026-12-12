@@ -1,0 +1,51 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fishing_rod",
+      "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",lvl:1}]}"
+    },
+    "title": {
+      "text": "登峰造极的渔夫"
+    },
+    "description": {
+      "text": "制造出一把所有类型的魔咒都达到最高等级的钓鱼竿"
+    },
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:enchanting/unbreakable",
+  "rewards": {
+    "function": "bc_rewards:enchanting/master_fisher"
+  },
+  "criteria": {
+    "perfect_rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:fishing_rod"
+            ],
+            "enchantments": [
+              {
+                "enchantment": "minecraft:lure",
+                "levels": 3
+              },
+              {
+                "enchantment": "minecraft:luck_of_the_sea",
+                "levels": 3
+              },
+              {
+                "enchantment": "minecraft:unbreaking",
+                "levels": 3
+              },
+              {
+                "enchantment": "minecraft:mending",
+                "levels": 1
+              }
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

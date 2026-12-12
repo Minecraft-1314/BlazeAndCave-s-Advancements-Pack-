@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:flint_and_steel"
+    },
+    "title": {
+      "text": "打火取亮"
+    },
+    "description": {
+      "text": "用燧石与铁锭合成一个打火石用来点亮周围"
+    }
+  },
+  "parent": "blazeandcave:mining/meet_the_flintstones",
+  "rewards": {
+    "function": "bc_rewards:mining/strike_a_light"
+  },
+  "criteria": {
+    "candle": {
+      "trigger": "minecraft:item_used_on_block",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:flint_and_steel"
+          ]
+        }
+      }
+    }
+  }
+}

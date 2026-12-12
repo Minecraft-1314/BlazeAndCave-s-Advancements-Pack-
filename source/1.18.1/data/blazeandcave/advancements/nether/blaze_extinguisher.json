@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:blaze_spawn_egg"
+    },
+    "title": {
+      "text": "烈焰人熄灭者"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "收集一组烈焰棒"
+    },
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/the_nethers_shield",
+  "rewards": {
+    "function": "bc_rewards:nether/blaze_extinguisher"
+  },
+  "criteria": {
+    "blaze_rod": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:blaze_rod"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

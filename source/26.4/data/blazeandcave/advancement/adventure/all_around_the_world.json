@@ -1,0 +1,214 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:buried_trial_chambers_map"
+    },
+    "title": {
+      "text": "环游世界"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "探索每一种探索者地图中的一张"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:adventure/happy_camper",
+  "rewards": {
+    "function": "bacap_rewards:adventure/all_around_the_world"
+  },
+  "criteria": {
+    "abandoned_camp_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:abandoned_camp_map"
+            ]
+          }
+        ]
+      }
+    },
+    "buried_ancient_city_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:buried_ancient_city_map"
+            ]
+          }
+        ]
+      }
+    },
+    "buried_mineshaft_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:buried_mineshaft_map"
+            ]
+          }
+        ]
+      }
+    },
+    "buried_treasure_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:buried_treasure_map"
+            ]
+          }
+        ]
+      }
+    },
+    "buried_trial_chambers_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:buried_trial_chambers_map"
+            ]
+          }
+        ]
+      }
+    },
+    "desert_pyramid_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:desert_pyramid_map"
+            ]
+          }
+        ]
+      }
+    },
+    "desert_village_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:desert_village_map"
+            ]
+          }
+        ]
+      }
+    },
+    "jungle_pyramid_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:jungle_pyramid_map"
+            ]
+          }
+        ]
+      }
+    },
+    "ocean_monument_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:ocean_monument_map"
+            ]
+          }
+        ]
+      }
+    },
+    "plains_village_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:plains_village_map"
+            ]
+          }
+        ]
+      }
+    },
+    "savanna_village_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:savanna_village_map"
+            ]
+          }
+        ]
+      }
+    },
+    "snowy_village_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:snowy_village_map"
+            ]
+          }
+        ]
+      }
+    },
+    "swamp_hut_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:swamp_hut_map"
+            ]
+          }
+        ]
+      }
+    },
+    "taiga_village_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:taiga_village_map"
+            ]
+          }
+        ]
+      }
+    },
+    "warm_ocean_ruins_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:warm_ocean_ruins_map"
+            ]
+          }
+        ]
+      }
+    },
+    "woodland_mansion_map": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:woodland_mansion_map"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

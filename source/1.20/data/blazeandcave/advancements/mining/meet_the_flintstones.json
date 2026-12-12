@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:flint"
+    },
+    "title": {
+      "text": "摩登原始人"
+    },
+    "description": {
+      "color": "green",
+      "text": "从一片砂砾中挖出一些燧石"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:mining/my_work_here_is_done",
+  "rewards": {
+    "function": "bc_rewards:mining/meet_the_flintstones"
+  },
+  "criteria": {
+    "flint": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:flint"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

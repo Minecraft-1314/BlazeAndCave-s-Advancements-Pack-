@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:enchanting_table"
+    },
+    "title": {
+      "text": "附魔"
+    },
+    "description": {
+      "color": "#CCCCCC",
+      "text": "附魔物品来给予它们神奇的能力"
+    },
+    "background": "block/obsidian",
+    "show_toast": false,
+    "announce_to_chat": false
+  },
+  "rewards": {
+    "function": "bacap_rewards:enchanting/root"
+  },
+  "criteria": {
+    "enchanted_item": {
+      "trigger": "minecraft:enchanted_item"
+    }
+  }
+}

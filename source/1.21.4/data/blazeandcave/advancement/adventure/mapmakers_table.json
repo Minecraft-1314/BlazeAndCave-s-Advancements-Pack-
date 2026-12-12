@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:cartography_table"
+    },
+    "title": {
+      "text": "制图台"
+    },
+    "description": {
+      "color": "green",
+      "text": "用纸和木板合成一个制图台"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/mapmaker",
+  "rewards": {
+    "function": "bacap_rewards:adventure/mapmakers_table"
+  },
+  "criteria": {
+    "cartography_table": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:cartography_table"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

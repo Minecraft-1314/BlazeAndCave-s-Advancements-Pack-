@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:dropper"
+    },
+    "title": {
+      "text": "空间投掷器"
+    },
+    "description": {
+      "text": "合成一个投掷器以用来传输物品"
+    }
+  },
+  "parent": "blazeandcave:redstone/space_hopper",
+  "rewards": {
+    "function": "bc_rewards:redstone/space_dropper"
+  },
+  "criteria": {
+    "dropper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:dropper"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

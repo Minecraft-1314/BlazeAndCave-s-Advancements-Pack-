@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:music_disc_pigstep"
+    },
+    "title": {
+      "text": "喔呜喔呜喔呜！"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在堡垒遗迹中找到音乐唱片"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:nether/time_to_upgrade",
+  "rewards": {
+    "function": "bc_rewards:nether/wub_wub_wub"
+  },
+  "criteria": {
+    "music_disc_pigstep": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:music_disc_pigstep"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

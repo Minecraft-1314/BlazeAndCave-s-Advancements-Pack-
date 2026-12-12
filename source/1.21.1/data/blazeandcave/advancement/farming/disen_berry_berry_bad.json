@@ -1,0 +1,55 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:spruce_leaves"
+    },
+    "title": {
+      "text": "坏果子！"
+    },
+    "description": {
+      "color": "green",
+      "text": "走进一个甜浆果丛。哦，真恶心！"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:farming/berry_nice",
+  "rewards": {
+    "function": "bc_rewards:farming/disen_berry_berry_bad"
+  },
+  "criteria": {
+    "age1": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:sweet_berry_bush",
+        "state": {
+          "age": "1"
+        }
+      }
+    },
+    "age2": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:sweet_berry_bush",
+        "state": {
+          "age": "2"
+        }
+      }
+    },
+    "age3": {
+      "trigger": "minecraft:enter_block",
+      "conditions": {
+        "block": "minecraft:sweet_berry_bush",
+        "state": {
+          "age": "3"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "age1",
+      "age2",
+      "age3"
+    ]
+  ]
+}

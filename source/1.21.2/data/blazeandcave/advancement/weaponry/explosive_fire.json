@@ -1,0 +1,43 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:crossbow",
+      "components": {
+        "minecraft:charged_projectiles": [
+          {
+            "id": "minecraft:firework_rocket",
+            "count": 1
+          }
+        ]
+      }
+    },
+    "title": {
+      "text": "爆破烟火"
+    },
+    "description": {
+      "color": "green",
+      "text": "在弩上使用烟花火箭"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:weaponry/fireworks_display",
+  "rewards": {
+    "function": "bc_rewards:weaponry/explosive_fire"
+  },
+  "criteria": {
+    "crossbow": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "nbt": "{Inventory:[{id:\"minecraft:crossbow\",components:{\"minecraft:charged_projectiles\":[{id:\"minecraft:firework_rocket\"}]}}]}"
+            }
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:purple_shulker_box"
+    },
+    "title": {
+      "text": "便携式储藏"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用潜影壳合成潜影盒"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:end/for_mother_clarence",
+  "rewards": {
+    "function": "bc_rewards:end/portable_storage"
+  },
+  "criteria": {
+    "shulker_box": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:shulker_boxes"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sugar"
+    },
+    "title": {
+      "text": "女巫！"
+    },
+    "description": {
+      "text": "杀死一只女巫"
+    }
+  },
+  "parent": "minecraft:adventure/kill_a_mob",
+  "rewards": {
+    "function": "bc_rewards:monsters/witch"
+  },
+  "criteria": {
+    "witch": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "witch"
+        }
+      }
+    }
+  }
+}

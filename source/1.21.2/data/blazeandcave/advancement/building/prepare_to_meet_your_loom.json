@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:loom"
+    },
+    "title": {
+      "text": "命运的织机"
+    },
+    "description": {
+      "color": "green",
+      "text": "用线和木板制作一个织布机，用于制作你自己的旗帜。"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:building/raise_the_flag",
+  "rewards": {
+    "function": "bc_rewards:building/prepare_to_meet_your_loom"
+  },
+  "criteria": {
+    "loom": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:loom"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

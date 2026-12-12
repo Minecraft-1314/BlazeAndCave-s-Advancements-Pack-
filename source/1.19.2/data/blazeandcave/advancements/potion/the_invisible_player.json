@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:structure_void"
+    },
+    "title": {
+      "text": "看不见的玩家"
+    },
+    "description": {
+      "color": "green",
+      "text": "酿造并饮用一瓶隐身药水"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:potion/nocturnal",
+  "rewards": {
+    "function": "bc_rewards:potion/the_invisible_player"
+  },
+  "criteria": {
+    "invisibility": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:potion"
+          ],
+          "potion": "minecraft:invisibility"
+        }
+      }
+    },
+    "long_invisibility": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:potion"
+          ],
+          "potion": "minecraft:long_invisibility"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "invisibility",
+      "long_invisibility"
+    ]
+  ]
+}

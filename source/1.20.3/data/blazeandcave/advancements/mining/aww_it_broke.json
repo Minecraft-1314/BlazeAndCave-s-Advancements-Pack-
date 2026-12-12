@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:stick"
+    },
+    "title": {
+      "text": "哎哟哟它坏了！"
+    },
+    "description": {
+      "color": "green",
+      "text": "用坏你的第一把工具"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/moar_tools",
+  "rewards": {
+    "function": "bc_rewards:mining/aww_it_broke"
+  },
+  "criteria": {
+    "break_tool": {
+      "trigger": "minecraft:item_durability_changed",
+      "conditions": {
+        "durability": {
+          "max": 0
+        }
+      }
+    }
+  }
+}

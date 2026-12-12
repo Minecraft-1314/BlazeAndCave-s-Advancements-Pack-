@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:golden_sword"
+    },
+    "title": {
+      "text": "文化误解"
+    },
+    "description": {
+      "color": "green",
+      "text": "故意惹怒猪灵...或者进行一次意外侵入"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:nether/distract_piglin",
+  "rewards": {
+    "function": "bc_rewards:nether/cultural_misunderstandings"
+  },
+  "criteria": {
+    "piglin": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "#blazeandcave:piglins"
+        }
+      }
+    }
+  }
+}

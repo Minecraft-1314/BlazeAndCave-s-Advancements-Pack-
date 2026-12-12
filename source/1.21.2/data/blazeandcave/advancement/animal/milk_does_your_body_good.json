@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:milk_bucket"
+    },
+    "title": {
+      "text": "牛奶对你的身体好"
+    },
+    "description": {
+      "color": "green",
+      "text": "喝，豪饮，畅饮，大喝特喝"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "minecraft:husbandry/breed_an_animal",
+  "rewards": {
+    "function": "bc_rewards:animal/milk_does_your_body_good"
+  },
+  "criteria": {
+    "milk_bucket": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:milk_bucket"
+          ]
+        }
+      }
+    }
+  }
+}

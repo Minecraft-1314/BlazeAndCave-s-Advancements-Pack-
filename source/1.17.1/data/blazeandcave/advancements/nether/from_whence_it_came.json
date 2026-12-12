@@ -1,0 +1,26 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:obsidian"
+    },
+    "title": {
+      "text": "从何而来"
+    },
+    "description": {
+      "text": "在下界中找到废弃传送门"
+    }
+  },
+  "parent": "minecraft:nether/root",
+  "rewards": {
+    "function": "bc_rewards:nether/from_whence_it_came"
+  },
+  "criteria": {
+    "ruined_portal": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "feature": "ruined_portal",
+        "dimension": "the_nether"
+      }
+    }
+  }
+}

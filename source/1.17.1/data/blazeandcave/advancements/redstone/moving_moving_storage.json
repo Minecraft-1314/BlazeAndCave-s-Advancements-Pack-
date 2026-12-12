@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:hopper_minecart"
+    },
+    "title": {
+      "text": "移动的移动储藏室"
+    },
+    "description": {
+      "text": "在矿车里装上漏斗"
+    }
+  },
+  "parent": "blazeandcave:redstone/moving_storage",
+  "rewards": {
+    "function": "bc_rewards:redstone/moving_moving_storage"
+  },
+  "criteria": {
+    "hopper_minecart": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:hopper_minecart"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

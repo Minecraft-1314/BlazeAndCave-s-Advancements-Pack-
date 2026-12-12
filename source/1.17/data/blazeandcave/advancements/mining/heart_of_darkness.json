@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:black_concrete_powder"
+    },
+    "title": {
+      "text": "黑暗之心"
+    },
+    "description": {
+      "text": "将你自己沉浸入黑暗之中"
+    }
+  },
+  "parent": "blazeandcave:mining/spelunker",
+  "rewards": {
+    "function": "bc_rewards:mining/heart_of_darkness"
+  },
+  "criteria": {
+    "enter_cave": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "light": {
+          "light": {
+            "max": 0
+          }
+        }
+      }
+    }
+  }
+}

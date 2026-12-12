@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:spore_blossom"
+    },
+    "title": {
+      "text": "颗粒风扇"
+    },
+    "description": {
+      "color": "light_purple",
+      "text": "获得一个孢子花"
+    },
+    "hidden": "true"
+  },
+  "parent": "blazeandcave:mining/thats_the_point",
+  "rewards": {
+    "function": "bc_rewards:mining/particle_fan"
+  },
+  "criteria": {
+    "spore_blossom": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:spore_blossom"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

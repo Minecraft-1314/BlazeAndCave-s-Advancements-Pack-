@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:lodestone"
+    },
+    "title": {
+      "text": "臣心一片磁针石"
+    },
+    "description": {
+      "color": "green",
+      "text": "使用凿刻石砖和下界合金锭制作磁石"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:nether/diamonds_are_not_forever",
+  "rewards": {
+    "function": "bacap_rewards:nether/get_a_lode_of_this"
+  },
+  "criteria": {
+    "lodestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:lodestone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

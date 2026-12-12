@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:camel_spawn_egg"
+    },
+    "title": {
+      "text": "沙漠骑士"
+    },
+    "description": {
+      "color": "green",
+      "text": "在沙漠中找到一只骆驼并骑乘它"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/cowboy",
+  "rewards": {
+    "function": "bacap_rewards:animal/desert_rider"
+  },
+  "criteria": {
+    "camel": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "vehicle": {
+                "entity_type": "minecraft:camel"
+              }
+            },
+            "entity": "this"
+          }
+        ]
+      }
+    }
+  }
+}

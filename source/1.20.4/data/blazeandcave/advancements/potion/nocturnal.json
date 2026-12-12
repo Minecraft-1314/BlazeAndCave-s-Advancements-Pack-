@@ -1,0 +1,49 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:golden_carrot"
+    },
+    "title": {
+      "text": "夜行性动物"
+    },
+    "description": {
+      "color": "green",
+      "text": "酿造并饮用一瓶夜视药水"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:potion/hyper_healing",
+  "rewards": {
+    "function": "bc_rewards:potion/nocturnal"
+  },
+  "criteria": {
+    "night_vision": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:potion"
+          ],
+          "potion": "minecraft:night_vision"
+        }
+      }
+    },
+    "long_night_vision": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:potion"
+          ],
+          "potion": "minecraft:long_night_vision"
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "night_vision",
+      "long_night_vision"
+    ]
+  ]
+}

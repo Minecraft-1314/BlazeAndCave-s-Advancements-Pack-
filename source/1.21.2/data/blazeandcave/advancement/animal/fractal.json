@@ -1,0 +1,216 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:black_bundle",
+      "components": {
+        "minecraft:bundle_contents": [
+          {
+            "id": "minecraft:bundle"
+          }
+        ]
+      }
+    },
+    "title": {
+      "text": "套娃大师"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "将收纳袋放进收纳袋放进收纳袋放进收纳袋放进收纳袋放进收纳袋... 大概16层深"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge",
+    "hidden": false
+  },
+  "parent": "blazeandcave:animal/humble_bundle",
+  "rewards": {
+    "function": "bc_rewards:animal/fractal"
+  },
+  "criteria": {
+    "bundle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#minecraft:bundles",
+            "predicates": {
+              "minecraft:bundle_contents": {
+                "items": {
+                  "contains": [
+                    {
+                      "items": "#minecraft:bundles",
+                      "predicates": {
+                        "minecraft:bundle_contents": {
+                          "items": {
+                            "contains": [
+                              {
+                                "items": "#minecraft:bundles",
+                                "predicates": {
+                                  "minecraft:bundle_contents": {
+                                    "items": {
+                                      "contains": [
+                                        {
+                                          "items": "#minecraft:bundles",
+                                          "predicates": {
+                                            "minecraft:bundle_contents": {
+                                              "items": {
+                                                "contains": [
+                                                  {
+                                                    "items": "#minecraft:bundles",
+                                                    "predicates": {
+                                                      "minecraft:bundle_contents": {
+                                                        "items": {
+                                                          "contains": [
+                                                            {
+                                                              "items": "#minecraft:bundles",
+                                                              "predicates": {
+                                                                "minecraft:bundle_contents": {
+                                                                  "items": {
+                                                                    "contains": [
+                                                                      {
+                                                                        "items": "#minecraft:bundles",
+                                                                        "predicates": {
+                                                                          "minecraft:bundle_contents": {
+                                                                            "items": {
+                                                                              "contains": [
+                                                                                {
+                                                                                  "items": "#minecraft:bundles",
+                                                                                  "predicates": {
+                                                                                    "minecraft:bundle_contents": {
+                                                                                      "items": {
+                                                                                        "contains": [
+                                                                                          {
+                                                                                            "items": "#minecraft:bundles",
+                                                                                            "predicates": {
+                                                                                              "minecraft:bundle_contents": {
+                                                                                                "items": {
+                                                                                                  "contains": [
+                                                                                                    {
+                                                                                                      "items": "#minecraft:bundles",
+                                                                                                      "predicates": {
+                                                                                                        "minecraft:bundle_contents": {
+                                                                                                          "items": {
+                                                                                                            "contains": [
+                                                                                                              {
+                                                                                                                "items": "#minecraft:bundles",
+                                                                                                                "predicates": {
+                                                                                                                  "minecraft:bundle_contents": {
+                                                                                                                    "items": {
+                                                                                                                      "contains": [
+                                                                                                                        {
+                                                                                                                          "items": "#minecraft:bundles",
+                                                                                                                          "predicates": {
+                                                                                                                            "minecraft:bundle_contents": {
+                                                                                                                              "items": {
+                                                                                                                                "contains": [
+                                                                                                                                  {
+                                                                                                                                    "items": "#minecraft:bundles",
+                                                                                                                                    "predicates": {
+                                                                                                                                      "minecraft:bundle_contents": {
+                                                                                                                                        "items": {
+                                                                                                                                          "contains": [
+                                                                                                                                            {
+                                                                                                                                              "items": "#minecraft:bundles",
+                                                                                                                                              "predicates": {
+                                                                                                                                                "minecraft:bundle_contents": {
+                                                                                                                                                  "items": {
+                                                                                                                                                    "contains": [
+                                                                                                                                                      {
+                                                                                                                                                        "items": "#minecraft:bundles",
+                                                                                                                                                        "predicates": {
+                                                                                                                                                          "minecraft:bundle_contents": {
+                                                                                                                                                            "items": {
+                                                                                                                                                              "contains": [
+                                                                                                                                                                {
+                                                                                                                                                                  "items": "#minecraft:bundles",
+                                                                                                                                                                  "predicates": {
+                                                                                                                                                                    "minecraft:bundle_contents": {
+                                                                                                                                                                      "items": {
+                                                                                                                                                                        "contains": [
+                                                                                                                                                                          {
+                                                                                                                                                                            "items": "#minecraft:bundles"
+                                                                                                                                                                          }
+                                                                                                                                                                        ]
+                                                                                                                                                                      }
+                                                                                                                                                                    }
+                                                                                                                                                                  }
+                                                                                                                                                                }
+                                                                                                                                                              ]
+                                                                                                                                                            }
+                                                                                                                                                          }
+                                                                                                                                                        }
+                                                                                                                                                      }
+                                                                                                                                                    ]
+                                                                                                                                                  }
+                                                                                                                                                }
+                                                                                                                                              }
+                                                                                                                                            }
+                                                                                                                                          ]
+                                                                                                                                        }
+                                                                                                                                      }
+                                                                                                                                    }
+                                                                                                                                  }
+                                                                                                                                ]
+                                                                                                                              }
+                                                                                                                            }
+                                                                                                                          }
+                                                                                                                        }
+                                                                                                                      ]
+                                                                                                                    }
+                                                                                                                  }
+                                                                                                                }
+                                                                                                              }
+                                                                                                            ]
+                                                                                                          }
+                                                                                                        }
+                                                                                                      }
+                                                                                                    }
+                                                                                                  ]
+                                                                                                }
+                                                                                              }
+                                                                                            }
+                                                                                          }
+                                                                                        ]
+                                                                                      }
+                                                                                    }
+                                                                                  }
+                                                                                }
+                                                                              ]
+                                                                            }
+                                                                          }
+                                                                        }
+                                                                      }
+                                                                    ]
+                                                                  }
+                                                                }
+                                                              }
+                                                            }
+                                                          ]
+                                                        }
+                                                      }
+                                                    }
+                                                  }
+                                                ]
+                                              }
+                                            }
+                                          }
+                                        }
+                                      ]
+                                    }
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

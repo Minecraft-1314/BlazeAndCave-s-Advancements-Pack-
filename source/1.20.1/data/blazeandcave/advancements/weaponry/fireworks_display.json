@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:firework_rocket"
+    },
+    "title": {
+      "text": "焰火表演"
+    },
+    "description": {
+      "color": "green",
+      "text": "用火药和纸合成烟花火箭"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "minecraft:adventure/whos_the_pillager_now",
+  "rewards": {
+    "function": "bc_rewards:weaponry/fireworks_display"
+  },
+  "criteria": {
+    "firework_rocket": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:firework_rocket"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

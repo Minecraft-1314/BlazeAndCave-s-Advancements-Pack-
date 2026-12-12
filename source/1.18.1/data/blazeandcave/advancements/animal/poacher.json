@@ -1,0 +1,28 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:seagrass"
+    },
+    "title": {
+      "text": "偷猎者"
+    },
+    "description": {
+      "text": "为了龟壳杀死海龟来明白它们死的时候其实不掉龟壳"
+    },
+    "announce_to_chat": false
+  },
+  "parent": "minecraft:husbandry/root",
+  "rewards": {
+    "function": "bc_rewards:animal/poacher"
+  },
+  "criteria": {
+    "turtle": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "turtle"
+        }
+      }
+    }
+  }
+}

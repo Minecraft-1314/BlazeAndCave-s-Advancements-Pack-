@@ -1,0 +1,27 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:light_gray_carpet"
+    },
+    "title": {
+      "text": "指顾从容"
+    },
+    "description": {
+      "text": "驯服一只羊驼"
+    }
+  },
+  "parent": "minecraft:husbandry/root",
+  "rewards": {
+    "function": "bc_rewards:animal/stay_calmer"
+  },
+  "criteria": {
+    "tamed_animal": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "#blazeandcave:llamas"
+        }
+      }
+    }
+  }
+}

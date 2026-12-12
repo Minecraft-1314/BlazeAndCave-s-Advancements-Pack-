@@ -1,0 +1,32 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:emerald_ore"
+    },
+    "title": {
+      "text": "绿宝石矿工"
+    },
+    "description": {
+      "text": "挖掘到一组的绿宝石矿"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/diamond_miner",
+  "rewards": {
+    "function": "bc_rewards:mining/emerald_miner"
+  },
+  "criteria": {
+    "silk_touch": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:emerald_ores",
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

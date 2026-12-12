@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:beef"
+    },
+    "title": {
+      "text": "登上月球的牛"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "将一只牛从主世界带到末地然后将其杀死"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:end/the_point_of_no_return",
+  "rewards": {
+    "function": "bc_rewards:end/cow_jumped_over_the_moon"
+  },
+  "criteria": {
+    "killed_cow": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:cow",
+          "location": {
+            "dimension": "the_end"
+          }
+        }
+      }
+    }
+  }
+}

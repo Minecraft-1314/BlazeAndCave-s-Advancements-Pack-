@@ -1,0 +1,34 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:grass_block"
+    },
+    "title": {
+      "text": "空岛"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "在高空放置一个草方块"
+    },
+    "frame": "goal"
+  },
+  "parent": "blazeandcave:building/grass_type",
+  "rewards": {
+    "function": "bc_rewards:building/skyblock"
+  },
+  "criteria": {
+    "grass_block": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:grass_block",
+        "location": {
+          "position": {
+            "y": {
+              "min": 200
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:red_cushion"
+    },
+    "title": {
+      "text": "枕头大战！"
+    },
+    "description": {
+      "color": "green",
+      "text": "击败你和它都挥舞着垫子的小怪"
+    },
+    "announce_to_chat": true,
+    "frame": "task"
+  },
+  "parent": "blazeandcave:weaponry/rock_paper_shears",
+  "rewards": {
+    "function": "bacap_rewards:weaponry/pillow_fight"
+  },
+  "criteria": {
+    "pillow_fight": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "mainhand": {
+                "items": "#minecraft:cushions"
+              }
+            }
+          }
+        },
+        "player": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "equipment": {
+              "mainhand": {
+                "items": "#minecraft:cushions"
+              }
+            }
+          }
+        },
+        "killing_blow": {
+          "tags": [
+            {
+              "id": "#blazeandcave:is_player_hit",
+              "expected": true
+            }
+          ]
+        }
+      }
+    }
+  }
+}

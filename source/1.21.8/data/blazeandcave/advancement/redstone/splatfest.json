@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:blue_egg"
+    },
+    "title": {
+      "text": "喷射祭典"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "在你周围48格范围内，一次性向空中发射至少100枚每种类型的鸡蛋"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:redstone/dispense_with_this",
+  "rewards": {
+    "function": "bacap_rewards:redstone/splatfest"
+  },
+  "criteria": {
+    "splatfest": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

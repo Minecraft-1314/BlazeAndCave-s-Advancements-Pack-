@@ -1,0 +1,41 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_sword",
+      "nbt": "{Enchantments:[{id:\"minecraft:unbreaking\",lvl:1}]}"
+    },
+    "title": {
+      "text": "菜鸟附魔师"
+    },
+    "description": {
+      "color": "green",
+      "text": "给10个物品附魔"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:technical/you_are_a_big_cheater",
+  "rewards": {
+    "function": "bc_rewards:statistics/novice_enchanter"
+  },
+  "criteria": {
+    "trigger": {
+      "trigger": "minecraft:location",
+      "conditions": {
+        "player": {
+          "type_specific": {
+            "type": "player",
+            "stats": [
+              {
+                "type": "minecraft:custom",
+                "stat": "minecraft:enchant_item",
+                "value": {
+                  "min": 10
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}

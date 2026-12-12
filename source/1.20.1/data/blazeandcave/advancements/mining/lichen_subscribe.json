@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:glow_lichen"
+    },
+    "title": {
+      "text": "地衣给你点赞"
+    },
+    "description": {
+      "color": "green",
+      "text": "在地下洞穴中用剪刀采集发光地衣"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:mining/heart_of_darkness",
+  "rewards": {
+    "function": "bc_rewards:mining/lichen_subscribe"
+  },
+  "criteria": {
+    "glow_lichen": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:glow_lichen"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

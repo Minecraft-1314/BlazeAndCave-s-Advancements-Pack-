@@ -1,0 +1,24 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:sculk"
+    },
+    "title": {
+      "text": "潜行100级"
+    },
+    "description": {
+      "color": "green",
+      "text": "在幽匿感测体或监守者周围潜行以防被它们探测到"
+    },
+    "announce_to_chat": "true"
+  },
+  "parent": "blazeandcave:mining/deep_slate_nine",
+  "rewards": {
+    "function": "bc_rewards:mining/sneak_100"
+  },
+  "criteria": {
+    "avoid_vibration": {
+      "trigger": "minecraft:avoid_vibration"
+    }
+  }
+}

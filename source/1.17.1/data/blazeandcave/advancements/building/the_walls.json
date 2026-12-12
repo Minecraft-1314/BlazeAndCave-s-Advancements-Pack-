@@ -1,0 +1,25 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:cobblestone_wall"
+    },
+    "title": {
+      "text": "战墙"
+    },
+    "description": {
+      "text": "建造一些圆石墙"
+    }
+  },
+  "parent": "blazeandcave:building/en_garde",
+  "rewards": {
+    "function": "bc_rewards:building/the_walls"
+  },
+  "criteria": {
+    "cobblestone_wall": {
+      "trigger": "minecraft:placed_block",
+      "conditions": {
+        "block": "minecraft:cobblestone_wall"
+      }
+    }
+  }
+}

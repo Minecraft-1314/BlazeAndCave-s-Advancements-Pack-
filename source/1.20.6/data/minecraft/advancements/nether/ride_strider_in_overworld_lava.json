@@ -1,0 +1,46 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:lava_bucket"
+    },
+    "title": {
+      "text": "温暖如家"
+    },
+    "description": {
+      "color": "#75E1FF",
+      "text": "带炽足兽在主世界的熔岩湖上来一场长——途旅行"
+    },
+    "announce_to_chat": true,
+    "frame": "goal"
+  },
+  "parent": "minecraft:nether/ride_strider",
+  "rewards": {
+    "function": "bc_rewards:nether/feels_like_home"
+  },
+  "criteria": {
+    "ride_entity_distance": {
+      "trigger": "minecraft:ride_entity_in_lava",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "location": {
+                "dimension": "minecraft:overworld"
+              },
+              "vehicle": {
+                "type": "minecraft:strider"
+              }
+            },
+            "entity": "this"
+          }
+        ],
+        "distance": {
+          "horizontal": {
+            "min": 50
+          }
+        }
+      }
+    }
+  }
+}

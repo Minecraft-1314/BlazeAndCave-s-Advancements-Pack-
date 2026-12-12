@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:clock"
+    },
+    "title": {
+      "text": "老狼老狼几点了？"
+    },
+    "description": {
+      "color": "green",
+      "text": "是时候擦干净你们的钟了！（或者，合成一些！）"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:mining/the_way_to_spawn",
+  "rewards": {
+    "function": "bacap_rewards:mining/whats_the_time_mr_wolf"
+  },
+  "criteria": {
+    "clock": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:clock"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

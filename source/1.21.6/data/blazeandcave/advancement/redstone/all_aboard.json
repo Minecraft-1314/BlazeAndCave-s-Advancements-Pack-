@@ -1,0 +1,37 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:minecart"
+    },
+    "title": {
+      "text": "旅行时间到！"
+    },
+    "description": {
+      "color": "green",
+      "text": "合成并乘坐矿车进行铁路旅行"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:redstone/root",
+  "rewards": {
+    "function": "bacap_rewards:redstone/all_aboard"
+  },
+  "criteria": {
+    "minecart": {
+      "trigger": "minecraft:started_riding",
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "predicate": {
+              "vehicle": {
+                "type": "minecraft:minecart"
+              }
+            },
+            "entity": "this"
+          }
+        ]
+      }
+    }
+  }
+}

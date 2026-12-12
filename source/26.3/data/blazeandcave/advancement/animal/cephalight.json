@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:glow_ink_sac"
+    },
+    "title": {
+      "text": "水下活光"
+    },
+    "description": {
+      "color": "green",
+      "text": "杀死一只发光鱿鱼"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/direct_fishing",
+  "rewards": {
+    "function": "bacap_rewards:animal/cephalight"
+  },
+  "criteria": {
+    "glow_squid": {
+      "trigger": "minecraft:player_killed_entity",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:entity_properties",
+          "entity": "this",
+          "predicate": {
+            "entity_type": "minecraft:glow_squid"
+          }
+        }
+      }
+    }
+  }
+}

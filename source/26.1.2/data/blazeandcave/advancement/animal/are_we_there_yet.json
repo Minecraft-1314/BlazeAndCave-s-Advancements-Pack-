@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:chest"
+    },
+    "title": {
+      "text": "我们快到了吗？"
+    },
+    "description": {
+      "color": "green",
+      "text": "驯服一只驴"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:animal/cowboy",
+  "rewards": {
+    "function": "bacap_rewards:animal/are_we_there_yet"
+  },
+  "criteria": {
+    "tamed_animal": {
+      "trigger": "minecraft:tame_animal",
+      "conditions": {
+        "entity": {
+          "type": "minecraft:donkey"
+        }
+      }
+    }
+  }
+}

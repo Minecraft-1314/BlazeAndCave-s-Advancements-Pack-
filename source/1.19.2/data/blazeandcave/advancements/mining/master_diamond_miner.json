@@ -1,0 +1,35 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:diamond_block"
+    },
+    "title": {
+      "text": "精雕细琢的钻石矿工"
+    },
+    "description": {
+      "color": "dark_purple",
+      "text": "挖掘足够的钻石来合成一组钻石块"
+    },
+    "announce_to_chat": "true",
+    "frame": "challenge"
+  },
+  "parent": "blazeandcave:mining/mineral_collection",
+  "rewards": {
+    "function": "bc_rewards:mining/master_diamond_miner"
+  },
+  "criteria": {
+    "diamond": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:diamond_block"
+            ],
+            "count": 64
+          }
+        ]
+      }
+    }
+  }
+}

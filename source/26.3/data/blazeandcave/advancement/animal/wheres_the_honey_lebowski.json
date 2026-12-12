@@ -1,0 +1,42 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:honey_bottle",
+      "components": {
+        "minecraft:enchantment_glint_override": true
+      }
+    },
+    "title": {
+      "text": "给我蜂蜜！"
+    },
+    "description": {
+      "color": "dark_purple",
+      "extra": [
+        {
+          "text": "\n\n"
+        },
+        {
+          "italic": true,
+          "color": "dark_gray",
+          "text": "要查看进度，请运行："
+        },
+        {
+          "color": "gray",
+          "text": "\n/trigger bac_progress"
+        }
+      ],
+      "text": "喝100瓶蜂蜜"
+    },
+    "announce_to_chat": true,
+    "frame": "challenge"
+  },
+  "parent": "minecraft:adventure/honey_block_slide",
+  "rewards": {
+    "function": "bacap_rewards:animal/wheres_the_honey_lebowski"
+  },
+  "criteria": {
+    "ten_withers": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

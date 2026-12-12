@@ -1,0 +1,69 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:chainmail_chestplate"
+    },
+    "title": {
+      "text": "绑起来！"
+    },
+    "description": {
+      "color": "green",
+      "text": "从盔甲匠村民那里交易获得一件铁链甲"
+    },
+    "announce_to_chat": true
+  },
+  "parent": "blazeandcave:adventure/knowledge_is_power",
+  "rewards": {
+    "function": "bacap_rewards:adventure/all_chained_up"
+  },
+  "criteria": {
+    "chainmail_helmet": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:chainmail_helmet"
+          ]
+        }
+      }
+    },
+    "chainmail_chestplate": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:chainmail_chestplate"
+          ]
+        }
+      }
+    },
+    "chainmail_leggings": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:chainmail_leggings"
+          ]
+        }
+      }
+    },
+    "chainmail_boots": {
+      "trigger": "minecraft:villager_trade",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:chainmail_boots"
+          ]
+        }
+      }
+    }
+  },
+  "requirements": [
+    [
+      "chainmail_helmet",
+      "chainmail_chestplate",
+      "chainmail_leggings",
+      "chainmail_boots"
+    ]
+  ]
+}

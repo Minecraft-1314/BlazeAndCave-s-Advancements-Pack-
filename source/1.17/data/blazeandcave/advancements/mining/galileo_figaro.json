@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:spyglass"
+    },
+    "title": {
+      "text": "伽利略狂想曲"
+    },
+    "description": {
+      "text": "用望远镜放大某物"
+    }
+  },
+  "parent": "blazeandcave:mining/gi_geode",
+  "rewards": {
+    "function": "bc_rewards:mining/galileo_figaro"
+  },
+  "criteria": {
+    "spyglass": {
+      "trigger": "minecraft:using_item",
+      "conditions": {
+        "item": {
+          "items": [
+            "minecraft:spyglass"
+          ]
+        }
+      }
+    }
+  }
+}

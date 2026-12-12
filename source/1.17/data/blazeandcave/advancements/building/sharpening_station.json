@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:grindstone"
+    },
+    "title": {
+      "text": "磨刀坊"
+    },
+    "description": {
+      "text": "使用石头台阶、木板和木棍合成砂轮，用于修复工具"
+    }
+  },
+  "parent": "blazeandcave:building/its_original_form",
+  "rewards": {
+    "function": "bc_rewards:building/sharpening_station"
+  },
+  "criteria": {
+    "grindstone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:grindstone"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
